@@ -148,13 +148,13 @@ class MilaneseLearningTest extends TestCase
         $engine->answer($user->id, $review['id'], 0, 'test-answer', 0);
         $progress = DB::table('milanese_progress')->where('content_id', 'test.exercise.1.1')->first();
         $this->assertSame(1, $progress->mastery);
-        $this->assertEqualsWithDelta(86400, now()->diffInSeconds($progress->next_review_at), 2);
+        $this->assertSame(now()->addDay()->toDateTimeString(), Carbon::parse($progress->next_review_at)->toDateTimeString());
         $this->travel(1)->days();
         $review = $engine->start($user->id, null);
         $engine->answer($user->id, $review['id'], 0, 'test-answer', 0);
         $progress = DB::table('milanese_progress')->where('content_id', 'test.exercise.1.1')->first();
         $this->assertSame(2, $progress->mastery);
-        $this->assertEqualsWithDelta(3 * 86400, now()->diffInSeconds($progress->next_review_at), 2);
+        $this->assertSame(now()->addDays(3)->toDateTimeString(), Carbon::parse($progress->next_review_at)->toDateTimeString());
         $previousInterval = 3;
         foreach ([7, 15, 30, 60, 60] as $interval) {
             $this->travel($previousInterval)->days();
