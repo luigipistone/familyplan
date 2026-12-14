@@ -125,7 +125,7 @@ unità pubblicate**. Ogni record pubblicato deve avere fonte consultata e stato
 di verifica; ogni lezione deve avere teoria, obiettivo, pronuncia, esempi,
 vocaboli e 10–15 esercizi effettivi. ID stabili, niente duplicazioni di esercizi
 per incrementare il conteggio. Le voci storiche sono marcate
-`scope: historical-reference`, uso moderno non validato, audio nullo.
+`scope: historical-reference`, uso moderno e categoria grammaticale non validati (salvo indicazione esplicita nella voce), audio nullo.
 
 `milanese:import` esegue un upsert transazionale e ritira i record rimossi senza
 cancellare progressi o contenuti referenziati. L’importazione idempotente è
