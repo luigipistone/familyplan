@@ -120,6 +120,7 @@ rsync -rlt --exclude=/.git/ --exclude=/.github/ --exclude=/.env --exclude=/.env.
 "$php" artisan optimize:clear
 "$php" artisan package:discover --ansi
 "$php" artisan migrate --force
+"$php" artisan milanese:import
 "$php" artisan config:cache
 "$php" artisan route:cache
 "$php" artisan view:cache

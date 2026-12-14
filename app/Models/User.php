@@ -32,6 +32,7 @@ class User extends Authenticatable
             'compact_dashboard' => 'boolean',
             'is_active' => 'boolean',
             'can_manage_coin_collection' => 'boolean',
+            'can_learn_milanese' => 'boolean',
             'password' => 'hashed',
         ];
     }

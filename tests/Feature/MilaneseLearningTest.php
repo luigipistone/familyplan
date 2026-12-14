@@ -1,0 +1,225 @@
+<?php
+
+namespace Tests\Feature;
+
+use App\Models\User;
+use App\Support\Milanese\AnswerChecker;
+use App\Support\Milanese\ContentImporter;
+use App\Support\Milanese\LearningEngine;
+use Carbon\Carbon;
+use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Facades\DB;
+use Tests\TestCase;
+
+class MilaneseLearningTest extends TestCase
+{
+    use RefreshDatabase;
+
+    private function learner(string $name = 'Luigi', bool $allowed = true): User
+    {
+        return User::forceCreate(['name' => $name, 'phone' => '390'.random_int(10000000, 99999999), 'password' => 'synthetic-only-password', 'role' => 'admin', 'category' => 'papa', 'is_active' => true, 'can_learn_milanese' => $allowed]);
+    }
+
+    private function fixture(): array
+    {
+        // Synthetic test data only. This is not a linguistic source or course material.
+        $meta = ['review_status' => 'verified', 'source_refs' => ['test-fixture']];
+        $records = [
+            ['id' => 'test.unit', 'kind' => 'unit', 'published' => true, 'body' => $meta + ['title' => 'Synthetic test unit']],
+            ['id' => 'test.word', 'kind' => 'vocabulary', 'published' => true, 'body' => $meta + ['milanese' => 'TEST-WORD', 'italian' => 'test-fixture', 'register' => 'synthetic test data']],
+        ];
+        for ($lesson = 1; $lesson <= 2; $lesson++) {
+            $ids = [];
+            for ($n = 1; $n <= 10; $n++) {
+                $id = "test.exercise.{$lesson}.{$n}";
+                $ids[] = $id;
+                $records[] = ['id' => $id, 'kind' => 'exercise', 'parent_id' => "test.lesson.{$lesson}", 'published' => true, 'body' => $meta + ['type' => 'write', 'prompt' => "Synthetic question {$lesson}/{$n}", 'answers' => ['test-answer'], 'explanation' => 'Synthetic test feedback', 'vocabulary_ids' => ['test.word']]];
+            }
+            $records[] = ['id' => "test.lesson.{$lesson}", 'kind' => 'lesson', 'parent_id' => 'test.unit', 'position' => $lesson, 'published' => true, 'body' => $meta + ['title' => "Synthetic lesson {$lesson}", 'objective' => 'Test the engine', 'theory' => 'Synthetic test explanation', 'examples' => [['milanese' => 'TEST', 'italian' => 'TEST']], 'pronunciation' => 'Not linguistic material', 'summary' => 'Test summary', 'vocabulary_ids' => ['test.word'], 'exercise_ids' => $ids]];
+        }
+
+        return ['sources' => [['id' => 'test-fixture', 'consulted' => true]], 'records' => $records];
+    }
+
+    public function test_authentication_and_personal_permission_cover_every_endpoint(): void
+    {
+        $this->get(route('milanese'))->assertRedirect(route('login'));
+        $other = $this->learner('Other administrator');
+        $this->actingAs($other)->get(route('milanese'))->assertForbidden();
+        $this->get(route('milanese.data'))->assertForbidden();
+        $this->get(route('milanese.catalog', ['kind' => 'vocabulary']))->assertForbidden();
+        $this->postJson(route('milanese.start'), [])->assertForbidden();
+        $this->patchJson(route('milanese.preferences'), ['daily_goal' => 5])->assertForbidden();
+        $this->putJson(route('milanese.favorite', 'test.word'), ['favorite' => true])->assertForbidden();
+        $this->postJson('/impara-milanese/sessioni/unknown/risposte', [])->assertForbidden();
+        $this->get('/impara-milanese/sessioni/unknown')->assertForbidden();
+        $luigi = $this->learner('Luigi', false);
+        $this->actingAs($luigi)->get(route('milanese'))->assertForbidden();
+        $this->artisan('milanese:grant-owner')->assertSuccessful();
+        $this->actingAs($luigi->fresh())->get(route('milanese'))->assertOk()->assertSee('data-vue-milanese', false);
+        $this->get(route('milanese.data'))->assertOk()->assertHeader('Cache-Control', 'no-store, private');
+        $this->assertFalse($other->fresh()->can_learn_milanese);
+    }
+
+    public function test_answers_accept_typography_and_listed_variants_without_erasing_distinct_accents(): void
+    {
+        $checker = new AnswerChecker;
+        $this->assertTrue($checker->correct(['type' => 'write', 'answers' => ["l'omm", 'variant']], '  L ’ OMM! '));
+        $this->assertTrue($checker->correct(['type' => 'write', 'answers' => ['variant']], 'VARIANT'));
+        $this->assertFalse($checker->correct(['type' => 'write', 'answers' => ['sì']], 'si'));
+        $this->assertTrue($checker->correct(['type' => 'write', 'answers' => ['café']], "cafe\u{0301}"));
+        $this->assertTrue($checker->correct(['type' => 'order', 'answers' => ['test order']], ['test', 'order']));
+        $this->assertFalse($checker->correct(['type' => 'order', 'answers' => ['test order']], ['order', 'test']));
+        $this->assertTrue($checker->correct(['type' => 'pairs', 'answers' => [['a' => 'x', 'b' => 'y']]], ['b' => 'y', 'a' => 'x']));
+        $this->assertFalse($checker->correct(['type' => 'pairs', 'answers' => [['a' => 'x', 'b' => 'y']]], ['a' => 'x']));
+        $this->assertTrue($checker->correct(['type' => 'boolean', 'answers' => ['true']], true));
+    }
+
+    public function test_import_is_idempotent_updates_content_and_preserves_user_progress(): void
+    {
+        $user = $this->learner();
+        $importer = new ContentImporter;
+        $catalog = $this->fixture();
+        $importer->import($catalog);
+        DB::table('milanese_progress')->insert(['user_id' => $user->id, 'content_id' => 'test.word', 'attempts' => 3, 'correct' => 2, 'errors' => 1, 'favorite' => true]);
+        $catalog['records'][1]['body']['italian'] = 'updated-test';
+        $importer->import($catalog);
+        $this->assertSame(24, DB::table('milanese_contents')->count());
+        $this->assertDatabaseHas('milanese_progress', ['user_id' => $user->id, 'content_id' => 'test.word', 'attempts' => 3, 'favorite' => true]);
+        $catalog['records'] = [];
+        $importer->import($catalog);
+        $this->assertSame(0, DB::table('milanese_contents')->where('published', true)->count());
+        $this->assertSame(1, DB::table('milanese_progress')->count());
+    }
+
+    public function test_incomplete_ambiguous_and_duplicated_lessons_are_rejected_before_import(): void
+    {
+        $catalog = $this->fixture();
+        $catalog['records'][] = $catalog['records'][2];
+        $catalog['records'][3]['body']['prompt'] = $catalog['records'][2]['body']['prompt'];
+        $catalog['records'][4]['body']['options'] = ['test-answer', 'test-answer'];
+        unset($catalog['records'][12]['body']['theory']);
+        $errors = (new ContentImporter)->validate($catalog);
+        $this->assertStringContainsString('duplicato', implode(' ', $errors));
+        $this->assertStringContainsString('ambigue', implode(' ', $errors));
+        $this->assertStringContainsString('incompleta', implode(' ', $errors));
+        $this->assertSame(0, DB::table('milanese_contents')->count());
+    }
+
+    public function test_lessons_unlock_only_after_server_graded_passing_and_xp_is_not_farmable(): void
+    {
+        $user = $this->learner();
+        (new ContentImporter)->import($this->fixture());
+        $this->actingAs($user)->postJson(route('milanese.start'), ['lesson_id' => 'test.lesson.2'])->assertForbidden();
+        $engine = app(LearningEngine::class);
+        $session = $engine->start($user->id, 'test.lesson.1');
+        $this->assertArrayNotHasKey('answers', $session['exercise']);
+        $this->assertArrayNotHasKey('explanation', $session['exercise']);
+        for ($n = 0; $n < 10; $n++) {
+            $result = $engine->answer($user->id, $session['id'], $n, 'test-answer', 0);
+        }
+        $this->assertTrue($result['session']['completed']);
+        $this->assertSame(90, $result['session']['xp']);
+        $this->assertDatabaseHas('milanese_progress', ['user_id' => $user->id, 'content_id' => 'test.word', 'mastery' => 1]);
+        $this->assertTrue(collect($engine->lessons($user->id))->firstWhere('id', 'test.lesson.2')['unlocked']);
+        $duplicate = $engine->answer($user->id, $session['id'], 9, 'wrong', 0);
+        $this->assertSame(90, $duplicate['session']['xp']);
+        $repeat = $engine->start($user->id, 'test.lesson.1');
+        for ($n = 0; $n < 10; $n++) {
+            $engine->answer($user->id, $repeat['id'], $n, 'test-answer', 0);
+        }
+        $this->assertSame(90, DB::table('milanese_profiles')->where('user_id', $user->id)->value('xp'));
+        $this->assertSame(1, DB::table('milanese_profiles')->where('user_id', $user->id)->value('streak'));
+    }
+
+    public function test_wrong_answers_are_requeued_without_unlock_and_review_intervals_progress(): void
+    {
+        $user = $this->learner();
+        (new ContentImporter)->import($this->fixture());
+        $engine = app(LearningEngine::class);
+        $session = $engine->start($user->id, 'test.lesson.1');
+        $result = $engine->answer($user->id, $session['id'], 0, 'wrong', 0);
+        $this->assertSame(11, $result['session']['total']);
+        $this->assertFalse($result['feedback']['correct']);
+        $this->assertSame(0, $result['session']['xp']);
+        $this->assertDatabaseHas('milanese_progress', ['content_id' => 'test.exercise.1.1', 'mastery' => 0, 'errors' => 1]);
+        $this->travel(1)->days();
+        $review = $engine->start($user->id, null);
+        $engine->answer($user->id, $review['id'], 0, 'test-answer', 0);
+        $progress = DB::table('milanese_progress')->where('content_id', 'test.exercise.1.1')->first();
+        $this->assertSame(1, $progress->mastery);
+        $this->assertEqualsWithDelta(86400, now()->diffInSeconds($progress->next_review_at), 2);
+        $this->travel(1)->days();
+        $review = $engine->start($user->id, null);
+        $engine->answer($user->id, $review['id'], 0, 'test-answer', 0);
+        $progress = DB::table('milanese_progress')->where('content_id', 'test.exercise.1.1')->first();
+        $this->assertSame(2, $progress->mastery);
+        $this->assertEqualsWithDelta(3 * 86400, now()->diffInSeconds($progress->next_review_at), 2);
+        $previousInterval = 3;
+        foreach ([7, 15, 30, 60, 60] as $interval) {
+            $this->travel($previousInterval)->days();
+            $review = $engine->start($user->id, null);
+            $engine->answer($user->id, $review['id'], 0, 'test-answer', 0);
+            $progress = DB::table('milanese_progress')->where('content_id', 'test.exercise.1.1')->first();
+            $this->assertSame(now()->addDays($interval)->toDateTimeString(), Carbon::parse($progress->next_review_at)->toDateTimeString());
+            $previousInterval = $interval;
+        }
+    }
+
+    public function test_sessions_preferences_and_favorites_are_private_and_server_validated(): void
+    {
+        $user = $this->learner();
+        (new ContentImporter)->import($this->fixture());
+        $engine = app(LearningEngine::class);
+        $session = $engine->start($user->id, 'test.lesson.1');
+        $other = $this->learner('Other');
+        $this->actingAs($other)->getJson(route('milanese.session', $session['id']))->assertForbidden();
+        $this->actingAs($user)->patchJson(route('milanese.preferences'), ['daily_goal' => 999])->assertUnprocessable();
+        $this->patchJson(route('milanese.preferences'), ['daily_goal' => 15])->assertOk();
+        $this->putJson(route('milanese.favorite', 'test.word'), ['favorite' => true])->assertOk();
+        $this->getJson(route('milanese.catalog', ['kind' => 'vocabulary', 'q' => 'test-word']))->assertOk()->assertJsonPath('data.0.favorite', true);
+        $this->getJson(route('milanese.catalog', ['kind' => 'vocabulary', 'q' => '%']))->assertOk()->assertJsonPath('total', 0);
+        $this->postJson(route('milanese.answer', $session['id']), ['position' => 999, 'answer' => 'test-answer', 'active_seconds' => 0])->assertConflict();
+        $this->assertSame(0, DB::table('milanese_progress')->where('content_id', 'test.word')->value('attempts'));
+    }
+
+    public function test_import_updates_do_not_change_or_break_an_existing_session(): void
+    {
+        $user = $this->learner();
+        $importer = new ContentImporter;
+        $catalog = $this->fixture();
+        $importer->import($catalog);
+        $engine = app(LearningEngine::class);
+        $session = $engine->start($user->id, 'test.lesson.1');
+        $catalog['records'][2]['body']['answers'] = ['new-answer'];
+        $importer->import($catalog);
+        $this->assertTrue($engine->answer($user->id, $session['id'], 0, 'test-answer', 0)['feedback']['correct']);
+        $importer->import(['sources' => [], 'records' => []]);
+        $this->assertNotNull($engine->session($user->id, $session['id'])['exercise']);
+        $this->assertTrue($engine->answer($user->id, $session['id'], 1, 'test-answer', 0)['feedback']['correct']);
+    }
+
+    public function test_course_completion_check_refuses_an_unfinished_curriculum(): void
+    {
+        $this->artisan('milanese:import --check')->assertSuccessful();
+        $this->artisan('milanese:import')->assertSuccessful();
+        $this->artisan('milanese:verify-course')->assertFailed();
+    }
+
+    public function test_real_catalog_has_only_attested_historical_entries_and_does_not_claim_a_complete_course(): void
+    {
+        $importer = new ContentImporter;
+        $catalog = $importer->read();
+        $this->assertSame([], $importer->validate($catalog));
+        $counts = $importer->import($catalog);
+        $this->assertSame(44, $counts['vocabulary']);
+        $this->assertFalse($importer->readiness()['ready']);
+        $this->assertSame(120, $importer->readiness()['missing']['lesson']);
+        $this->assertSame(1000, $importer->readiness()['missing']['vocabulary']);
+        foreach ($catalog['records'] as $record) {
+            $this->assertSame('historical-reference', $record['body']['scope']);
+            $this->assertNotEmpty($record['body']['source_locator']);
+            $this->assertNull($record['body']['audio']);
+        }
+    }
+}

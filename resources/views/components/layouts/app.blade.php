@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="it" data-theme="{{ auth()->user()->theme ?? 'light' }}" data-compact="{{ auth()->user()->compact_dashboard ? 'true' : 'false' }}">
 <head>
-    @php($needsVue = request()->routeIs('dashboard', 'calendar*', 'shopping*', 'family*', 'children*', 'reminders*', 'notes*', 'users*', 'profile*', 'settings*', 'loyalty-cards*', 'print-quotes*'))
+    @php($needsVue = request()->routeIs('dashboard', 'calendar*', 'shopping*', 'family*', 'children*', 'reminders*', 'notes*', 'users*', 'profile*', 'settings*', 'loyalty-cards*', 'print-quotes*', 'milanese*'))
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
@@ -31,7 +31,7 @@
     @php($isContacts = request()->routeIs('contacts*'))
     @php($isLoyaltyCards = request()->routeIs('loyalty-cards*'))
     @php($isCoins = request()->routeIs('coins*'))
-    @php($isPrintQuotes = request()->routeIs('print-quotes*'))
+    @php($isPrintQuotes = request()->routeIs('print-quotes*', 'milanese*'))
     @php($isPasswords = request()->routeIs('passwords*'))
     @php($isCurrency = request()->routeIs('currency*'))
     @php($isTranslator = request()->routeIs('translator*'))
@@ -83,6 +83,9 @@
                             <a @class(['top-menu-link', 'is-active' => $isPrintQuotes]) href="{{ route('print-quotes') }}" @if($isPrintQuotes) aria-current="page" @endif><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8V4h12v4M6 17H4V9h16v8h-2"/><path d="M7 14h10v7H7z"/><path d="M9 11h1"/></svg><span>Costi 3D</span></a>
                             <a @class(['top-menu-link', 'is-active' => $isCurrency]) href="{{ route('currency') }}" @if($isCurrency) aria-current="page" @endif><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h11a4 4 0 0 1 0 8H6"/><path d="M9 5 6 8l3 3"/><path d="M15 19l3-3-3-3"/></svg><span>Cambio valuta</span></a>
                             <a @class(['top-menu-link', 'is-active' => $isTranslator]) href="{{ route('translator') }}" @if($isTranslator) aria-current="page" @endif><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h10"/><path d="M9 5a14 14 0 0 1-5 9"/><path d="M7 9a10 10 0 0 0 6 5"/><path d="M14 5h6"/><path d="M17 5v14"/><path d="m14 16 3-7 3 7"/></svg><span>Traduttore</span></a>
+                            @can('learn-milanese')
+                                <a @class(['top-menu-link', 'is-active' => request()->routeIs('milanese*')]) href="{{ route('milanese') }}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="15" rx="3"/><path d="M5 10h14M8 7h3m2 0h3M8 14h.01M16 14h.01M8 19l-2 3m10-3 2 3M9 2h6"/></svg><span>Impara il milanese</span></a>
+                            @endcan
                             <a class="top-menu-link" href="{{ route('soundboard') }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9v6M9 6v12M13 8v8M17 4v16M21 10v4"/></svg><span>Soundboard</span></a>
                             <a @class(['top-menu-link', 'is-active' => $isMovies]) href="{{ route('movies') }}" @if($isMovies) aria-current="page" @endif><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 9 4-4M9 9l4-4M15 9l4-4M3 9h18"/></svg><span>Film</span></a>
                         </section>

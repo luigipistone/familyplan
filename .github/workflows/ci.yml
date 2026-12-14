@@ -27,6 +27,8 @@ jobs:
           cache: npm
       - run: bash scripts/cloud-setup.sh
       - run: vendor/bin/phpunit
+      - name: Validate Milanese content integrity
+        run: php artisan milanese:import --check
       - name: Verify Milo chapters
         run: |
           node --check public/js/milo/worlds.js

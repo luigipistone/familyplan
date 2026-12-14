@@ -5,9 +5,10 @@ use App\Http\Controllers\CoinController;
 use App\Http\Controllers\ContactController;
 use App\Http\Controllers\CrudController;
 use App\Http\Controllers\DashboardController;
-use App\Http\Controllers\PrintQuoteController;
-use App\Http\Controllers\MovieController;
+use App\Http\Controllers\Milanese\MilaneseController;
 use App\Http\Controllers\MiloController;
+use App\Http\Controllers\MovieController;
+use App\Http\Controllers\PrintQuoteController;
 use App\Http\Controllers\SoundboardController;
 use Illuminate\Support\Facades\Route;
 
@@ -21,6 +22,17 @@ Route::middleware('guest')->group(function () {
 });
 
 Route::middleware('auth')->group(function () {
+    Route::prefix('impara-milanese')->name('milanese')->middleware('can:learn-milanese')->group(function () {
+        $controller = MilaneseController::class;
+        Route::get('/', [$controller, 'index']);
+        Route::get('/dati', [$controller, 'dashboard'])->name('.data');
+        Route::get('/catalogo', [$controller, 'catalog'])->name('.catalog');
+        Route::post('/sessioni', [$controller, 'start'])->name('.start');
+        Route::get('/sessioni/{session}', [$controller, 'session'])->name('.session');
+        Route::post('/sessioni/{session}/risposte', [$controller, 'answer'])->name('.answer');
+        Route::patch('/preferenze', [$controller, 'preferences'])->name('.preferences');
+        Route::put('/preferiti/{content}', [$controller, 'favorite'])->name('.favorite');
+    });
     Route::get('/giochi/milo', [MiloController::class, 'index'])->name('milo');
     Route::get('/giochi/milo/scena', [MiloController::class, 'scene'])->name('milo.scene');
     Route::get('/', DashboardController::class)->name('dashboard');

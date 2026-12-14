@@ -1,0 +1,1089 @@
+{
+  "schema_version": 1,
+  "name": "Imparèm el milanés",
+  "curriculum_status": "blocked-source-access",
+  "orthography": "Grafia storica conservata per le voci d’archivio. Grafia del corso contemporaneo da definire con fonti primarie e grammaticali.",
+  "plan": [
+    "Pronuncia, saluti e presentazioni",
+    "Articoli, pronomi e frasi semplici",
+    "Numeri, giorni, mesi e orari",
+    "Persone, famiglia e relazioni",
+    "Casa, oggetti e abbigliamento",
+    "Alimentazione, cucina e ristorante",
+    "Verbi fondamentali e coniugazioni",
+    "Milano, città, trasporti e indicazioni",
+    "Lavoro e vita quotidiana",
+    "Tempi verbali e costruzioni avanzate",
+    "Conversazioni e situazioni reali",
+    "Modi di dire, proverbi, ironia e cultura milanese"
+  ],
+  "sources": [
+    {
+      "id": "cherubini-technical-consultation",
+      "title": "Cherubini: consultazione dell’edizione digitale delle voci tecniche",
+      "url": "https://github.com/krishnapilato/cherubini-digital-edition/blob/77d89697360410fb50624d27996f2d37fe8714c4/data/cherubini.json",
+      "license_url": "https://github.com/krishnapilato/cherubini-digital-edition/blob/main/LICENSE",
+      "note": "Originale di Francesco Cherubini (1839–1856), pubblico dominio. Consultata la selezione/trascrizione di Stefano Pilato, edizione Khova Krishna Pilato. Il software è proprietario e non viene copiato. Qui sono registrate soltanto 44 equivalenze lessicali fattuali, scelte individualmente, con identificatore del lemma; non si riproducono il corpus o le definizioni estese. La selezione tecnica non rappresenta un dizionario generale contemporaneo.",
+      "consulted": true,
+      "revision": "77d89697360410fb50624d27996f2d37fe8714c4",
+      "sha256": "202003a59a280838c35d4dc4c326a859b9df9038a71c8ea7c83f6d32d085998a"
+    },
+    {
+      "id": "filologico",
+      "title": "Circolo Filologico Milanese",
+      "url": "https://www.filologico.it",
+      "consulted": false,
+      "note": "Accesso di rete negato: materiali e licenze non ancora verificati."
+    },
+    {
+      "id": "cherubini-original",
+      "title": "Cherubini: edizione originale",
+      "url": "https://it.wikisource.org/wiki/Autore:Francesco_Cherubini",
+      "consulted": false,
+      "note": "Accesso di rete negato. Non è stato consultato il facsimile originale."
+    },
+    {
+      "id": "arrighi-angiolini",
+      "title": "Dizionari di Cletto Arrighi e Francesco Angiolini",
+      "url": "https://archive.org",
+      "consulted": false,
+      "note": "Ricerca sugli originali bloccata dalla rete. Nessuna voce attribuita a queste fonti."
+    },
+    {
+      "id": "porta-tessa",
+      "title": "Carlo Porta e Delio Tessa",
+      "url": "https://it.wikisource.org",
+      "consulted": false,
+      "note": "Testi originali e condizioni delle edizioni digitali da verificare. Nessuna citazione riprodotta."
+    },
+    {
+      "id": "andeghee",
+      "title": "Andeghee, Elena Paredi",
+      "url": null,
+      "consulted": false,
+      "note": "Edizione, materiali disponibili e diritti da accertare; nessun contenuto riprodotto."
+    }
+  ],
+  "records": [
+    {
+      "id": "historical.cherubini.32163",
+      "kind": "vocabulary",
+      "position": 1,
+      "published": true,
+      "body": {
+        "milanese": "Abastànza",
+        "italian": "abbastanza",
+        "category": "avverbio",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32163 («Abastànza»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32164",
+      "kind": "vocabulary",
+      "position": 2,
+      "published": true,
+      "body": {
+        "milanese": "Abàtt",
+        "italian": "abbattere",
+        "category": "verbo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32164 («Abàtt»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32165",
+      "kind": "vocabulary",
+      "position": 3,
+      "published": true,
+      "body": {
+        "milanese": "Abattimént",
+        "italian": "abbattimento",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32165 («Abattimént»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32167",
+      "kind": "vocabulary",
+      "position": 4,
+      "published": true,
+      "body": {
+        "milanese": "Àbel",
+        "italian": "abile",
+        "category": "aggettivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32167 («Àbel»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32184",
+      "kind": "vocabulary",
+      "position": 5,
+      "published": true,
+      "body": {
+        "milanese": "Acessòri",
+        "italian": "accessorio",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32184 («Acessòri»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32192",
+      "kind": "vocabulary",
+      "position": 6,
+      "published": true,
+      "body": {
+        "milanese": "Acquarellà",
+        "italian": "acquerellare",
+        "category": "verbo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32192 («Acquarellà»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32193",
+      "kind": "vocabulary",
+      "position": 7,
+      "published": true,
+      "body": {
+        "milanese": "Acquarellàa",
+        "italian": "acquerellato",
+        "category": "aggettivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32193 («Acquarellàa»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32200",
+      "kind": "vocabulary",
+      "position": 8,
+      "published": true,
+      "body": {
+        "milanese": "Adattà",
+        "italian": "adattare",
+        "category": "verbo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32200 («Adattà»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32201",
+      "kind": "vocabulary",
+      "position": 9,
+      "published": true,
+      "body": {
+        "milanese": "Adattàa",
+        "italian": "adattato",
+        "category": "aggettivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32201 («Adattàa»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32202",
+      "kind": "vocabulary",
+      "position": 10,
+      "published": true,
+      "body": {
+        "milanese": "Adattàss",
+        "italian": "adattarsi",
+        "category": "verbo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32202 («Adattàss»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32208",
+      "kind": "vocabulary",
+      "position": 11,
+      "published": true,
+      "body": {
+        "milanese": "Agata",
+        "italian": "agata",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32208 («Agata»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32209",
+      "kind": "vocabulary",
+      "position": 12,
+      "published": true,
+      "body": {
+        "milanese": "Agént",
+        "italian": "amministratore",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32209 («Agént»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32211",
+      "kind": "vocabulary",
+      "position": 13,
+      "published": true,
+      "body": {
+        "milanese": "Aggiònt",
+        "italian": "aggiunto",
+        "category": "aggettivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32211 («Aggiònt»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32217",
+      "kind": "vocabulary",
+      "position": 14,
+      "published": true,
+      "body": {
+        "milanese": "Agràff",
+        "italian": "fermaglio",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32217 («Agràff»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32240",
+      "kind": "vocabulary",
+      "position": 15,
+      "published": true,
+      "body": {
+        "milanese": "Alév",
+        "italian": "alunno",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32240 («Alév»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32247",
+      "kind": "vocabulary",
+      "position": 16,
+      "published": true,
+      "body": {
+        "milanese": "Altàr",
+        "italian": "altare",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32247 («Altàr»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32249",
+      "kind": "vocabulary",
+      "position": 17,
+      "published": true,
+      "body": {
+        "milanese": "Alteràa",
+        "italian": "alterato",
+        "category": "aggettivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32249 («Alteràa»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32250",
+      "kind": "vocabulary",
+      "position": 18,
+      "published": true,
+      "body": {
+        "milanese": "Alteràss",
+        "italian": "alterarsi",
+        "category": "verbo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32250 («Alteràss»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32251",
+      "kind": "vocabulary",
+      "position": 19,
+      "published": true,
+      "body": {
+        "milanese": "Alterazion",
+        "italian": "alterazione",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32251 («Alterazion»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32259",
+      "kind": "vocabulary",
+      "position": 20,
+      "published": true,
+      "body": {
+        "milanese": "Ambra",
+        "italian": "ambra",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32259 («Ambra»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32261",
+      "kind": "vocabulary",
+      "position": 21,
+      "published": true,
+      "body": {
+        "milanese": "Amiant",
+        "italian": "amianto",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32261 («Amiant»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32273",
+      "kind": "vocabulary",
+      "position": 22,
+      "published": true,
+      "body": {
+        "milanese": "Andadora",
+        "italian": "andito",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32273 («Andadora»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32278",
+      "kind": "vocabulary",
+      "position": 23,
+      "published": true,
+      "body": {
+        "milanese": "Andeghéra",
+        "italian": "anticaglia",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32278 («Andeghéra»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32294",
+      "kind": "vocabulary",
+      "position": 24,
+      "published": true,
+      "body": {
+        "milanese": "Bindèll",
+        "italian": "nastro",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32294 («Bindèll»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32341",
+      "kind": "vocabulary",
+      "position": 25,
+      "published": true,
+      "body": {
+        "milanese": "Brellin",
+        "italian": "predellino",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32341 («Brellin»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32364",
+      "kind": "vocabulary",
+      "position": 26,
+      "published": true,
+      "body": {
+        "milanese": "Bùsa",
+        "italian": "taverna",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32364 («Bùsa»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32401",
+      "kind": "vocabulary",
+      "position": 27,
+      "published": true,
+      "body": {
+        "milanese": "Candirètta",
+        "italian": "candeletta",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32401 («Candirètta»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32403",
+      "kind": "vocabulary",
+      "position": 28,
+      "published": true,
+      "body": {
+        "milanese": "Candiròtt",
+        "italian": "candelotto",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32403 («Candiròtt»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32421",
+      "kind": "vocabulary",
+      "position": 29,
+      "published": true,
+      "body": {
+        "milanese": "Canettéra",
+        "italian": "canneto",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32421 («Canettéra»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32424",
+      "kind": "vocabulary",
+      "position": 30,
+      "published": true,
+      "body": {
+        "milanese": "Canéva",
+        "italian": "cantina",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32424 («Canéva»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32430",
+      "kind": "vocabulary",
+      "position": 31,
+      "published": true,
+      "body": {
+        "milanese": "Canevìn",
+        "italian": "canapaio",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32430 («Canevìn»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32469",
+      "kind": "vocabulary",
+      "position": 32,
+      "published": true,
+      "body": {
+        "milanese": "Cànten",
+        "italian": "pitale",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32469 («Cànten»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32490",
+      "kind": "vocabulary",
+      "position": 33,
+      "published": true,
+      "body": {
+        "milanese": "Cantonìn",
+        "italian": "angoletto",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32490 («Cantonìn»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32495",
+      "kind": "vocabulary",
+      "position": 34,
+      "published": true,
+      "body": {
+        "milanese": "Cantorìa",
+        "italian": "cantoria",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32495 («Cantorìa»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32525",
+      "kind": "vocabulary",
+      "position": 35,
+      "published": true,
+      "body": {
+        "milanese": "Capiòtt",
+        "italian": "gabbione",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32525 («Capiòtt»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32532",
+      "kind": "vocabulary",
+      "position": 36,
+      "published": true,
+      "body": {
+        "milanese": "Capìtol",
+        "italian": "capitolo",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32532 («Capìtol»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32564",
+      "kind": "vocabulary",
+      "position": 37,
+      "published": true,
+      "body": {
+        "milanese": "Carbonìn",
+        "italian": "carboncino",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32564 («Carbonìn»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32578",
+      "kind": "vocabulary",
+      "position": 38,
+      "published": true,
+      "body": {
+        "milanese": "Caregà",
+        "italian": "caricare",
+        "category": "verbo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32578 («Caregà»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [
+          {
+            "milanese": "Tornà a caregà",
+            "italian": "Ricaricare",
+            "source_refs": [
+              "cherubini-technical-consultation"
+            ]
+          }
+        ],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32597",
+      "kind": "vocabulary",
+      "position": 39,
+      "published": true,
+      "body": {
+        "milanese": "Carmìn",
+        "italian": "carminio",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32597 («Carmìn»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32602",
+      "kind": "vocabulary",
+      "position": 40,
+      "published": true,
+      "body": {
+        "milanese": "Caroccée",
+        "italian": "cocchiere",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32602 («Caroccée»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32605",
+      "kind": "vocabulary",
+      "position": 41,
+      "published": true,
+      "body": {
+        "milanese": "Caroccìn",
+        "italian": "carrozzino",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32605 («Caroccìn»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32627",
+      "kind": "vocabulary",
+      "position": 42,
+      "published": true,
+      "body": {
+        "milanese": "Carrèll",
+        "italian": "carretto",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32627 («Carrèll»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32662",
+      "kind": "vocabulary",
+      "position": 43,
+      "published": true,
+      "body": {
+        "milanese": "Cartelón",
+        "italian": "cartellone",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32662 («Cartelón»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "historical.cherubini.32669",
+      "kind": "vocabulary",
+      "position": 44,
+      "published": true,
+      "body": {
+        "milanese": "Cartonzìm",
+        "italian": "cartoncino",
+        "category": "sostantivo",
+        "register": "storico, XIX secolo",
+        "scope": "historical-reference",
+        "review_status": "verified",
+        "source_refs": [
+          "cherubini-technical-consultation"
+        ],
+        "source_locator": "lemma 32669 («Cartonzìm»)",
+        "usage_note": "Equivalenza lessicale attestata nella fonte storica. Uso cittadino contemporaneo e pronuncia non verificati: non è una voce del corso moderno.",
+        "pronunciation": "Audio autentico non disponibile; la trascrizione fonetica non è stata validata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    }
+  ]
+}

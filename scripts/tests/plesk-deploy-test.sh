@@ -81,6 +81,7 @@ test "$(cat "$app/.env")" == existing-key
 test "$(cat "$app/config.local.php")" == existing-config
 test "$(cat "$app/public/media/sound.mp3")" == audio
 test "$(cat "$app/storage/app/public/photo.jpg")" == photo
+grep -q 'artisan milanese:import' "$app/commands.log"
 grep -q 'artisan familyplan:prune-automatic-backups' "$app/commands.log"
 test ! -e "$HOME/familyplan-deploy-backups/20200101T000001Z-1"
 test ! -e "$HOME/familyplan-deploy-backups/20200101T000002Z-1"
