@@ -253,6 +253,15 @@ class MilaneseLearningTest extends TestCase
                 'Invita a guardare.', 'vàrda', 'La parola viene ripetuta.', 'guarda, guarda', 'chì',
                 'chì', 'false', ['l’è', 'chì'], 'Sulla i.', 'è qui',
             ],
+            'lesson.01.salutare-e-dire-un-nome' => [
+                'bon dì', 'u', 'si chiama Marco', 'A un’altra persona.', 'se', ['El', 'se', 'ciama', 'Marco'],
+                'Giuseppe', 'Il suono iniziale di «ciao».', 'el se ciama Marco', 'true',
+            ],
+            'lesson.01.dove-vai' => [
+                'dove vai', 'A chi ascolta.', 'te veː', 'ː', 'Doùve voù?', 'true',
+                ['in ˈdue te veː' => 'Dove vai?', 'Doùve voù?' => 'Dove vado?'],
+                'Un luogo.', ['Doùve', 'voù?'], 'Una risposta orale al questionario.',
+            ],
         ];
         foreach (array_slice(array_keys($lessons), 1) as $lockedLesson) {
             $this->postJson(route('milanese.start'), ['lesson_id' => $lockedLesson])->assertForbidden();

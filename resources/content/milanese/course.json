@@ -162,6 +162,14 @@
       "url": "https://archive.org/details/2026-05-19-tessa-delio-a-carlo-porta-acg-pulito-01",
       "consulted": true,
       "note": "Consultata la trascrizione pubblicata dal recitante sulla scheda datata 20 maggio 2026. Il file MP3 rinvia a un server che restituisce 403 dal Cloud. La scheda e la descrizione riportano condizioni diverse per l’audio."
+    },
+    {
+      "id": "ais-reloaded-milano-present",
+      "title": "AIS, reloaded — trascrizioni delle risposte orali, Milano (punto 261)",
+      "url": "https://github.com/liri-uzh/AIS-reloaded-dataset/tree/edcd27193dfb9b6d6ba7fcfe00e79b326b613c6f",
+      "consulted": true,
+      "revision": "edcd27193dfb9b6d6ba7fcfe00e79b326b613c6f",
+      "note": "CSV depositati da LiRI, Università di Zurigo. Consultate le righe present per il punto AIS 261, Milano. Si tratta di risposte a stimoli del questionario. I percorsi WAV sono registrati nel CSV; le lezioni usano il riscontro fonetico scritto."
     }
   ],
   "records": [
@@ -3355,6 +3363,670 @@
         "explanation": "La battuta colloca qui ciò che il personaggio invita a guardare.",
         "vocabulary_ids": [
           "word.le-chi"
+        ]
+      }
+    },
+    {
+      "id": "word.el-se-ciama",
+      "kind": "vocabulary",
+      "position": 59,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el se ciama",
+        "italian": "si chiama (parlando di lui)",
+        "category": "espressione verbale",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "source_locator": "Milano 261, carta 80, riga ID 247797",
+        "usage_note": "Grafia didattica a partire dalla trascrizione AFI del questionario. Il nome di esempio è Giuseppe.",
+        "pronunciation": "[el s̠e ˈtʃamɐ]",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.in-due-te-ve",
+      "kind": "vocabulary",
+      "position": 60,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "in ˈdue te veː",
+        "italian": "dove vai?",
+        "category": "domanda diretta in trascrizione fonetica",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "source_locator": "Milano 261, carta 821, riga ID 65672",
+        "usage_note": "Forma riportata in AFI per confrontare la risposta cittadina con la grafia di Tessa.",
+        "pronunciation": "[in ˈdue te veː]",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "lesson.01.salutare-e-dire-un-nome",
+      "kind": "lesson",
+      "position": 7,
+      "published": true,
+      "parent_id": "unit.01",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "porta-aria-buffa"
+        ],
+        "title": "Salutare e dire come si chiama qualcuno",
+        "objective": "Riconosci il saluto e presenta una terza persona usando il modello del questionario.",
+        "theory": "Per lo stimolo «buon giorno», la risposta raccolta a Milano nell’atlante AIS, reloaded è trascritta [bʊn di]. Nella lezione su Porta hai già visto bon dì. Un altro stimolo chiede come si dice «si chiama (Giuseppe)». La risposta inizia con il gruppo che qui scriviamo el se ciama. È un modello per dire il nome di lui. Puoi usarlo come esercizio inserendo un nome, per esempio «El se ciama Marco».",
+        "examples": [
+          {
+            "milanese": "[bʊn di]",
+            "italian": "buongiorno (trascrizione AIS, carta 738)"
+          },
+          {
+            "milanese": "El se ciama Marco.",
+            "italian": "Si chiama Marco. (esempio didattico dal modello della carta 80)"
+          }
+        ],
+        "pronunciation": "La scheda dell’atlante riporta [el s̠e ˈtʃamɐ] per «si chiama». Il gruppo [tʃ] è il suono iniziale dell’italiano «ciao». In [bʊn di] il simbolo [ʊ] indica una vocale vicina alla u.",
+        "summary": "Hai confrontato il saluto scritto con la trascrizione orale e usato el se ciama per presentare un’altra persona.",
+        "vocabulary_ids": [
+          "word.bon-di",
+          "word.el-se-ciama"
+        ],
+        "exercise_ids": [
+          "lesson.01.salutare-e-dire-un-nome.01",
+          "lesson.01.salutare-e-dire-un-nome.02",
+          "lesson.01.salutare-e-dire-un-nome.03",
+          "lesson.01.salutare-e-dire-un-nome.04",
+          "lesson.01.salutare-e-dire-un-nome.05",
+          "lesson.01.salutare-e-dire-un-nome.06",
+          "lesson.01.salutare-e-dire-un-nome.07",
+          "lesson.01.salutare-e-dire-un-nome.08",
+          "lesson.01.salutare-e-dire-un-nome.09",
+          "lesson.01.salutare-e-dire-un-nome.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.salutare-e-dire-un-nome.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.01.salutare-e-dire-un-nome",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "porta-aria-buffa"
+        ],
+        "type": "choice",
+        "prompt": "Quale saluto scritto nelle lezioni precedenti corrisponde allo stimolo della risposta [bʊn di]?",
+        "answers": [
+          "bon dì"
+        ],
+        "explanation": "Lo stimolo dell’atlante è «buon giorno». Porta scrive bon dì.",
+        "vocabulary_ids": [
+          "word.bon-di"
+        ],
+        "options": [
+          "bon dì",
+          "bon ann",
+          "s’ciavo"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.salutare-e-dire-un-nome.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.01.salutare-e-dire-un-nome",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "A quale vocale italiana si avvicina [ʊ] in [bʊn di]?",
+        "answers": [
+          "u"
+        ],
+        "explanation": "Il simbolo indica una vocale arrotondata vicina alla u.",
+        "vocabulary_ids": [
+          "word.bon-di"
+        ],
+        "options": [
+          "a",
+          "i",
+          "u"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.salutare-e-dire-un-nome.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.01.salutare-e-dire-un-nome",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «El se ciama Marco».",
+        "answers": [
+          "si chiama Marco",
+          "lui si chiama Marco"
+        ],
+        "explanation": "El se ciama dice il nome di un’altra persona.",
+        "vocabulary_ids": [
+          "word.el-se-ciama"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.salutare-e-dire-un-nome.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.01.salutare-e-dire-un-nome",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "A chi si riferisce chi dice «El se ciama Marco»?",
+        "answers": [
+          "A un’altra persona."
+        ],
+        "explanation": "La costruzione del questionario è alla terza persona.",
+        "vocabulary_ids": [
+          "word.el-se-ciama"
+        ],
+        "options": [
+          "A sé stesso.",
+          "A un’altra persona.",
+          "A un gruppo di persone."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.salutare-e-dire-un-nome.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.01.salutare-e-dire-un-nome",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa con la sola parola mancante: «El ___ ciama Marco».",
+        "answers": [
+          "se"
+        ],
+        "explanation": "Se è il pronome che precede ciama in questo modello.",
+        "vocabulary_ids": [
+          "word.el-se-ciama"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.salutare-e-dire-un-nome.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.01.salutare-e-dire-un-nome",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricostruisci «Si chiama Marco» secondo l’esempio didattico.",
+        "answers": [
+          "el se ciama Marco"
+        ],
+        "explanation": "Il nome segue el se ciama.",
+        "vocabulary_ids": [
+          "word.el-se-ciama"
+        ],
+        "tokens": [
+          "Marco",
+          "se",
+          "El",
+          "ciama"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.salutare-e-dire-un-nome.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.01.salutare-e-dire-un-nome",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale nome compare effettivamente nello stimolo «Si chiama …» dell’atlante?",
+        "answers": [
+          "Giuseppe"
+        ],
+        "explanation": "Lo stimolo della carta 80 è «si chiama (Giuseppe)». Marco è il nome dell’esempio didattico.",
+        "vocabulary_ids": [
+          "word.el-se-ciama"
+        ],
+        "options": [
+          "Marco",
+          "Giuseppe",
+          "Luigi"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.salutare-e-dire-un-nome.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.01.salutare-e-dire-un-nome",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale suono apre ciama nella trascrizione ˈtʃamɐ?",
+        "answers": [
+          "Il suono iniziale di «ciao»."
+        ],
+        "explanation": "Il simbolo [tʃ] rappresenta la consonante iniziale di «ciao».",
+        "vocabulary_ids": [
+          "word.el-se-ciama"
+        ],
+        "options": [
+          "Il suono iniziale di «casa».",
+          "Il suono iniziale di «ciao».",
+          "Il suono iniziale di «scena»."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.salutare-e-dire-un-nome.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.01.salutare-e-dire-un-nome",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "error",
+        "prompt": "In «El Marco se ciama» il nome è nella posizione sbagliata per il modello della lezione. Riscrivi l’intera frase.",
+        "answers": [
+          "el se ciama Marco"
+        ],
+        "explanation": "Nel modello il nome viene dopo ciama.",
+        "vocabulary_ids": [
+          "word.el-se-ciama"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.salutare-e-dire-un-nome.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.01.salutare-e-dire-un-nome",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "boolean",
+        "prompt": "La forma «el se ciama» nel corso rende in grafia didattica un esempio trascritto in AFI dall’atlante.",
+        "answers": [
+          "true"
+        ],
+        "explanation": "L’atlante offre la trascrizione fonetica della risposta al questionario.",
+        "vocabulary_ids": [
+          "word.el-se-ciama"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.dove-vai",
+      "kind": "lesson",
+      "position": 8,
+      "published": true,
+      "parent_id": "unit.01",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "tessa-primavera-covini"
+        ],
+        "title": "Dove vai? Distinguere io e tu",
+        "objective": "Riconosci a chi si riferiscono due domande di luogo tratte da fonti diverse.",
+        "theory": "Per «dove vai?» il questionario di Milano riporta [in ˈdue te veː]. La domanda è rivolta a chi ascolta. Nel monologo di Tessa, «doùve voù?» significa invece «dove vado?». Il personaggio parla a sé stesso. Confronta il tratto finale: nella risposta dell’atlante trovi te veː, mentre nel monologo leggi voù. Le due frasi si studiano come modelli interi.",
+        "examples": [
+          {
+            "milanese": "[in ˈdue te veː]",
+            "italian": "dove vai? (risposta orale trascritta nell’atlante)"
+          },
+          {
+            "milanese": "Doùve voù?",
+            "italian": "dove vado? (trascrizione del monologo di Tessa)"
+          }
+        ],
+        "pronunciation": "Nella trascrizione dell’atlante, ˈ precede la sillaba accentata di due e ː segnala che la vocale finale di veː è lunga. L’esercizio di lettura mantiene il testo di Tessa nella grafia della fonte.",
+        "summary": "Sai distinguere una domanda rivolta all’interlocutore da una domanda che chi parla rivolge a sé stesso.",
+        "vocabulary_ids": [
+          "word.in-due-te-ve",
+          "word.douve-vou"
+        ],
+        "exercise_ids": [
+          "lesson.01.dove-vai.01",
+          "lesson.01.dove-vai.02",
+          "lesson.01.dove-vai.03",
+          "lesson.01.dove-vai.04",
+          "lesson.01.dove-vai.05",
+          "lesson.01.dove-vai.06",
+          "lesson.01.dove-vai.07",
+          "lesson.01.dove-vai.08",
+          "lesson.01.dove-vai.09",
+          "lesson.01.dove-vai.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.dove-vai.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.01.dove-vai",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci la risposta trascritta [in ˈdue te veː].",
+        "answers": [
+          "dove vai",
+          "dove vai tu",
+          "tu dove vai"
+        ],
+        "explanation": "Lo stimolo della carta 821 è «dove vai?».",
+        "vocabulary_ids": [
+          "word.in-due-te-ve"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.dove-vai.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.01.dove-vai",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "A chi è rivolta la domanda [in ˈdue te veː]?",
+        "answers": [
+          "A chi ascolta."
+        ],
+        "explanation": "La traduzione contiene «vai», alla seconda persona singolare.",
+        "vocabulary_ids": [
+          "word.in-due-te-ve"
+        ],
+        "options": [
+          "A chi parla.",
+          "A chi ascolta.",
+          "A chi viene nominato nel racconto."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.dove-vai.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.01.dove-vai",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "tessa-primavera-covini"
+        ],
+        "type": "choice",
+        "prompt": "Quale frammento finale trovi nella trascrizione della domanda rivolta a chi ascolta?",
+        "answers": [
+          "te veː"
+        ],
+        "explanation": "La risposta trascritta finisce con te veː.",
+        "vocabulary_ids": [
+          "word.in-due-te-ve"
+        ],
+        "options": [
+          "voù",
+          "te veː",
+          "a spàs"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.dove-vai.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.01.dove-vai",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale simbolo segnala la lunghezza della vocale finale nella risposta dell’atlante?",
+        "answers": [
+          "ː"
+        ],
+        "explanation": "Nel gruppo veː, il simbolo ː segue la vocale.",
+        "vocabulary_ids": [
+          "word.in-due-te-ve"
+        ],
+        "options": [
+          "ˈ",
+          "ː",
+          "̠"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.dove-vai.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.01.dove-vai",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-primavera-covini"
+        ],
+        "type": "choice",
+        "prompt": "Quale domanda fa Tessa nel monologo di Primavera?",
+        "answers": [
+          "Doùve voù?"
+        ],
+        "explanation": "Nel monologo il personaggio si domanda dove andare.",
+        "vocabulary_ids": [
+          "word.douve-vou"
+        ],
+        "options": [
+          "Doùve voù?",
+          "L’è chì?",
+          "El se ciama?"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.dove-vai.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.01.dove-vai",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "tessa-primavera-covini"
+        ],
+        "type": "boolean",
+        "prompt": "Nella traduzione delle due fonti si passa da «io vado» nel monologo a «tu vai» nella domanda dell’atlante.",
+        "answers": [
+          "true"
+        ],
+        "explanation": "Cambia la persona del verbo. Le due domande chiedono entrambe un luogo.",
+        "vocabulary_ids": [
+          "word.in-due-te-ve"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.dove-vai.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.01.dove-vai",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "tessa-primavera-covini"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina ogni domanda alla traduzione corretta.",
+        "answers": [
+          {
+            "in ˈdue te veː": "Dove vai?",
+            "Doùve voù?": "Dove vado?"
+          }
+        ],
+        "explanation": "La prima domanda usa la seconda persona. La seconda usa la prima persona.",
+        "vocabulary_ids": [
+          "word.in-due-te-ve"
+        ],
+        "pairs": [
+          {
+            "left": "in ˈdue te veː"
+          },
+          {
+            "left": "Doùve voù?"
+          }
+        ],
+        "right_options": [
+          "Dove vado?",
+          "Dove vai?"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.dove-vai.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.01.dove-vai",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "tessa-primavera-covini"
+        ],
+        "type": "choice",
+        "prompt": "In entrambe le domande, che tipo di risposta ci si aspetta?",
+        "answers": [
+          "Un luogo."
+        ],
+        "explanation": "Entrambe chiedono la destinazione di chi va.",
+        "vocabulary_ids": [
+          "word.in-due-te-ve"
+        ],
+        "options": [
+          "Un orario.",
+          "Un nome.",
+          "Un luogo."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.dove-vai.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.01.dove-vai",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-primavera-covini"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi la domanda che il personaggio di Tessa rivolge a sé stesso.",
+        "answers": [
+          "doùve voù"
+        ],
+        "explanation": "La domanda del monologo è «doùve voù?».",
+        "vocabulary_ids": [
+          "word.douve-vou"
+        ],
+        "tokens": [
+          "voù?",
+          "Doùve"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.dove-vai.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.01.dove-vai",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Che cosa documenta la carta 821 del punto Milano?",
+        "answers": [
+          "Una risposta orale al questionario."
+        ],
+        "explanation": "Il dataset collega una trascrizione fonetica allo stimolo «dove vai?».",
+        "vocabulary_ids": [
+          "word.in-due-te-ve"
+        ],
+        "options": [
+          "Una risposta orale al questionario.",
+          "Un dialogo spontaneo tra due passanti.",
+          "La traduzione di una poesia."
         ]
       }
     }

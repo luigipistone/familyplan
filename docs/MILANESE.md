@@ -93,6 +93,49 @@ frammenti testuali. Per l’audio, le descrizioni indicano CC BY-NC-ND 4.0
 e i metadati di Internet Archive riportano CC BY-NC-SA 4.0. Nessuna
 traccia è integrata.
 
+### Risposte orali raccolte a Milano
+
+Il dataset *AIS, reloaded*, pubblicato da LiRI (Università di Zurigo),
+è consultabile nei CSV della revisione
+`edcd27193dfb9b6d6ba7fcfe00e79b326b613c6f`. Nel file delle località,
+l’ID interno 125 corrisponde al punto AIS 261, Milano. Nel file delle
+varianti, le righe `present` selezionate sono associate a stimoli di un
+questionario e riportano una trascrizione fonetica e un riferimento WAV.
+Le lezioni lavorano sulle trascrizioni. I file audio corrispondenti non
+sono inclusi nella distribuzione GitHub. [Dataset e descrizione](https://github.com/liri-uzh/AIS-reloaded-dataset/tree/edcd27193dfb9b6d6ba7fcfe00e79b326b613c6f)
+
+| Carta AIS | ID della riga | Stimolo | Risposta trascritta |
+| --- | ---: | --- | --- |
+| 738 | 265068 | Buon giorno! | `bʊn di` |
+| 80 | 247797 | Si chiama (Giuseppe) | `el s̠e ˈtʃamɐ ( dʒyˈz̠ɛp )` |
+| 821 | 65672 | Dove vai? | `in ˈdue te veː` |
+| 137 | 18431 | Il cuore | `el kœːr` |
+| 1132 | 57767 | L’uovo, le uova | `l øːf` |
+| 1013 | 205725 | Sono digiuno (fin da iersera) | `ʊ ˈmiŋɡɐ manˈdʒaː` |
+
+Le ultime tre righe forniscono un riscontro ulteriore per *coeur*, *oeuv*
+e *minga* in contesti elicitati. Per *coeur*, l’atlante usa `œ` e la
+voce lessicografica citata nella prima lezione usa `ø`. Si mantengono le
+due trascrizioni con la rispettiva attribuzione.
+
+La ricerca per conversazioni e interviste su Internet Archive non ha
+prodotto un campione verificabile di milanese cittadino spontaneo. Il
+progetto *West Lombard (Milanese dialect)* di HSE è accessibile e
+identifica chiaramente i testi come articoli di Wikipedia in lombardo.
+La raccolta *Wikitongues* indicizzata da Archive.org restituisce un
+campione identificato come bresciano. Entrambe le fonti sono state
+controllate per identificare la varietà e il tipo di materiale.
+[Progetto HSE](https://github.com/eaklykova/lombard_milanes_2021)
+· [Campione Wikitongues](https://archive.org/details/Nicole_20200908_lmo)
+
+I siti di AESS, Lombardia Beni Culturali e Lingua Lombarda hanno
+restituito 403 dal proxy Cloud. La richiesta di accesso per questi
+tre domini non si è conclusa con una conferma. La configurazione è
+rimasta invariata. I cataloghi sono piste per la ricerca.
+[AESS](https://www.aess.regione.lombardia.it/)
+· [Lombardia Beni Culturali](https://www.lombardiabeniculturali.it/)
+· [Lingua Lombarda](https://www.lingualombarda.it/)
+
 ### Lezioni della prima unità
 
 1. **Leggere oeu e sci** introduce quattro parole e le relative indicazioni
@@ -115,6 +158,12 @@ traccia è integrata.
    nella trascrizione bilingue di *Primavera*.
 6. **Richiamare l’attenzione con vàrda** distingue un invito a guardare
    da un’indicazione di luogo nella trascrizione di *A Carlo Porta*.
+
+7. **Salutare e dire come si chiama qualcuno** confronta *bon dì* con
+   un riscontro orale e introduce il modello *el se ciama*. La frase
+   con Marco è un esempio didattico costruito da quel modello.
+8. **Dove vai? Distinguere io e tu** confronta una domanda trascritta
+   dall’atlante con il monologo già studiato di Tessa.
 
 Ogni lezione contiene 10 esercizi. Nelle prime due si segue la grafia
 classica attestata e si indicano le alternative documentate, ad esempio
@@ -154,10 +203,10 @@ validata.
 | Contenuto | Incluso | Obiettivo richiesto |
 | --- | ---: | ---: |
 | Voci di riferimento storico | 50 (44 Cherubini, 2 formule da Porta e 4 espressioni da Tessa) | Non sostituiscono il lessico del corso |
-| Voci del percorso pilota con riscontro lessicografico o testuale | 8 | 1.000 |
+| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 10 | 1.000 |
 | Unità didattiche nel catalogo | 1 parziale | 12 |
-| Lezioni complete nei contenuti pilota | 6 | 120 |
-| Esercizi didattici | 60 | 1.500 |
+| Lezioni complete nei contenuti pilota | 8 | 120 |
+| Esercizi didattici | 80 | 1.500 |
 | Test di unità | 0 | 12 |
 | Schede grammaticali | 1 | 40 |
 | Modi di dire e proverbi | 0 | 100 |
@@ -216,7 +265,7 @@ in questi conteggi. Non copiarli nel catalogo o in produzione.
 
 Il catalogo è `resources/content/milanese/course.json`. Le 12 unità desiderate
 sono elencate nel piano editoriale nei metadati. Il catalogo contiene i
-record didattici delle prime sei lezioni dell’unità 1. Ogni record pubblicato deve avere fonte consultata e stato
+record didattici delle prime otto lezioni dell’unità 1. Ogni record pubblicato deve avere fonte consultata e stato
 di verifica; ogni lezione deve avere teoria, obiettivo, pronuncia, esempi,
 vocaboli e 10–15 esercizi effettivi. ID stabili, niente duplicazioni di esercizi
 per incrementare il conteggio. Le voci storiche sono marcate
@@ -291,7 +340,7 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 
 - `milanese:import --check` passa. Due importazioni consecutive in SQLite
   isolato restituiscono gli stessi conteggi.
-- PHPUnit passa con 53 test e 488 asserzioni. Il test delle lezioni pilota usa
-  l’API del corso, verifica lo sblocco sequenziale e completa i 60 esercizi.
+- PHPUnit passa con 53 test e 540 asserzioni. Il test delle lezioni pilota usa
+  l’API del corso, verifica lo sblocco sequenziale e completa gli 80 esercizi.
 - `milanese:verify-course` restituisce il codice 1 previsto per il corso
-  incompleto. Mancano ancora 114 lezioni e tutti i test finali di unità.
+  incompleto. Mancano ancora 112 lezioni e tutti i test finali di unità.
