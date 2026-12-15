@@ -217,12 +217,12 @@ class MilaneseLearningTest extends TestCase
         $historical = array_filter($catalog['records'], fn ($record) => $record['kind'] === 'vocabulary'
             && ($record['body']['scope'] ?? null) === 'historical-reference'
             && $record['published']);
-        $this->assertCount(44, $historical);
+        $this->assertCount(44, array_filter($historical, fn ($record) => str_starts_with($record['id'], 'historical.cherubini.')));
         $this->assertSame($counts['vocabulary'] - count($historical), $report['curriculum_counts']['vocabulary']);
         $this->assertFalse($report['ready']);
         foreach ($historical as $record) {
             $this->assertNotEmpty($record['body']['source_locator']);
-            $this->assertNull($record['body']['audio']);
+            $this->assertNull($record['body']['audio'] ?? null);
         }
     }
 
@@ -235,9 +235,20 @@ class MilaneseLearningTest extends TestCase
         $lessons = [
             'lesson.01.leggere-i-suoni' => ['oeu', 'uovo', '/f/', 'oeu', 'true', 'sciura', 'sciura', '/u/', 'signore', 'cœur'],
             'lesson.01.bon-e-minga' => ['È gustoso.', 'capace', 'Subito dopo l’è.', 'minga', 'non sa scrivere', 'de', 'false', 'bun', 'Sulla prima.', ['l’è', 'propi', 'bon']],
+            'lesson.01.saluti-in-porta' => [
+                'bon dì', 'buon anno e buon giorno', 'dì', 's’ciavo', 'Ciao', "s'ciavo", 'sciura',
+                ['bon', 'dì,', 'sciura'], 'true', 'buongiorno signora',
+            ],
+            'lesson.01.riconoscere-el-milanes' => [
+                'La lingua milanese.', 'el', 'con il milanese', ['con', 'el', 'milanes'], 'animai',
+                'la fattoria degli animali', 'animai',
+                ['el milanes' => 'il milanese', 'la fattoria' => 'la fattoria', 'animai' => 'animali'],
+                'la fattoria', 'Animai compare nel titolo di una traduzione milanese.',
+            ],
         ];
-        $this->postJson(route('milanese.start'), ['lesson_id' => 'lesson.01.bon-e-minga'])
-            ->assertForbidden();
+        foreach (array_slice(array_keys($lessons), 1) as $lockedLesson) {
+            $this->postJson(route('milanese.start'), ['lesson_id' => $lockedLesson])->assertForbidden();
+        }
 
         foreach ($lessons as $lessonId => $answers) {
             $session = $this->postJson(route('milanese.start'), ['lesson_id' => $lessonId])

@@ -118,6 +118,36 @@
       "consulted": true,
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.it",
       "note": "Consultate la sezione lombarda, le indicazioni di pronuncia e le varianti presenti nella revisione citata. Testi didattici ed esercizi scritti per il corso."
+    },
+    {
+      "id": "porta-aria-buffa",
+      "title": "Carlo Porta, Aria buffa",
+      "url": "https://it.wikisource.org/w/index.php?oldid=3745599",
+      "consulted": true,
+      "note": "Battuta dell’Uomo, «la saludi, bon ann e bon dì». Originale in pubblico dominio; trascrizione Wikisource.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
+    },
+    {
+      "id": "porta-ghittin",
+      "title": "Carlo Porta, Nò Ghittin: no sont capazz",
+      "url": "https://it.wikisource.org/w/index.php?oldid=3745570",
+      "consulted": true,
+      "note": "Passi «S’ciavo Ghitta» e «Affar faa, bon dì sciuria». Originale in pubblico dominio; trascrizione Wikisource.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
+    },
+    {
+      "id": "filologico-rivera-2022",
+      "title": "Valerio Premuroso, ricordo di Giuliana Rivera, 12 dicembre 2022",
+      "url": "https://www.filologico.it/archivio/",
+      "consulted": true,
+      "note": "Sezione «Ricordi», paragrafo sulla parlata meneghina. Breve citazione «con el milanes» da una testimonianza firmata. Attestazione scritta recente; il ricordo riguarda anche esibizioni in milanese."
+    },
+    {
+      "id": "filologico-animai-2026",
+      "title": "Circolo Filologico Milanese, Comunicazioni sulle festività 2026 e sui volumi disponibili",
+      "url": "https://www.filologico.it/comunicazioni/",
+      "consulted": true,
+      "note": "Elenco dei volumi disponibili: «La fattoria di animai», traduzione del Circolo di Animal Farm con testo italiano a fronte, edizione La Vita Felice. Si cita solo il titolo bibliografico."
     }
   ],
   "records": [
@@ -1927,6 +1957,714 @@
             "milanese": "l’è minga bon de scriv",
             "italian": "non è capace di scrivere"
           }
+        ]
+      }
+    },
+    {
+      "id": "word.bon-di",
+      "kind": "vocabulary",
+      "position": 51,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "porta-aria-buffa",
+          "porta-ghittin"
+        ],
+        "milanese": "bon dì",
+        "italian": "buongiorno, buon giorno",
+        "category": "formula di saluto",
+        "register": "attestazione letteraria storica",
+        "scope": "historical-reference",
+        "source_locator": "Battuta dell’Uomo in Aria buffa e saluto a Ghitta nel secondo testo.",
+        "usage_note": "Il corso mantiene le due parole e l’accento grave sulla ì di dì.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.sciavo",
+      "kind": "vocabulary",
+      "position": 52,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "porta-ghittin"
+        ],
+        "milanese": "s’ciavo",
+        "italian": "ciao, formula di congedo",
+        "category": "formula di saluto",
+        "register": "attestazione letteraria storica",
+        "scope": "historical-reference",
+        "source_locator": "Passo «S’ciavo Ghitta... corri via».",
+        "usage_note": "L’apostrofo fa parte della grafia della fonte.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.el-milanes",
+      "kind": "vocabulary",
+      "position": 53,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "filologico-rivera-2022"
+        ],
+        "milanese": "el milanes",
+        "italian": "il milanese (la lingua)",
+        "category": "espressione nominale",
+        "register": "attestazione scritta contemporanea",
+        "scope": "curriculum",
+        "source_locator": "Ricordi, paragrafo sulle esibizioni al Circolo.",
+        "usage_note": "L’espressione citata nel ricordo è «con el milanes».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.animai",
+      "kind": "vocabulary",
+      "position": 54,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "filologico-animai-2026"
+        ],
+        "milanese": "animai",
+        "italian": "animali",
+        "category": "sostantivo plurale",
+        "register": "attestazione editoriale contemporanea",
+        "scope": "curriculum",
+        "source_locator": "Titolo «La fattoria di animai», elenco dei volumi.",
+        "usage_note": "La traduzione italiana del titolo aiuta a riconoscere il significato in questo contesto.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "lesson.01.saluti-in-porta",
+      "kind": "lesson",
+      "position": 3,
+      "published": true,
+      "parent_id": "unit.01",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "porta-aria-buffa",
+          "porta-ghittin",
+          "wikizionario-sciura"
+        ],
+        "title": "Salutare con bon dì",
+        "objective": "Riconosci bon dì e s’ciavo in due scene di Carlo Porta e usa la grafia studiata.",
+        "theory": "In Aria buffa uno dei personaggi chiude il suo intervento con bon ann e bon dì, «buon anno e buon giorno». Nell’altro testo, il personaggio si congeda da Ghitta con s’ciavo e poi usa bon dì. Le due scene mostrano il saluto al momento di separarsi. «Bon dì, sciura» è un esempio didattico che unisce il saluto di Porta e il titolo di rispetto già visto.",
+        "examples": [
+          {
+            "milanese": "bon ann e bon dì",
+            "italian": "buon anno e buon giorno (Porta, Aria buffa)"
+          },
+          {
+            "milanese": "S’ciavo Ghitta…",
+            "italian": "Ciao, Ghitta… (Porta, Nò Ghittin)"
+          },
+          {
+            "milanese": "Bon dì, sciura!",
+            "italian": "Buongiorno, signora! (esempio didattico)"
+          }
+        ],
+        "pronunciation": "Dì ha una sola sillaba e porta l’accento grafico sulla ì. Per bon e sciura, riprendi le pronunce delle schede precedenti. Per s’ciavo, qui si studia la grafia di Porta.",
+        "summary": "Hai riconosciuto due formule di saluto in Porta e scritto bon dì con l’accento.",
+        "vocabulary_ids": [
+          "word.bon-di",
+          "word.sciavo",
+          "word.sciura"
+        ],
+        "exercise_ids": [
+          "lesson.01.saluti-in-porta.01",
+          "lesson.01.saluti-in-porta.02",
+          "lesson.01.saluti-in-porta.03",
+          "lesson.01.saluti-in-porta.04",
+          "lesson.01.saluti-in-porta.05",
+          "lesson.01.saluti-in-porta.06",
+          "lesson.01.saluti-in-porta.07",
+          "lesson.01.saluti-in-porta.08",
+          "lesson.01.saluti-in-porta.09",
+          "lesson.01.saluti-in-porta.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.saluti-in-porta.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.01.saluti-in-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "porta-aria-buffa"
+        ],
+        "type": "choice",
+        "prompt": "Quale parte di «bon ann e bon dì» augura una buona giornata?",
+        "answers": [
+          "bon dì"
+        ],
+        "explanation": "Bon dì corrisponde a «buon giorno». Bon ann augura invece un buon anno.",
+        "vocabulary_ids": [
+          "word.bon-di"
+        ],
+        "options": [
+          "bon ann",
+          "bon dì",
+          "ann e"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.saluti-in-porta.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.01.saluti-in-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "porta-aria-buffa"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «bon ann e bon dì».",
+        "answers": [
+          "buon anno e buongiorno",
+          "buon anno e buon giorno"
+        ],
+        "explanation": "Sono due auguri coordinati dalla e.",
+        "vocabulary_ids": [
+          "word.bon-di"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.saluti-in-porta.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.01.saluti-in-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "porta-aria-buffa",
+          "porta-ghittin"
+        ],
+        "type": "cloze",
+        "prompt": "Completa il saluto «bon __». Scrivi la parola con l’accento della fonte.",
+        "answers": [
+          "dì"
+        ],
+        "explanation": "La grafia documentata è bon dì.",
+        "vocabulary_ids": [
+          "word.bon-di"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.saluti-in-porta.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.01.saluti-in-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "porta-ghittin"
+        ],
+        "type": "choice",
+        "prompt": "Quale parola accompagna il nome di Ghitta quando il personaggio si congeda?",
+        "answers": [
+          "s’ciavo"
+        ],
+        "explanation": "Porta scrive «S’ciavo Ghitta... corri via».",
+        "vocabulary_ids": [
+          "word.sciavo"
+        ],
+        "options": [
+          "bon",
+          "s’ciavo",
+          "minga"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.saluti-in-porta.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.01.saluti-in-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "porta-ghittin"
+        ],
+        "type": "choice",
+        "prompt": "Nella scena con Ghitta, come traduci «S’ciavo»?",
+        "answers": [
+          "Ciao"
+        ],
+        "explanation": "È una formula di saluto usata al congedo nella scena.",
+        "vocabulary_ids": [
+          "word.sciavo"
+        ],
+        "options": [
+          "Prego",
+          "Grazie",
+          "Ciao"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.saluti-in-porta.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.01.saluti-in-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "porta-ghittin"
+        ],
+        "type": "error",
+        "prompt": "Nella grafia di Porta manca un segno in «sciavo». Riscrivi la parola intera.",
+        "answers": [
+          "s’ciavo"
+        ],
+        "explanation": "Nella fonte l’apostrofo va fra la s e la c.",
+        "vocabulary_ids": [
+          "word.sciavo"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.saluti-in-porta.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.01.saluti-in-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-sciura"
+        ],
+        "type": "choice",
+        "prompt": "Quale titolo di rispetto completerebbe «Bon dì, ___!» rivolto a una signora?",
+        "answers": [
+          "sciura"
+        ],
+        "explanation": "Sciura è il titolo femminile studiato nella prima lezione.",
+        "vocabulary_ids": [
+          "word.sciura"
+        ],
+        "options": [
+          "sciur",
+          "sciura",
+          "s’ciavo"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.saluti-in-porta.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.01.saluti-in-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "porta-aria-buffa",
+          "wikizionario-sciura"
+        ],
+        "type": "order",
+        "prompt": "Ricostruisci «Buongiorno, signora!» usando il modello della lezione.",
+        "answers": [
+          "bon dì, sciura"
+        ],
+        "explanation": "Il saluto precede il titolo. La virgola separa la persona a cui ci si rivolge.",
+        "vocabulary_ids": [
+          "word.bon-di",
+          "word.sciura"
+        ],
+        "tokens": [
+          "sciura",
+          "dì,",
+          "bon"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.saluti-in-porta.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.01.saluti-in-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "porta-aria-buffa"
+        ],
+        "type": "boolean",
+        "prompt": "In Aria buffa, bon dì chiude la battuta dell’Uomo.",
+        "answers": [
+          "true"
+        ],
+        "explanation": "La battuta termina con «la saludi, bon ann e bon dì».",
+        "vocabulary_ids": [
+          "word.bon-di"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.saluti-in-porta.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.01.saluti-in-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "porta-aria-buffa",
+          "wikizionario-sciura"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci il saluto didattico «Bon dì, sciura!».",
+        "answers": [
+          "buongiorno, signora",
+          "buon giorno, signora",
+          "buongiorno signora",
+          "buon giorno signora"
+        ],
+        "explanation": "Bon dì è il saluto e sciura significa «signora».",
+        "vocabulary_ids": [
+          "word.bon-di",
+          "word.sciura"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.riconoscere-el-milanes",
+      "kind": "lesson",
+      "position": 4,
+      "published": true,
+      "parent_id": "unit.01",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "filologico-rivera-2022",
+          "filologico-animai-2026"
+        ],
+        "title": "Riconoscere el milanes in un testo di oggi",
+        "objective": "Riconosci il nome della lingua e orientati in due brevi esempi scritti del Circolo Filologico.",
+        "theory": "In un ricordo di Giuliana Rivera del 2022, Valerio Premuroso usa «con el milanes» parlando della dimestichezza dell’attrice con la parlata meneghina. Qui el milanes indica la lingua. Nel titolo della traduzione del Circolo «La fattoria di animai», animai corrisponde ad «animali». Osserva gli articoli nei due esempi: el in el milanes e la in la fattoria. In italiano diventano «il milanese» e «la fattoria».",
+        "examples": [
+          {
+            "milanese": "con el milanes",
+            "italian": "con il milanese (Valerio Premuroso, Ricordi, 2022)"
+          },
+          {
+            "milanese": "La fattoria di animai",
+            "italian": "La fattoria degli animali (titolo della traduzione del Circolo)"
+          }
+        ],
+        "pronunciation": "Leggi separando con | el | milanes e la | fattoria | di | animai. Questi esempi documentano lo scritto. L’attività riguarda la lettura delle parole nella grafia della fonte.",
+        "summary": "Hai riconosciuto el milanes come nome della lingua e animai in un titolo bilingue.",
+        "vocabulary_ids": [
+          "word.el-milanes",
+          "word.animai"
+        ],
+        "exercise_ids": [
+          "lesson.01.riconoscere-el-milanes.01",
+          "lesson.01.riconoscere-el-milanes.02",
+          "lesson.01.riconoscere-el-milanes.03",
+          "lesson.01.riconoscere-el-milanes.04",
+          "lesson.01.riconoscere-el-milanes.05",
+          "lesson.01.riconoscere-el-milanes.06",
+          "lesson.01.riconoscere-el-milanes.07",
+          "lesson.01.riconoscere-el-milanes.08",
+          "lesson.01.riconoscere-el-milanes.09",
+          "lesson.01.riconoscere-el-milanes.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.riconoscere-el-milanes.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.01.riconoscere-el-milanes",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "filologico-rivera-2022"
+        ],
+        "type": "choice",
+        "prompt": "Che cosa indica «el milanes» nel ricordo di Giuliana Rivera?",
+        "answers": [
+          "La lingua milanese."
+        ],
+        "explanation": "Il passaggio riguarda la parlata meneghina usata dall’attrice.",
+        "vocabulary_ids": [
+          "word.el-milanes"
+        ],
+        "options": [
+          "La città di Milano.",
+          "La lingua milanese.",
+          "Un abitante di Milano."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.riconoscere-el-milanes.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.01.riconoscere-el-milanes",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "filologico-rivera-2022"
+        ],
+        "type": "cloze",
+        "prompt": "Completa la grafia citata nel ricordo: «__ milanes». Scrivi solo l’articolo.",
+        "answers": [
+          "el"
+        ],
+        "explanation": "Nel ricordo l’articolo è el.",
+        "vocabulary_ids": [
+          "word.el-milanes"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.riconoscere-el-milanes.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.01.riconoscere-el-milanes",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "filologico-rivera-2022"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «con el milanes» nel senso usato nel ricordo.",
+        "answers": [
+          "con il milanese",
+          "con la lingua milanese"
+        ],
+        "explanation": "Con introduce la lingua che l’attrice usa con dimestichezza.",
+        "vocabulary_ids": [
+          "word.el-milanes"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.riconoscere-el-milanes.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.01.riconoscere-el-milanes",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "filologico-rivera-2022"
+        ],
+        "type": "order",
+        "prompt": "Ricostruisci la citazione «con il milanese» nella grafia del ricordo.",
+        "answers": [
+          "con el milanes"
+        ],
+        "explanation": "Il gruppo el milanes viene dopo con.",
+        "vocabulary_ids": [
+          "word.el-milanes"
+        ],
+        "tokens": [
+          "el",
+          "milanes",
+          "con"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.riconoscere-el-milanes.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.01.riconoscere-el-milanes",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "filologico-animai-2026"
+        ],
+        "type": "choice",
+        "prompt": "Nel titolo della traduzione, quale parola corrisponde ad «animali»?",
+        "answers": [
+          "animai"
+        ],
+        "explanation": "Nel titolo italiano si legge «degli animali».",
+        "vocabulary_ids": [
+          "word.animai"
+        ],
+        "options": [
+          "la",
+          "fattoria",
+          "animai"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.riconoscere-el-milanes.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.01.riconoscere-el-milanes",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "filologico-animai-2026"
+        ],
+        "type": "translate_it",
+        "prompt": "Qual è il titolo italiano del libro «La fattoria di animai»?",
+        "answers": [
+          "la fattoria degli animali"
+        ],
+        "explanation": "Il titolo appartiene alla traduzione milanese del libro di George Orwell.",
+        "vocabulary_ids": [
+          "word.animai"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.riconoscere-el-milanes.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.01.riconoscere-el-milanes",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "filologico-animai-2026"
+        ],
+        "type": "error",
+        "prompt": "Nella trascrizione «La fattoria di animali» è stata italianizzata l’ultima parola. Riportala come nel titolo milanese.",
+        "answers": [
+          "animai"
+        ],
+        "explanation": "Il titolo pubblicato dal Circolo ha animai, senza la l della forma italiana.",
+        "vocabulary_ids": [
+          "word.animai"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.riconoscere-el-milanes.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.01.riconoscere-el-milanes",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "filologico-rivera-2022",
+          "filologico-animai-2026"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina i gruppi al significato italiano che hanno negli esempi.",
+        "answers": [
+          {
+            "el milanes": "il milanese",
+            "la fattoria": "la fattoria",
+            "animai": "animali"
+          }
+        ],
+        "explanation": "I due testi permettono di allineare i gruppi ai rispettivi significati.",
+        "vocabulary_ids": [
+          "word.el-milanes",
+          "word.animai"
+        ],
+        "pairs": [
+          {
+            "left": "el milanes"
+          },
+          {
+            "left": "la fattoria"
+          },
+          {
+            "left": "animai"
+          }
+        ],
+        "right_options": [
+          "animali",
+          "il milanese",
+          "la fattoria"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.riconoscere-el-milanes.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.01.riconoscere-el-milanes",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "filologico-rivera-2022",
+          "filologico-animai-2026"
+        ],
+        "type": "choice",
+        "prompt": "Quale gruppo ha lo stesso articolo che trovi nella sua traduzione italiana?",
+        "answers": [
+          "la fattoria"
+        ],
+        "explanation": "La si legge sia nel titolo milanese sia in quello italiano. El corrisponde invece a il.",
+        "vocabulary_ids": [
+          "word.el-milanes",
+          "word.animai"
+        ],
+        "options": [
+          "el milanes",
+          "la fattoria"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.riconoscere-el-milanes.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.01.riconoscere-el-milanes",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "filologico-animai-2026"
+        ],
+        "type": "choice",
+        "prompt": "Quale affermazione puoi verificare leggendo la comunicazione del Circolo?",
+        "answers": [
+          "Animai compare nel titolo di una traduzione milanese."
+        ],
+        "explanation": "La comunicazione documenta il titolo e la provenienza della traduzione.",
+        "vocabulary_ids": [
+          "word.animai"
+        ],
+        "options": [
+          "Animai compare nel titolo di una traduzione milanese.",
+          "La comunicazione fornisce una registrazione della parola.",
+          "La comunicazione misura quanto spesso si usa la parola a Milano."
         ]
       }
     }

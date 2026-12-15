@@ -45,14 +45,48 @@ file di Angiolini e Cherubini reindirizza rispettivamente a
   [Angiolini](https://archive.org/details/vocabolariomilan00angiuoft)
   · [Cherubini](https://archive.org/details/vocabolariomilan01cher)
 
-La prima unità contiene due lezioni pilota, **Leggere oeu e sci** e
-**Dire «buono» e negare con minga**, con 10 esercizi ciascuna e una scheda
-sulla posizione di *minga*. La scelta editoriale è usare le grafie classiche
-attestate e riportare le alternative dove documentate, ad esempio
-*coeur / cœur / cör* e *bon / bun*. La pronuncia è attribuita alle singole
-voci. I sei lemmi pilota sono verificati rispetto alle fonti citate.
-La diffusione e il registro nel parlato cittadino di oggi restano da
-confermare con una fonte contemporanea indipendente.
+### Riscontro indipendente nell’uso scritto recente
+
+- **Valerio Premuroso, ricordo di Giuliana Rivera, 12 dicembre 2022.**
+  Nella sezione «Ricordi», il paragrafo sulle esibizioni dell’attrice usa
+  «con el milanes» per riferirsi alla parlata meneghina. La testimonianza
+  firmata del Circolo Filologico Milanese documenta l’espressione scritta e
+  riferisce che Rivera recitava anche in milanese. La citazione nel corso
+  è limitata alle tre parole. [Archivio del Circolo](https://www.filologico.it/archivio/)
+- **Circolo Filologico Milanese, comunicazione di fine 2026.**
+  L’avviso sulle festività elenca *La fattoria di animai*, traduzione
+  milanese di *Animal Farm* curata dal Circolo, con testo italiano a
+  fronte, edizione La Vita Felice. La citazione si limita al titolo
+  pubblicato nell’avviso. [Comunicazioni del Circolo](https://www.filologico.it/comunicazioni/)
+
+Questi riscontri sono indipendenti da Wikizionario e dai dizionari storici.
+Documentano due usi scritti in un contesto culturale milanese. La frequenza
+nel parlato spontaneo, le pronunce contemporanee e l’uso odierno delle sei
+voci delle prime due lezioni restano da verificare. Dal Cloud, i siti di
+Lingua Lombarda e La Vita Felice hanno risposto con 403 al tunnel.
+
+### Lezioni della prima unità
+
+1. **Leggere oeu e sci** introduce quattro parole e le relative indicazioni
+   di pronuncia.
+2. **Dire «buono» e negare con minga** distingue i sensi di *bon* e riprende
+   la posizione di *minga* in una scheda.
+3. **Salutare con bon dì** legge due scene di Carlo Porta. *Bon dì* e
+   *s’ciavo* sono registrati come formule storiche e restano fuori dal
+   conteggio del lessico del corso. «Bon dì, sciura!» è un esempio
+   didattico costruito a partire dalle forme documentate.
+   [Aria buffa, revisione 3745599](https://it.wikisource.org/w/index.php?oldid=3745599)
+   · [Nò Ghittin, revisione 3745570](https://it.wikisource.org/w/index.php?oldid=3745570)
+4. **Riconoscere el milanes in un testo di oggi** legge il nome della lingua
+   nel ricordo firmato e riconosce *animai* nel titolo del Circolo. Gli
+   esercizi mantengono le grafie dei due documenti.
+   [Archivio del Circolo](https://www.filologico.it/archivio/)
+   · [Comunicazioni del Circolo](https://www.filologico.it/comunicazioni/)
+
+Ogni lezione contiene 10 esercizi. Nelle prime due si segue la grafia
+classica attestata e si indicano le alternative documentate, ad esempio
+*coeur / cœur / cör* e *bon / bun*. Le due nuove lezioni conservano la
+grafia dei rispettivi esempi scritti.
 
 ### Consultazione effettiva
 
@@ -86,11 +120,11 @@ validata.
 
 | Contenuto | Incluso | Obiettivo richiesto |
 | --- | ---: | ---: |
-| Voci di riferimento storico | 44 | Non sostituiscono il lessico del corso |
-| Vocaboli del percorso pilota con riscontro lessicografico | 6 | 1.000 |
+| Voci di riferimento storico | 46 (44 Cherubini e 2 formule da Porta) | Non sostituiscono il lessico del corso |
+| Voci del percorso pilota con riscontro lessicografico o testuale | 8 | 1.000 |
 | Unità didattiche nel catalogo | 1 parziale | 12 |
-| Lezioni complete nei contenuti pilota | 2 | 120 |
-| Esercizi didattici | 20 | 1.500 |
+| Lezioni complete nei contenuti pilota | 4 | 120 |
+| Esercizi didattici | 40 | 1.500 |
 | Test di unità | 0 | 12 |
 | Schede grammaticali | 1 | 40 |
 | Modi di dire e proverbi | 0 | 100 |
@@ -149,7 +183,7 @@ in questi conteggi. Non copiarli nel catalogo o in produzione.
 
 Il catalogo è `resources/content/milanese/course.json`. Le 12 unità desiderate
 sono elencate nel piano editoriale nei metadati. Il catalogo contiene i
-record didattici delle prime due lezioni dell’unità 1. Ogni record pubblicato deve avere fonte consultata e stato
+record didattici delle prime quattro lezioni dell’unità 1. Ogni record pubblicato deve avere fonte consultata e stato
 di verifica; ogni lezione deve avere teoria, obiettivo, pronuncia, esempi,
 vocaboli e 10–15 esercizi effettivi. ID stabili, niente duplicazioni di esercizi
 per incrementare il conteggio. Le voci storiche sono marcate
@@ -165,7 +199,7 @@ corso sia completo.
 `milanese:verify-course` controlla i minimi quantitativi e la struttura per unità:
 **deve terminare con codice 1 nello stato attuale**. Non rimuovere il controllo o
 abbassare le soglie per farlo passare. Il report distingue il conteggio complessivo del dizionario dal conteggio del
-corso: i 44 lemmi storici sono esclusi automaticamente dal minimo di 1.000
+corso: le 46 voci storiche sono escluse automaticamente dal minimo di 1.000
 vocaboli del corso moderno.
 
 ## Verifiche e ripresa
@@ -224,7 +258,7 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 
 - `milanese:import --check` passa. Due importazioni consecutive in SQLite
   isolato restituiscono gli stessi conteggi.
-- PHPUnit passa con 53 test e 372 asserzioni. Il test delle lezioni pilota usa
-  l’API del corso, verifica lo sblocco sequenziale e completa i 20 esercizi.
+- PHPUnit passa con 53 test e 428 asserzioni. Il test delle lezioni pilota usa
+  l’API del corso, verifica lo sblocco sequenziale e completa i 40 esercizi.
 - `milanese:verify-course` restituisce il codice 1 previsto per il corso
-  incompleto. Mancano ancora 118 lezioni e tutti i test finali di unità.
+  incompleto. Mancano ancora 116 lezioni e tutti i test finali di unità.
