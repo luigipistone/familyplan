@@ -4029,6 +4029,1114 @@
           "La traduzione di una poesia."
         ]
       }
+    },
+    {
+      "id": "word.spetta-un-moment",
+      "kind": "vocabulary",
+      "position": 61,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "spetta un moment",
+        "italian": "aspetta un momento",
+        "category": "formula d’attesa",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[s̠ˈpɛtɐ um muˈmẽːnt]",
+        "source_locator": "Milano 261, carta 1642, riga ID 269370",
+        "usage_note": "Grafia didattica per la risposta allo stimolo «Aspetta un tantino!». Il gruppo AFI [um] precede la m di moment.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "dialogue.01.alla-porta",
+      "kind": "dialogue",
+      "position": 1,
+      "published": true,
+      "parent_id": "unit.01",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "porta-aria-buffa",
+          "wikizionario-sciura",
+          "ais-reloaded-milano-present",
+          "tessa-a-carlo-porta-covini"
+        ],
+        "title": "Alla porta (dialogo didattico)",
+        "lines": [
+          {
+            "speaker": "Visitatore",
+            "milanese": "Bon dì, sciura!",
+            "italian": "Buongiorno, signora!"
+          },
+          {
+            "speaker": "Padrona di casa",
+            "milanese": "Bon dì! Spetta un moment.",
+            "italian": "Buongiorno! Aspetta un momento."
+          },
+          {
+            "speaker": "Padrona di casa",
+            "milanese": "Vàrda, l’è chì!",
+            "italian": "Guarda, è qui!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.chiedere-di-aspettare",
+      "kind": "lesson",
+      "position": 9,
+      "published": true,
+      "parent_id": "unit.01",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "tessa-a-carlo-porta-covini"
+        ],
+        "title": "Chiedere di aspettare un momento",
+        "objective": "Riconosci e usa una richiesta breve di attesa rivolta a una persona.",
+        "theory": "Alla richiesta di tradurre «Aspetta un tantino!», l’atlante AIS, reloaded registra per Milano una risposta trascritta [s̠ˈpɛtɐ um muˈmẽːnt]. In questa lezione la scriviamo spetta un moment. Spetta chiede di aspettare, mentre un moment indica per quanto. Confronta la funzione con vàrda, già incontrato in Tessa: entrambe sono richieste dirette, ma la seconda invita a guardare.",
+        "examples": [
+          {
+            "milanese": "Spetta un moment!",
+            "italian": "Aspetta un momento!"
+          },
+          {
+            "milanese": "Vàrda!",
+            "italian": "Guarda!"
+          }
+        ],
+        "pronunciation": "Nella trascrizione d’atlante, [ˈpɛ] è la sillaba accentata di [s̠ˈpɛtɐ]. In [um muˈmẽːnt] si legge [m] alla fine dell’articolo, subito prima della [m] iniziale della parola successiva. La grafia didattica usa un.",
+        "summary": "Puoi chiedere a qualcuno di aspettare con spetta un moment e distinguere la richiesta da vàrda.",
+        "vocabulary_ids": [
+          "word.spetta-un-moment",
+          "word.varda"
+        ],
+        "exercise_ids": [
+          "lesson.01.chiedere-di-aspettare.01",
+          "lesson.01.chiedere-di-aspettare.02",
+          "lesson.01.chiedere-di-aspettare.03",
+          "lesson.01.chiedere-di-aspettare.04",
+          "lesson.01.chiedere-di-aspettare.05",
+          "lesson.01.chiedere-di-aspettare.06",
+          "lesson.01.chiedere-di-aspettare.07",
+          "lesson.01.chiedere-di-aspettare.08",
+          "lesson.01.chiedere-di-aspettare.09",
+          "lesson.01.chiedere-di-aspettare.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.chiedere-di-aspettare.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.01.chiedere-di-aspettare",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale richiesta fai con «Spetta un moment»?",
+        "answers": [
+          "Di aspettare un po’."
+        ],
+        "explanation": "Spetta è la richiesta di aspettare.",
+        "vocabulary_ids": [
+          "word.spetta-un-moment"
+        ],
+        "options": [
+          "Di aspettare un po’.",
+          "Di dire il proprio nome.",
+          "Di guardare qui."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.chiedere-di-aspettare.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.01.chiedere-di-aspettare",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "flashcard",
+        "prompt": "Scrivi «Aspetta un momento» nella grafia didattica appena vista.",
+        "answers": [
+          "spetta un moment"
+        ],
+        "explanation": "La lezione usa spetta un moment per la risposta della carta 1642.",
+        "vocabulary_ids": [
+          "word.spetta-un-moment"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.chiedere-di-aspettare.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.01.chiedere-di-aspettare",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «Spetta ___ moment». Scrivi solo la parola mancante nella grafia della lezione.",
+        "answers": [
+          "un"
+        ],
+        "explanation": "La grafia didattica conserva un, mentre la trascrizione fonetica registra [um] davanti a m.",
+        "vocabulary_ids": [
+          "word.spetta-un-moment"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.chiedere-di-aspettare.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.01.chiedere-di-aspettare",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale gruppo dice quanto aspettare?",
+        "answers": [
+          "un moment"
+        ],
+        "explanation": "Un moment indica una breve attesa.",
+        "vocabulary_ids": [
+          "word.spetta-un-moment"
+        ],
+        "options": [
+          "spetta",
+          "un moment",
+          "vàrda"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.chiedere-di-aspettare.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.01.chiedere-di-aspettare",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale sillaba è accentata in [s̠ˈpɛtɐ]?",
+        "answers": [
+          "Quella che contiene [ɛ]."
+        ],
+        "explanation": "Il segno ˈ precede la sillaba con [ɛ].",
+        "vocabulary_ids": [
+          "word.spetta-un-moment"
+        ],
+        "options": [
+          "Quella che contiene [ɛ].",
+          "Quella che termina in [ɐ]."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.chiedere-di-aspettare.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.01.chiedere-di-aspettare",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Come è trascritto l’articolo immediatamente prima di [muˈmẽːnt]?",
+        "answers": [
+          "[um]"
+        ],
+        "explanation": "Nella risposta di Milano il gruppo è [um muˈmẽːnt].",
+        "vocabulary_ids": [
+          "word.spetta-un-moment"
+        ],
+        "options": [
+          "[un]",
+          "[um]",
+          "[el]"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.chiedere-di-aspettare.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.01.chiedere-di-aspettare",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "boolean",
+        "prompt": "La richiesta «Spetta un moment» è rivolta a chi ascolta.",
+        "answers": [
+          "true"
+        ],
+        "explanation": "Chi parla chiede all’interlocutore di aspettare.",
+        "vocabulary_ids": [
+          "word.spetta-un-moment"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.chiedere-di-aspettare.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.01.chiedere-di-aspettare",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "tessa-a-carlo-porta-covini"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina ciascuna battuta all’azione richiesta.",
+        "answers": [
+          {
+            "Spetta un moment!": "Aspettare",
+            "Vàrda!": "Guardare"
+          }
+        ],
+        "explanation": "La prima battuta chiede di attendere, la seconda di rivolgere lo sguardo.",
+        "vocabulary_ids": [
+          "word.spetta-un-moment",
+          "word.varda"
+        ],
+        "pairs": [
+          {
+            "left": "Spetta un moment!"
+          },
+          {
+            "left": "Vàrda!"
+          }
+        ],
+        "right_options": [
+          "Guardare",
+          "Aspettare"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.chiedere-di-aspettare.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.01.chiedere-di-aspettare",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "error",
+        "prompt": "Correggi «Spetta moment un» secondo il modello della lezione.",
+        "answers": [
+          "spetta un moment"
+        ],
+        "explanation": "Un precede moment.",
+        "vocabulary_ids": [
+          "word.spetta-un-moment"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.chiedere-di-aspettare.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.01.chiedere-di-aspettare",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Come lo diresti in italiano a un interlocutore? «Spetta un moment!»",
+        "answers": [
+          "aspetta un momento",
+          "aspetta un attimo",
+          "aspetta un tantino",
+          "aspetta un po’"
+        ],
+        "explanation": "Il verbo chiede una breve attesa.",
+        "vocabulary_ids": [
+          "word.spetta-un-moment"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.dialogo-alla-porta",
+      "kind": "lesson",
+      "position": 10,
+      "published": true,
+      "parent_id": "unit.01",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "porta-aria-buffa",
+          "wikizionario-sciura",
+          "ais-reloaded-milano-present",
+          "tessa-a-carlo-porta-covini"
+        ],
+        "title": "Mettere insieme le battute alla porta",
+        "objective": "Segui chi parla e usa saluto, richiesta d’attesa e indicazione di luogo nell’ordine della scena.",
+        "theory": "Un visitatore arriva alla porta per incontrare una persona. Saluta chi gli apre. La padrona di casa ricambia il saluto e gli chiede di aspettare. Poi vede arrivare la persona cercata e richiama l’attenzione del visitatore. Il dialogo è scritto per esercitarsi: riunisce il saluto letterario, la formula del questionario e brevi modelli già letti in Tessa.",
+        "examples": [
+          {
+            "speaker": "Visitatore",
+            "milanese": "Bon dì, sciura!",
+            "italian": "Buongiorno, signora!"
+          },
+          {
+            "speaker": "Padrona di casa",
+            "milanese": "Bon dì! Spetta un moment.",
+            "italian": "Buongiorno! Aspetta un momento."
+          },
+          {
+            "speaker": "Padrona di casa",
+            "milanese": "Vàrda, l’è chì!",
+            "italian": "Guarda, è qui!"
+          }
+        ],
+        "pronunciation": "Leggi ogni battuta per gruppi: bon dì | sciura, spetta | un moment, vàrda | l’è chì. In sciura, sci ha il suono iniziale dell’italiano «scena».",
+        "summary": "Hai seguito uno scambio dal saluto alla breve attesa e poi all’indicazione che la persona cercata è qui.",
+        "vocabulary_ids": [
+          "word.bon-di",
+          "word.sciura",
+          "word.spetta-un-moment",
+          "word.varda",
+          "word.le-chi"
+        ],
+        "exercise_ids": [
+          "lesson.01.dialogo-alla-porta.01",
+          "lesson.01.dialogo-alla-porta.02",
+          "lesson.01.dialogo-alla-porta.03",
+          "lesson.01.dialogo-alla-porta.04",
+          "lesson.01.dialogo-alla-porta.05",
+          "lesson.01.dialogo-alla-porta.06",
+          "lesson.01.dialogo-alla-porta.07",
+          "lesson.01.dialogo-alla-porta.08",
+          "lesson.01.dialogo-alla-porta.09",
+          "lesson.01.dialogo-alla-porta.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.dialogo-alla-porta.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.01.dialogo-alla-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "porta-aria-buffa",
+          "wikizionario-sciura"
+        ],
+        "type": "choice",
+        "prompt": "Come apre il dialogo il visitatore?",
+        "answers": [
+          "Bon dì, sciura!"
+        ],
+        "explanation": "Si rivolge alla padrona di casa con il saluto e il titolo di rispetto.",
+        "vocabulary_ids": [
+          "word.bon-di",
+          "word.sciura"
+        ],
+        "options": [
+          "Bon dì, sciura!",
+          "Spetta un moment!",
+          "Vàrda, l’è chì!"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.dialogo-alla-porta.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.01.dialogo-alla-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "porta-aria-buffa",
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "La padrona di casa risponde «Bon dì! Spetta un moment». Quale azione segue il saluto?",
+        "answers": [
+          "Chiede una breve attesa."
+        ],
+        "explanation": "Spetta un moment è la richiesta di aspettare.",
+        "vocabulary_ids": [
+          "word.bon-di",
+          "word.spetta-un-moment"
+        ],
+        "options": [
+          "Si presenta.",
+          "Chiede una breve attesa.",
+          "Chiede una direzione."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.dialogo-alla-porta.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.01.dialogo-alla-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-a-carlo-porta-covini"
+        ],
+        "type": "choice",
+        "prompt": "Chi dice «Vàrda, l’è chì!» nella scena?",
+        "answers": [
+          "La padrona di casa."
+        ],
+        "explanation": "È lei che vede arrivare la persona cercata.",
+        "vocabulary_ids": [
+          "word.varda",
+          "word.le-chi"
+        ],
+        "options": [
+          "Il visitatore.",
+          "La persona cercata.",
+          "La padrona di casa."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.dialogo-alla-porta.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.01.dialogo-alla-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "porta-aria-buffa",
+          "ais-reloaded-milano-present"
+        ],
+        "type": "dialogue",
+        "prompt": "Completa la risposta alla porta scrivendo soltanto il saluto: «___! Spetta un moment».",
+        "answers": [
+          "bon dì"
+        ],
+        "explanation": "La padrona di casa ricambia il saluto prima di chiedere di attendere.",
+        "vocabulary_ids": [
+          "word.bon-di",
+          "word.spetta-un-moment"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.dialogo-alla-porta.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.01.dialogo-alla-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-a-carlo-porta-covini"
+        ],
+        "type": "choice",
+        "prompt": "A chi si riferisce «l’è chì» nell’ultima battuta?",
+        "answers": [
+          "Alla persona che il visitatore aspetta."
+        ],
+        "explanation": "La padrona di casa dice che la persona cercata è arrivata ed è qui.",
+        "vocabulary_ids": [
+          "word.le-chi"
+        ],
+        "options": [
+          "Alla padrona di casa.",
+          "Allo stesso visitatore.",
+          "Alla persona che il visitatore aspetta."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.dialogo-alla-porta.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.01.dialogo-alla-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-a-carlo-porta-covini"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci la battuta finale «Vàrda, l’è chì!».",
+        "answers": [
+          "guarda, è qui",
+          "guarda è qui",
+          "guarda, è qua",
+          "guarda è qua"
+        ],
+        "explanation": "La prima parola richiama l’attenzione. Il resto conferma la presenza.",
+        "vocabulary_ids": [
+          "word.varda",
+          "word.le-chi"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.dialogo-alla-porta.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.01.dialogo-alla-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-a-carlo-porta-covini"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi le due parti dell’ultima battuta della padrona di casa.",
+        "answers": [
+          "vàrda, l’è chì"
+        ],
+        "explanation": "Prima viene l’invito a guardare, poi l’indicazione di luogo.",
+        "vocabulary_ids": [
+          "word.varda",
+          "word.le-chi"
+        ],
+        "tokens": [
+          "chì!",
+          "l’è",
+          "Vàrda,"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.dialogo-alla-porta.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.01.dialogo-alla-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "porta-aria-buffa",
+          "wikizionario-sciura",
+          "ais-reloaded-milano-present",
+          "tessa-a-carlo-porta-covini"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina ai tre momenti della scena la battuta che li esprime.",
+        "answers": [
+          {
+            "Apertura": "Bon dì, sciura!",
+            "Attesa": "Spetta un moment.",
+            "Arrivo": "Vàrda, l’è chì!"
+          }
+        ],
+        "explanation": "Lo scambio comincia con un saluto, prosegue con l’attesa e termina con l’arrivo della persona.",
+        "vocabulary_ids": [
+          "word.bon-di",
+          "word.sciura",
+          "word.spetta-un-moment",
+          "word.varda",
+          "word.le-chi"
+        ],
+        "pairs": [
+          {
+            "left": "Apertura"
+          },
+          {
+            "left": "Attesa"
+          },
+          {
+            "left": "Arrivo"
+          }
+        ],
+        "right_options": [
+          "Vàrda, l’è chì!",
+          "Bon dì, sciura!",
+          "Spetta un moment."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.dialogo-alla-porta.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.01.dialogo-alla-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "tessa-a-carlo-porta-covini"
+        ],
+        "type": "boolean",
+        "prompt": "Nel dialogo, la richiesta di aspettare viene prima che la persona cercata sia indicata.",
+        "answers": [
+          "true"
+        ],
+        "explanation": "Le ultime due battute seguono l’ordine attesa, poi arrivo.",
+        "vocabulary_ids": [
+          "word.spetta-un-moment",
+          "word.le-chi"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.dialogo-alla-porta.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.01.dialogo-alla-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "porta-aria-buffa",
+          "ais-reloaded-milano-present",
+          "tessa-a-carlo-porta-covini"
+        ],
+        "type": "choice",
+        "prompt": "Come è stato costruito il dialogo «Alla porta»?",
+        "answers": [
+          "È un esempio didattico composto a partire da forme documentate."
+        ],
+        "explanation": "La scena riunisce modelli documentati in Porta, Tessa e nell’atlante.",
+        "vocabulary_ids": [
+          "word.bon-di",
+          "word.spetta-un-moment",
+          "word.varda"
+        ],
+        "options": [
+          "È la trascrizione di una registrazione alla porta.",
+          "È un esempio didattico composto a partire da forme documentate.",
+          "È una singola battuta di Tessa."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.test-finale",
+      "kind": "lesson",
+      "position": 11,
+      "published": true,
+      "parent_id": "unit.01",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-oeuv",
+          "wikizionario-coeur",
+          "wikizionario-bon",
+          "wikizionario-minga",
+          "porta-aria-buffa",
+          "filologico-rivera-2022",
+          "filologico-animai-2026",
+          "tessa-primavera-covini",
+          "tessa-a-carlo-porta-covini",
+          "ais-reloaded-milano-present"
+        ],
+        "unit_test": true,
+        "title": "Test finale · Pronuncia, saluti e presentazioni",
+        "objective": "Verifica lettura, comprensione e uso delle formule della prima unità.",
+        "theory": "Rispondi a 12 quesiti. Il risultato si basa sulle prime risposte: ne servono almeno 10 corrette per superare il test.",
+        "summary": "Hai concluso la verifica di pronuncia, saluti e presentazioni.",
+        "vocabulary_ids": [
+          "word.oeuv",
+          "word.coeur",
+          "word.bon",
+          "word.minga",
+          "word.bon-di",
+          "word.el-milanes",
+          "word.animai",
+          "word.douve-vou",
+          "word.varda",
+          "word.el-se-ciama",
+          "word.in-due-te-ve",
+          "word.spetta-un-moment",
+          "word.le-chi"
+        ],
+        "exercise_ids": [
+          "lesson.01.test-finale.01",
+          "lesson.01.test-finale.02",
+          "lesson.01.test-finale.03",
+          "lesson.01.test-finale.04",
+          "lesson.01.test-finale.05",
+          "lesson.01.test-finale.06",
+          "lesson.01.test-finale.07",
+          "lesson.01.test-finale.08",
+          "lesson.01.test-finale.09",
+          "lesson.01.test-finale.10",
+          "lesson.01.test-finale.11",
+          "lesson.01.test-finale.12"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.test-finale.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.01.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-oeuv",
+          "wikizionario-coeur"
+        ],
+        "type": "choice",
+        "prompt": "Quale coppia contiene il gruppo di lettere oeu in entrambe le parole?",
+        "answers": [
+          "oeuv e coeur"
+        ],
+        "explanation": "Il gruppo oeu si legge sia in oeuv sia in coeur nella grafia studiata.",
+        "vocabulary_ids": [
+          "word.oeuv",
+          "word.coeur"
+        ],
+        "options": [
+          "oeuv e coeur",
+          "coeur e sciura",
+          "oeuv e bon"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.test-finale.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.01.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-oeuv"
+        ],
+        "type": "choice",
+        "prompt": "Nella trascrizione /øːf/ di oeuv, che cosa indica ː?",
+        "answers": [
+          "Che la vocale è lunga."
+        ],
+        "explanation": "Il segno ː dopo la vocale indica la durata.",
+        "vocabulary_ids": [
+          "word.oeuv"
+        ],
+        "options": [
+          "Che cade l’accento sulla consonante.",
+          "Che la vocale è lunga.",
+          "Che la consonante finale è muta."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.test-finale.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.01.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-bon"
+        ],
+        "type": "choice",
+        "prompt": "Quale parte di «l’è minga bon de scriv» esprime la capacità?",
+        "answers": [
+          "bon de scriv"
+        ],
+        "explanation": "Bon de seguito da un verbo indica la capacità di compiere quell’azione.",
+        "vocabulary_ids": [
+          "word.bon"
+        ],
+        "options": [
+          "l’è minga",
+          "bon de scriv",
+          "minga bon"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.test-finale.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.01.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-bon",
+          "wikizionario-minga"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi «Non è capace di scrivere» secondo il modello studiato.",
+        "answers": [
+          "l’è minga bon de scriv"
+        ],
+        "explanation": "Minga segue il verbo coniugato l’è.",
+        "vocabulary_ids": [
+          "word.bon",
+          "word.minga"
+        ],
+        "tokens": [
+          "scriv",
+          "minga",
+          "l’è",
+          "de",
+          "bon"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.test-finale.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.01.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "porta-aria-buffa"
+        ],
+        "type": "choice",
+        "prompt": "Quale saluto scrivi con due parole e una ì accentata?",
+        "answers": [
+          "Bon dì"
+        ],
+        "explanation": "La grafia della lezione è bon dì.",
+        "vocabulary_ids": [
+          "word.bon-di"
+        ],
+        "options": [
+          "Bon dì",
+          "Bona sira",
+          "Bon ann"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.test-finale.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.01.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "filologico-rivera-2022",
+          "filologico-animai-2026"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina le espressioni scritte documentate dal Circolo alle loro traduzioni.",
+        "answers": [
+          {
+            "el milanes": "il milanese",
+            "animai": "animali"
+          }
+        ],
+        "explanation": "El milanes indica la lingua. Animai corrisponde ad animali nel titolo della traduzione.",
+        "vocabulary_ids": [
+          "word.el-milanes",
+          "word.animai"
+        ],
+        "pairs": [
+          {
+            "left": "el milanes"
+          },
+          {
+            "left": "animai"
+          }
+        ],
+        "right_options": [
+          "animali",
+          "il milanese"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.test-finale.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.01.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-primavera-covini",
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Se chi parla si domanda dove andare, quale delle due forme studiate usa?",
+        "answers": [
+          "Doùve voù?"
+        ],
+        "explanation": "Nel monologo di Tessa la domanda è in prima persona.",
+        "vocabulary_ids": [
+          "word.douve-vou",
+          "word.in-due-te-ve"
+        ],
+        "options": [
+          "in ˈdue te veː",
+          "Doùve voù?"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.test-finale.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.01.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Se l’interlocutore sente [in ˈdue te veː], su chi verte la domanda?",
+        "answers": [
+          "Sull’interlocutore."
+        ],
+        "explanation": "La traduzione è «dove vai?», seconda persona.",
+        "vocabulary_ids": [
+          "word.in-due-te-ve"
+        ],
+        "options": [
+          "Su chi fa la domanda.",
+          "Sull’interlocutore.",
+          "Su una terza persona."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.test-finale.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.01.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Usa il modello della lezione per dire «Si chiama Luca».",
+        "answers": [
+          "el se ciama Luca"
+        ],
+        "explanation": "Nel modello si sostituisce il nome dopo el se ciama.",
+        "vocabulary_ids": [
+          "word.el-se-ciama"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.test-finale.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.01.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "tessa-a-carlo-porta-covini"
+        ],
+        "type": "choice",
+        "prompt": "Quale battuta è adatta se vuoi che l’altra persona aspetti?",
+        "answers": [
+          "Spetta un moment."
+        ],
+        "explanation": "La formula chiede di aspettare un attimo.",
+        "vocabulary_ids": [
+          "word.spetta-un-moment",
+          "word.varda"
+        ],
+        "options": [
+          "Vàrda, l’è chì!",
+          "Spetta un moment.",
+          "El se ciama Marco."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.test-finale.11",
+      "kind": "exercise",
+      "position": 11,
+      "published": true,
+      "parent_id": "lesson.01.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-a-carlo-porta-covini"
+        ],
+        "type": "dialogue",
+        "prompt": "Alla porta hai chiesto di aspettare. Quando arriva la persona cercata dici «Vàrda, l’è ___!». Scrivi la sola parola mancante.",
+        "answers": [
+          "chì"
+        ],
+        "explanation": "Chì indica che la persona è qui.",
+        "vocabulary_ids": [
+          "word.le-chi"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.test-finale.12",
+      "kind": "exercise",
+      "position": 12,
+      "published": true,
+      "parent_id": "lesson.01.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "tessa-primavera-covini",
+          "filologico-rivera-2022"
+        ],
+        "type": "choice",
+        "prompt": "Quale esempio deriva da una risposta al questionario linguistico di Milano?",
+        "answers": [
+          "[in ˈdue te veː]"
+        ],
+        "explanation": "La carta 821 di AIS, reloaded documenta quella risposta a «dove vai?».",
+        "vocabulary_ids": [
+          "word.in-due-te-ve",
+          "word.douve-vou",
+          "word.el-milanes"
+        ],
+        "options": [
+          "Doùve voù?",
+          "[in ˈdue te veː]",
+          "con el milanes"
+        ]
+      }
     }
   ]
 }

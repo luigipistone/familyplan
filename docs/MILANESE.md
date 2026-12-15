@@ -109,6 +109,7 @@ sono inclusi nella distribuzione GitHub. [Dataset e descrizione](https://github.
 | 738 | 265068 | Buon giorno! | `bʊn di` |
 | 80 | 247797 | Si chiama (Giuseppe) | `el s̠e ˈtʃamɐ ( dʒyˈz̠ɛp )` |
 | 821 | 65672 | Dove vai? | `in ˈdue te veː` |
+| 1642 | 269370 | Aspetta un tantino! | `s̠ˈpɛtɐ um muˈmẽːnt` |
 | 137 | 18431 | Il cuore | `el kœːr` |
 | 1132 | 57767 | L’uovo, le uova | `l øːf` |
 | 1013 | 205725 | Sono digiuno (fin da iersera) | `ʊ ˈmiŋɡɐ manˈdʒaː` |
@@ -135,6 +136,19 @@ rimasta invariata. I cataloghi sono piste per la ricerca.
 [AESS](https://www.aess.regione.lombardia.it/)
 · [Lombardia Beni Culturali](https://www.lombardiabeniculturali.it/)
 · [Lingua Lombarda](https://www.lingualombarda.it/)
+
+La ricerca è proseguita negli indici di storia orale di Internet Archive
+con ricerche per *milanés*, *meneghin*, *storia orale*, *intervista* e
+*oral history*. I risultati esaminati comprendevano recitazioni, omonimi
+e testimonianze la cui lingua non risultava attestata come milanese
+cittadino. La scheda del docufilm *Milano: il linguaggio degli anni ’60*
+del Circolo Filologico presenta testimonianze dei protagonisti di
+quell’epoca e offre l’invito alla proiezione. La pagina consultata non
+contiene una trascrizione o un estratto parlato che consenta di verificare
+la lingua delle interviste. La ricerca di una conversazione spontanea
+accessibile resta aperta.
+[Catalogo Internet Archive](https://archive.org/advancedsearch.php)
+· [Scheda del docufilm](https://www.filologico.it/evento/milano-il-linguaggio-degli-anni-60-il-docufilm/)
 
 ### Lezioni della prima unità
 
@@ -164,6 +178,15 @@ rimasta invariata. I cataloghi sono piste per la ricerca.
    con Marco è un esempio didattico costruito da quel modello.
 8. **Dove vai? Distinguere io e tu** confronta una domanda trascritta
    dall’atlante con il monologo già studiato di Tessa.
+
+9. **Chiedere di aspettare un momento** introduce *spetta un moment*,
+   grafia didattica per la risposta della carta 1642 di *AIS, reloaded*.
+10. **Mettere insieme le battute alla porta** riunisce saluto, attesa e
+    indicazione di luogo in un dialogo didattico scritto per il corso.
+
+Il **test finale** si sblocca dopo la decima lezione. Ha 12 quesiti con
+soglia dell’80% sulle prime risposte, quindi occorrono almeno 10 risposte
+corrette. Il test conta separatamente dalle dieci lezioni.
 
 Ogni lezione contiene 10 esercizi. Nelle prime due si segue la grafia
 classica attestata e si indicano le alternative documentate, ad esempio
@@ -203,14 +226,14 @@ validata.
 | Contenuto | Incluso | Obiettivo richiesto |
 | --- | ---: | ---: |
 | Voci di riferimento storico | 50 (44 Cherubini, 2 formule da Porta e 4 espressioni da Tessa) | Non sostituiscono il lessico del corso |
-| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 10 | 1.000 |
-| Unità didattiche nel catalogo | 1 parziale | 12 |
-| Lezioni complete nei contenuti pilota | 8 | 120 |
-| Esercizi didattici | 80 | 1.500 |
-| Test di unità | 0 | 12 |
+| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 11 | 1.000 |
+| Unità didattiche nel catalogo | 1 completa | 12 |
+| Lezioni complete nei contenuti pilota | 10 | 120 |
+| Esercizi didattici e quesiti di verifica | 112 (100 di lezione e 12 del test) | 1.500 |
+| Test di unità | 1 | 12 |
 | Schede grammaticali | 1 | 40 |
 | Modi di dire e proverbi | 0 | 100 |
-| Dialoghi | 0 | 50 |
+| Dialoghi | 1 | 50 |
 | Audio autentici integrati | 0 | Solo se legalmente verificati |
 
 I dati sintetici nei test e nel database SQLite isolato del browser sono
@@ -265,9 +288,12 @@ in questi conteggi. Non copiarli nel catalogo o in produzione.
 
 Il catalogo è `resources/content/milanese/course.json`. Le 12 unità desiderate
 sono elencate nel piano editoriale nei metadati. Il catalogo contiene i
-record didattici delle prime otto lezioni dell’unità 1. Ogni record pubblicato deve avere fonte consultata e stato
-di verifica; ogni lezione deve avere teoria, obiettivo, pronuncia, esempi,
-vocaboli e 10–15 esercizi effettivi. ID stabili, niente duplicazioni di esercizi
+record didattici delle dieci lezioni dell’unità 1 e del relativo test finale.
+Ogni record pubblicato deve avere fonte consultata e stato di verifica.
+Le lezioni includono teoria, obiettivo, pronuncia, esempi, vocaboli e
+10–15 esercizi. Il test usa la stessa correzione e ha un’introduzione con
+le istruzioni, senza il riepilogo di vocaboli ed esempi mostrato nelle
+lezioni. ID stabili, niente duplicazioni di esercizi
 per incrementare il conteggio. Le voci storiche sono marcate
 `scope: historical-reference`, uso moderno e categoria grammaticale non validati (salvo indicazione esplicita nella voce), audio nullo.
 
@@ -340,7 +366,8 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 
 - `milanese:import --check` passa. Due importazioni consecutive in SQLite
   isolato restituiscono gli stessi conteggi.
-- PHPUnit passa con 53 test e 540 asserzioni. Il test delle lezioni pilota usa
-  l’API del corso, verifica lo sblocco sequenziale e completa gli 80 esercizi.
+- `npm run build` passa con la schermata dedicata al risultato del test.
+- PHPUnit passa con 53 test e 628 asserzioni. Il test delle lezioni pilota usa
+  l’API del corso, verifica lo sblocco sequenziale e completa le dieci lezioni e il test finale, per 112 quesiti.
 - `milanese:verify-course` restituisce il codice 1 previsto per il corso
-  incompleto. Mancano ancora 112 lezioni e tutti i test finali di unità.
+  incompleto. La prima unità supera il controllo di struttura. Al corso restano da aggiungere 110 lezioni e 11 test finali.

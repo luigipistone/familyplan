@@ -527,7 +527,7 @@ onBeforeUnmount(() => {
         <div class="mi-stat-grid">
           <article
             v-for="[label, value] in [
-              ['Corso completato', state.stats.completion + '%'],
+              ['Attività disponibili completate', state.stats.completion + '%'],
               ['Vocaboli appresi', state.stats.words],
               ['Vocaboli consolidati', state.stats.consolidated],
               ['Precisione', state.stats.accuracy + '%'],
@@ -631,19 +631,21 @@ onBeforeUnmount(() => {
             <h1>{{ session.lesson.title }}</h1>
             <p class="mi-objective">{{ session.lesson.objective }}</p>
             <p>{{ session.lesson.theory }}</p>
-            <section class="mi-panel">
-              <h2>Le parole di questa fermata</h2>
-              <p v-for="word in session.lesson.vocabulary" :key="word.milanese">
-                <b>{{ word.milanese }}</b> — {{ word.italian }}
-              </p>
-            </section>
-            <blockquote
-              v-for="(example, n) in session.lesson.examples"
-              :key="n"
-            >
-              {{ example.milanese }}<br />{{ example.italian }}
-            </blockquote>
-            <p><b>Pronuncia:</b> {{ session.lesson.pronunciation }}</p>
+            <template v-if="!session.lesson.unit_test">
+              <section class="mi-panel">
+                <h2>Le parole di questa fermata</h2>
+                <p v-for="word in session.lesson.vocabulary" :key="word.milanese">
+                  <b>{{ word.milanese }}</b> — {{ word.italian }}
+                </p>
+              </section>
+              <blockquote
+                v-for="(example, n) in session.lesson.examples"
+                :key="n"
+              >
+                {{ example.milanese }}<br />{{ example.italian }}
+              </blockquote>
+              <p><b>Pronuncia:</b> {{ session.lesson.pronunciation }}</p>
+            </template>
             <button class="mi-primary" @click="intro = false">
               Cominciamo
             </button>
@@ -673,8 +675,13 @@ onBeforeUnmount(() => {
           </section>
           <section v-else-if="session.completed" class="mi-completion">
             <span class="mi-feedback-icon">🚋</span>
-            <p class="mi-eyebrow">FERMATA RAGGIUNTA</p>
-            <h1>
+            <p class="mi-eyebrow">
+              {{ session.lesson?.unit_test ? "TEST FINALE" : "RISULTATO" }}
+            </p>
+            <h1 v-if="session.lesson?.unit_test">
+              {{ session.passed ? "Test superato" : "Test da riprovare" }}
+            </h1>
+            <h1 v-else>
               {{
                 session.passed
                   ? "Hai fatto strada!"
@@ -691,7 +698,11 @@ onBeforeUnmount(() => {
                 "Le prossime date di ripasso sono state aggiornate."
               }}
             </p>
-            <p v-if="!session.passed">
+            <p v-if="!session.passed && session.lesson?.unit_test">
+              Per superare il test serve almeno l’80%. Puoi riprovare senza
+              perdere i progressi.
+            </p>
+            <p v-else-if="!session.passed">
               Per sbloccare la fermata successiva serve almeno l’80%. Puoi
               riprovare senza perdere i progressi.
             </p>

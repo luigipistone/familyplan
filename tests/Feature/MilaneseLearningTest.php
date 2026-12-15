@@ -220,6 +220,10 @@ class MilaneseLearningTest extends TestCase
         $this->assertCount(44, array_filter($historical, fn ($record) => str_starts_with($record['id'], 'historical.cherubini.')));
         $this->assertSame($counts['vocabulary'] - count($historical), $report['curriculum_counts']['vocabulary']);
         $this->assertFalse($report['ready']);
+        $this->assertSame(11, $counts['lesson']);
+        $this->assertSame(10, $report['curriculum_counts']['lesson']);
+        $this->assertSame(1, $report['curriculum_counts']['unit_test']);
+        $this->assertSame([], $report['integrity']);
         foreach ($historical as $record) {
             $this->assertNotEmpty($record['body']['source_locator']);
             $this->assertNull($record['body']['audio'] ?? null);
@@ -262,6 +266,22 @@ class MilaneseLearningTest extends TestCase
                 ['in ˈdue te veː' => 'Dove vai?', 'Doùve voù?' => 'Dove vado?'],
                 'Un luogo.', ['Doùve', 'voù?'], 'Una risposta orale al questionario.',
             ],
+            'lesson.01.chiedere-di-aspettare' => [
+                'Di aspettare un po’.', 'spetta un moment', 'un', 'un moment', 'Quella che contiene [ɛ].',
+                '[um]', 'true', ['Spetta un moment!' => 'Aspettare', 'Vàrda!' => 'Guardare'],
+                'spetta un moment', 'aspetta un attimo',
+            ],
+            'lesson.01.dialogo-alla-porta' => [
+                'Bon dì, sciura!', 'Chiede una breve attesa.', 'La padrona di casa.', 'bon dì',
+                'Alla persona che il visitatore aspetta.', 'guarda, è qua', ['Vàrda,', 'l’è', 'chì!'],
+                ['Apertura' => 'Bon dì, sciura!', 'Attesa' => 'Spetta un moment.', 'Arrivo' => 'Vàrda, l’è chì!'],
+                'true', 'È un esempio didattico composto a partire da forme documentate.',
+            ],
+            'lesson.01.test-finale' => [
+                'oeuv e coeur', 'Che la vocale è lunga.', 'bon de scriv', ['l’è', 'minga', 'bon', 'de', 'scriv'],
+                'Bon dì', ['el milanes' => 'il milanese', 'animai' => 'animali'], 'Doùve voù?',
+                'Sull’interlocutore.', 'el se ciama Luca', 'Spetta un moment.', 'chì', '[in ˈdue te veː]',
+            ],
         ];
         foreach (array_slice(array_keys($lessons), 1) as $lockedLesson) {
             $this->postJson(route('milanese.start'), ['lesson_id' => $lockedLesson])->assertForbidden();
@@ -270,6 +290,9 @@ class MilaneseLearningTest extends TestCase
         foreach ($lessons as $lessonId => $answers) {
             $session = $this->postJson(route('milanese.start'), ['lesson_id' => $lessonId])
                 ->assertOk()->assertJsonPath('total', count($answers))->assertJsonMissingPath('exercise.answers');
+            if ($lessonId === 'lesson.01.test-finale') {
+                $session->assertJsonPath('lesson.unit_test', true)->assertJsonMissingPath('lesson.vocabulary');
+            }
             foreach ($answers as $position => $answer) {
                 $result = $this->postJson('/impara-milanese/sessioni/'.$session->json('id').'/risposte', [
                     'position' => $position, 'answer' => $answer, 'active_seconds' => 0,

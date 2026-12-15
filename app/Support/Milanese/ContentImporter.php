@@ -105,7 +105,11 @@ class ContentImporter
                 }
             }
             if ($record['kind'] === 'lesson' && ! empty($record['published'])) {
-                foreach (['title', 'objective', 'theory', 'examples', 'pronunciation', 'summary', 'vocabulary_ids', 'exercise_ids'] as $key) {
+                $required = ['title', 'objective', 'theory', 'summary', 'vocabulary_ids', 'exercise_ids'];
+                if (empty($body['unit_test'])) {
+                    array_push($required, 'examples', 'pronunciation');
+                }
+                foreach ($required as $key) {
                     if (empty($body[$key])) {
                         $errors[] = "Lezione incompleta ({$key}): {$id}";
                     }
@@ -172,29 +176,31 @@ class ContentImporter
         $curriculumCounts = $counts;
         $curriculumCounts['vocabulary'] = DB::table('milanese_contents')->where('published', true)->where('kind', 'vocabulary')
             ->where(fn ($query) => $query->whereNull('body->scope')->orWhere('body->scope', 'curriculum'))->count();
-        $targets = ['unit' => 12, 'lesson' => 120, 'vocabulary' => 1000, 'exercise' => 1500, 'grammar' => 40, 'idiom' => 100, 'dialogue' => 50];
+        $lessons = DB::table('milanese_contents')->where('kind', 'lesson')->where('published', true)
+            ->orderBy('position')->orderBy('id')->get(['parent_id', 'body'])
+            ->each(fn ($lesson) => $lesson->body = json_decode($lesson->body, true));
+        $tests = $lessons->filter(fn ($lesson) => ! empty($lesson->body['unit_test']))->count();
+        $curriculumCounts['lesson'] = $lessons->count() - $tests;
+        $curriculumCounts['unit_test'] = $tests;
+        $targets = ['unit_test' => 12, 'unit' => 12, 'lesson' => 120, 'vocabulary' => 1000, 'exercise' => 1500, 'grammar' => 40, 'idiom' => 100, 'dialogue' => 50];
         $missing = [];
         foreach ($targets as $kind => $minimum) {
             if (($curriculumCounts[$kind] ?? 0) < $minimum) {
                 $missing[$kind] = $minimum - ($curriculumCounts[$kind] ?? 0);
             }
         }
-        $tests = DB::table('milanese_contents')->where('kind', 'lesson')->where('published', true)->get()->filter(fn ($row) => json_decode($row->body, true)['unit_test'] ?? false)->count();
-        if ($tests < 12) {
-            $missing['unit_test'] = 12 - $tests;
-        }
-
         $integrity = $this->validate($this->read());
         $units = DB::table('milanese_contents')->where('kind', 'unit')->where('published', true)->pluck('id');
+        $lessonsByUnit = $lessons->groupBy('parent_id');
         foreach ($units as $unit) {
-            if (DB::table('milanese_contents')->where('kind', 'lesson')->where('published', true)->where('parent_id', $unit)->count() !== 10) {
+            $unitLessons = $lessonsByUnit->get($unit, collect());
+            $unitTests = $unitLessons->filter(fn ($lesson) => ! empty($lesson->body['unit_test']));
+            if ($unitLessons->count() - $unitTests->count() !== 10) {
                 $integrity[] = 'L’unità '.$unit.' deve contenere 10 lezioni complete.';
             }
-            $unitTests = DB::table('milanese_contents')->where('kind', 'lesson')->where('published', true)->where('parent_id', $unit)->get()->filter(fn ($row) => json_decode($row->body, true)['unit_test'] ?? false)->count();
-            if ($unitTests !== 1) {
-                $integrity[] = 'L’unità '.$unit.' deve contenere un test finale.';
+            if ($unitTests->count() !== 1 || $unitLessons->last() !== $unitTests->first()) {
+                $integrity[] = 'L’unità '.$unit.' deve terminare con un solo test finale.';
             }
-
         }
 
         return ['ready' => ! $missing && ! $integrity, 'counts' => $counts, 'curriculum_counts' => $curriculumCounts, 'missing' => $missing, 'integrity' => $integrity];

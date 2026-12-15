@@ -94,7 +94,9 @@ class LearningEngine
         }
         if ($lessonId) {
             $snapshot['lesson'] = $lesson->body;
-            $snapshot['lesson']['vocabulary'] = collect($lesson->body['vocabulary_ids'])->map(fn ($word) => $this->content($word, 'vocabulary')->body)->all();
+            if (empty($lesson->body['unit_test'])) {
+                $snapshot['lesson']['vocabulary'] = collect($lesson->body['vocabulary_ids'])->map(fn ($word) => $this->content($word, 'vocabulary')->body)->all();
+            }
         }
         $id = (string) Str::uuid();
         DB::table('milanese_sessions')->insert(['id' => $id, 'user_id' => $userId, 'lesson_id' => $lessonId, 'queue' => json_encode(array_values($ids)), 'results' => '[]', 'snapshot' => json_encode($snapshot, JSON_UNESCAPED_UNICODE), 'started_at' => now(), 'last_answer_at' => now(), 'created_at' => now(), 'updated_at' => now()]);
