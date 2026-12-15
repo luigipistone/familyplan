@@ -148,6 +148,20 @@
       "url": "https://www.filologico.it/comunicazioni/",
       "consulted": true,
       "note": "Elenco dei volumi disponibili: «La fattoria di animai», traduzione del Circolo di Animal Farm con testo italiano a fronte, edizione La Vita Felice. Si cita solo il titolo bibliografico."
+    },
+    {
+      "id": "tessa-primavera-covini",
+      "title": "Delio Tessa, Primavera, voce di Annibale Covini Gerolamo",
+      "url": "https://archive.org/details/delio-tessa-primavera",
+      "consulted": true,
+      "note": "Consultata la trascrizione bilingue pubblicata dal recitante. Pagina datata 23 giugno 2021, revisione del testo 8 maggio 2026. La traccia ha data 1 ottobre 2018 nel nome del file e rinvia a un server che restituisce 403 dal Cloud. La scheda e la descrizione riportano condizioni diverse per l’audio."
+    },
+    {
+      "id": "tessa-a-carlo-porta-covini",
+      "title": "Delio Tessa, A Carlo Porta, voce di Annibale Covini Gerolamo",
+      "url": "https://archive.org/details/2026-05-19-tessa-delio-a-carlo-porta-acg-pulito-01",
+      "consulted": true,
+      "note": "Consultata la trascrizione pubblicata dal recitante sulla scheda datata 20 maggio 2026. Il file MP3 rinvia a un server che restituisce 403 dal Cloud. La scheda e la descrizione riportano condizioni diverse per l’audio."
     }
   ],
   "records": [
@@ -2665,6 +2679,682 @@
           "Animai compare nel titolo di una traduzione milanese.",
           "La comunicazione fornisce una registrazione della parola.",
           "La comunicazione misura quanto spesso si usa la parola a Milano."
+        ]
+      }
+    },
+    {
+      "id": "word.mi-vou-a-spas",
+      "kind": "vocabulary",
+      "position": 55,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-primavera-covini"
+        ],
+        "milanese": "mì voù a spàs",
+        "italian": "io vado a spasso",
+        "category": "frase affermativa",
+        "register": "testo letterario storico in recitazione recente",
+        "scope": "historical-reference",
+        "source_locator": "Monologo finale, subito prima della domanda.",
+        "usage_note": "Grafia della trascrizione pubblicata da Annibale Covini Gerolamo.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.douve-vou",
+      "kind": "vocabulary",
+      "position": 56,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-primavera-covini"
+        ],
+        "milanese": "doùve voù?",
+        "italian": "dove vado?",
+        "category": "domanda diretta",
+        "register": "testo letterario storico in recitazione recente",
+        "scope": "historical-reference",
+        "source_locator": "Monologo finale, dopo «mì voù a spàs».",
+        "usage_note": "Grafia della trascrizione pubblicata da Annibale Covini Gerolamo.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.varda",
+      "kind": "vocabulary",
+      "position": 57,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-a-carlo-porta-covini"
+        ],
+        "milanese": "vàrda",
+        "italian": "guarda",
+        "category": "imperativo",
+        "register": "testo letterario storico in recitazione recente",
+        "scope": "historical-reference",
+        "source_locator": "Prima strofa, battuta «vàrda, vàrda».",
+        "usage_note": "Grafia della trascrizione pubblicata da Annibale Covini Gerolamo.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.le-chi",
+      "kind": "vocabulary",
+      "position": 58,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-a-carlo-porta-covini"
+        ],
+        "milanese": "l’è chì",
+        "italian": "è qui",
+        "category": "espressione di luogo",
+        "register": "testo letterario storico in recitazione recente",
+        "scope": "historical-reference",
+        "source_locator": "Prima strofa, battuta «l’è chì, làrgo, l’è chì».",
+        "usage_note": "Grafia della trascrizione pubblicata da Annibale Covini Gerolamo.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "lesson.01.douve-vou",
+      "kind": "lesson",
+      "position": 5,
+      "published": true,
+      "parent_id": "unit.01",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-primavera-covini"
+        ],
+        "title": "Da mì voù a doùve voù?",
+        "objective": "Riconosci chi parla e distingui una frase affermativa da una domanda di luogo.",
+        "theory": "Nel monologo di Primavera, Delio Tessa passa da «mì voù a spàs» a «doùve voù?». Prima annuncia che va a spasso, poi si domanda dove andare. Nella prima frase mì rende esplicito chi parla. Nella domanda manca mì, ma voù resta lo stesso e l’italiano di fronte traduce ancora alla prima persona.",
+        "examples": [
+          {
+            "milanese": "mì voù a spàs",
+            "italian": "io vado a spasso"
+          },
+          {
+            "milanese": "doùve voù?",
+            "italian": "dove vado?"
+          }
+        ],
+        "pronunciation": "La trascrizione di Annibale Covini Gerolamo scrive mì, voù e spàs con l’accento grafico e conserva ou in doùve. Per questo esercizio di lettura segui quei segni.",
+        "summary": "Nel monologo voù mantiene il senso di «vado». Doùve trasforma la frase in una domanda di luogo.",
+        "vocabulary_ids": [
+          "word.mi-vou-a-spas",
+          "word.douve-vou"
+        ],
+        "exercise_ids": [
+          "lesson.01.douve-vou.01",
+          "lesson.01.douve-vou.02",
+          "lesson.01.douve-vou.03",
+          "lesson.01.douve-vou.04",
+          "lesson.01.douve-vou.05",
+          "lesson.01.douve-vou.06",
+          "lesson.01.douve-vou.07",
+          "lesson.01.douve-vou.08",
+          "lesson.01.douve-vou.09",
+          "lesson.01.douve-vou.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.douve-vou.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.01.douve-vou",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-primavera-covini"
+        ],
+        "type": "choice",
+        "prompt": "Chi va a spasso nel verso «mì voù a spàs»?",
+        "answers": [
+          "Chi parla."
+        ],
+        "explanation": "Mì corrisponde a «io» in questo verso.",
+        "vocabulary_ids": [
+          "word.mi-vou-a-spas"
+        ],
+        "options": [
+          "Chi ascolta.",
+          "Chi parla.",
+          "Una persona nominata prima."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.douve-vou.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.01.douve-vou",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-primavera-covini"
+        ],
+        "type": "cloze",
+        "prompt": "Completa il verso «___ voù a spàs». Scrivi solo la parola che corrisponde a «io».",
+        "answers": [
+          "mì"
+        ],
+        "explanation": "La trascrizione scrive mì con l’accento.",
+        "vocabulary_ids": [
+          "word.mi-vou-a-spas"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.douve-vou.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.01.douve-vou",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-primavera-covini"
+        ],
+        "type": "choice",
+        "prompt": "Quale gruppo corrisponde ad «a spasso»?",
+        "answers": [
+          "a spàs"
+        ],
+        "explanation": "Il gruppo a spàs indica come esce il personaggio.",
+        "vocabulary_ids": [
+          "word.mi-vou-a-spas"
+        ],
+        "options": [
+          "mì voù",
+          "a spàs",
+          "doùve voù"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.douve-vou.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.01.douve-vou",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-primavera-covini"
+        ],
+        "type": "order",
+        "prompt": "Ricostruisci il verso «io vado a spasso».",
+        "answers": [
+          "mì voù a spàs"
+        ],
+        "explanation": "Nel verso, mì precede voù e a spàs chiude la frase.",
+        "vocabulary_ids": [
+          "word.mi-vou-a-spas"
+        ],
+        "tokens": [
+          "spàs",
+          "voù",
+          "mì",
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.douve-vou.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.01.douve-vou",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-primavera-covini"
+        ],
+        "type": "choice",
+        "prompt": "Quale informazione chiede «doùve voù?»?",
+        "answers": [
+          "Il luogo verso cui andare."
+        ],
+        "explanation": "Doùve introduce una domanda di luogo.",
+        "vocabulary_ids": [
+          "word.douve-vou"
+        ],
+        "options": [
+          "L’ora in cui partire.",
+          "Il luogo verso cui andare.",
+          "Il nome di chi parla."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.douve-vou.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.01.douve-vou",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-primavera-covini"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «doùve voù?».",
+        "answers": [
+          "dove vado",
+          "dove vado io"
+        ],
+        "explanation": "La traduzione a fronte rende la domanda con «dove vado?».",
+        "vocabulary_ids": [
+          "word.douve-vou"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.douve-vou.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.01.douve-vou",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-primavera-covini"
+        ],
+        "type": "boolean",
+        "prompt": "La domanda «doùve voù?» è rivolta a sé stesso.",
+        "answers": [
+          "true"
+        ],
+        "explanation": "Nel monologo il personaggio si chiede dove andare.",
+        "vocabulary_ids": [
+          "word.douve-vou"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.douve-vou.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.01.douve-vou",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-primavera-covini"
+        ],
+        "type": "choice",
+        "prompt": "Quale parola resta identica passando da «mì voù a spàs» alla domanda?",
+        "answers": [
+          "voù"
+        ],
+        "explanation": "Voù è «vado» in entrambe le frasi.",
+        "vocabulary_ids": [
+          "word.douve-vou"
+        ],
+        "options": [
+          "mì",
+          "voù",
+          "spàs"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.douve-vou.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.01.douve-vou",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-primavera-covini"
+        ],
+        "type": "error",
+        "prompt": "Nella trascrizione «douve voù?» manca un accento nella prima parola. Riscrivi solo quella parola secondo la scheda.",
+        "answers": [
+          "doùve"
+        ],
+        "explanation": "Nella fonte la u di doùve ha l’accento grave.",
+        "vocabulary_ids": [
+          "word.douve-vou"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.douve-vou.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.01.douve-vou",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-primavera-covini"
+        ],
+        "type": "choice",
+        "prompt": "Quale segno chiude «doùve voù» nella trascrizione del monologo?",
+        "answers": [
+          "Punto interrogativo"
+        ],
+        "explanation": "Il punto interrogativo segna qui la domanda diretta.",
+        "vocabulary_ids": [
+          "word.douve-vou"
+        ],
+        "options": [
+          "Punto fermo",
+          "Punto interrogativo",
+          "Virgola"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.varda-le-chi",
+      "kind": "lesson",
+      "position": 6,
+      "published": true,
+      "parent_id": "unit.01",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-a-carlo-porta-covini"
+        ],
+        "title": "Richiamare l’attenzione con vàrda",
+        "objective": "Distingui un invito a guardare da una frase che indica dove si trova qualcosa.",
+        "theory": "Nella prima strofa di A Carlo Porta, il discorso diretto passa da «vàrda, vàrda» a «l’è chì». Il primo gruppo invita qualcuno a guardare. Il secondo indica che ciò a cui si richiama l’attenzione è qui. Nella battuta il personaggio ripete entrambi i gruppi. Gli esercizi usano frammenti della battuta e mantengono gli accenti della trascrizione.",
+        "examples": [
+          {
+            "milanese": "vàrda, vàrda",
+            "italian": "guarda, guarda"
+          },
+          {
+            "milanese": "l’è chì",
+            "italian": "è qui"
+          }
+        ],
+        "pronunciation": "Nella grafia del recitante, vàrda ha l’accento sulla prima a. Chì porta l’accento sulla ì e si distingue a vista dall’italiano «chi».",
+        "summary": "Vàrda richiama l’attenzione. L’è chì dice dove si trova ciò a cui si fa riferimento.",
+        "vocabulary_ids": [
+          "word.varda",
+          "word.le-chi"
+        ],
+        "exercise_ids": [
+          "lesson.01.varda-le-chi.01",
+          "lesson.01.varda-le-chi.02",
+          "lesson.01.varda-le-chi.03",
+          "lesson.01.varda-le-chi.04",
+          "lesson.01.varda-le-chi.05",
+          "lesson.01.varda-le-chi.06",
+          "lesson.01.varda-le-chi.07",
+          "lesson.01.varda-le-chi.08",
+          "lesson.01.varda-le-chi.09",
+          "lesson.01.varda-le-chi.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.varda-le-chi.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.01.varda-le-chi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-a-carlo-porta-covini"
+        ],
+        "type": "choice",
+        "prompt": "Che cosa fa chi dice «vàrda» nella battuta?",
+        "answers": [
+          "Invita a guardare."
+        ],
+        "explanation": "Vàrda è l’imperativo «guarda».",
+        "vocabulary_ids": [
+          "word.varda"
+        ],
+        "options": [
+          "Chiede di ripetere.",
+          "Invita a guardare.",
+          "Annuncia che va via."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.varda-le-chi.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.01.varda-le-chi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-a-carlo-porta-covini"
+        ],
+        "type": "flashcard",
+        "prompt": "Scrivi «guarda» secondo la grafia della trascrizione.",
+        "answers": [
+          "vàrda"
+        ],
+        "explanation": "La prima a porta l’accento grave.",
+        "vocabulary_ids": [
+          "word.varda"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.varda-le-chi.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.01.varda-le-chi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-a-carlo-porta-covini"
+        ],
+        "type": "choice",
+        "prompt": "Nel testo, come viene marcato l’invito all’inizio della battuta?",
+        "answers": [
+          "La parola viene ripetuta."
+        ],
+        "explanation": "Il frammento è «vàrda, vàrda».",
+        "vocabulary_ids": [
+          "word.varda"
+        ],
+        "options": [
+          "È formulato come domanda.",
+          "La parola viene ripetuta.",
+          "È preceduto da minga."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.varda-le-chi.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.01.varda-le-chi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-a-carlo-porta-covini"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci il frammento «vàrda, vàrda».",
+        "answers": [
+          "guarda, guarda",
+          "guarda guarda"
+        ],
+        "explanation": "La ripetizione del richiamo è presente anche nella traduzione.",
+        "vocabulary_ids": [
+          "word.varda"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.varda-le-chi.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.01.varda-le-chi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-a-carlo-porta-covini"
+        ],
+        "type": "choice",
+        "prompt": "In «l’è chì», quale parola indica il luogo?",
+        "answers": [
+          "chì"
+        ],
+        "explanation": "Chì corrisponde a «qui».",
+        "vocabulary_ids": [
+          "word.le-chi"
+        ],
+        "options": [
+          "chì",
+          "è",
+          "l’"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.varda-le-chi.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.01.varda-le-chi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-a-carlo-porta-covini"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «l’è ___» con la parola che traduce «qui» nella scheda.",
+        "answers": [
+          "chì"
+        ],
+        "explanation": "La grafia citata è chì.",
+        "vocabulary_ids": [
+          "word.le-chi"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.varda-le-chi.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.01.varda-le-chi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-a-carlo-porta-covini"
+        ],
+        "type": "boolean",
+        "prompt": "In questa battuta, «chì» introduce una domanda su una persona.",
+        "answers": [
+          "false"
+        ],
+        "explanation": "Chì indica un luogo, «qui».",
+        "vocabulary_ids": [
+          "word.le-chi"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.varda-le-chi.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.01.varda-le-chi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-a-carlo-porta-covini"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi «è qui» seguendo la trascrizione.",
+        "answers": [
+          "l’è chì"
+        ],
+        "explanation": "L’è precede l’indicazione di luogo.",
+        "vocabulary_ids": [
+          "word.le-chi"
+        ],
+        "tokens": [
+          "chì",
+          "l’è"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.varda-le-chi.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.01.varda-le-chi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-a-carlo-porta-covini"
+        ],
+        "type": "choice",
+        "prompt": "Dove cade l’accento grafico nel gruppo di luogo «chì»?",
+        "answers": [
+          "Sulla i."
+        ],
+        "explanation": "La trascrizione usa ì con accento grave.",
+        "vocabulary_ids": [
+          "word.le-chi"
+        ],
+        "options": [
+          "Sulla c.",
+          "Sulla i.",
+          "La parola non ha accento grafico."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.varda-le-chi.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.01.varda-le-chi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "tessa-a-carlo-porta-covini"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «l’è chì».",
+        "answers": [
+          "è qui",
+          "è qua",
+          "si trova qui",
+          "si trova qua"
+        ],
+        "explanation": "La battuta colloca qui ciò che il personaggio invita a guardare.",
+        "vocabulary_ids": [
+          "word.le-chi"
         ]
       }
     }

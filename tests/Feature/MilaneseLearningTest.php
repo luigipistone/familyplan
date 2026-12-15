@@ -245,6 +245,14 @@ class MilaneseLearningTest extends TestCase
                 ['el milanes' => 'il milanese', 'la fattoria' => 'la fattoria', 'animai' => 'animali'],
                 'la fattoria', 'Animai compare nel titolo di una traduzione milanese.',
             ],
+            'lesson.01.douve-vou' => [
+                'Chi parla.', 'mì', 'a spàs', ['mì', 'voù', 'a', 'spàs'], 'Il luogo verso cui andare.',
+                'dove vado', 'true', 'voù', 'doùve', 'Punto interrogativo',
+            ],
+            'lesson.01.varda-le-chi' => [
+                'Invita a guardare.', 'vàrda', 'La parola viene ripetuta.', 'guarda, guarda', 'chì',
+                'chì', 'false', ['l’è', 'chì'], 'Sulla i.', 'è qui',
+            ],
         ];
         foreach (array_slice(array_keys($lessons), 1) as $lockedLesson) {
             $this->postJson(route('milanese.start'), ['lesson_id' => $lockedLesson])->assertForbidden();

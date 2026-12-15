@@ -65,6 +65,34 @@ nel parlato spontaneo, le pronunce contemporanee e l’uso odierno delle sei
 voci delle prime due lezioni restano da verificare. Dal Cloud, i siti di
 Lingua Lombarda e La Vita Felice hanno risposto con 403 al tunnel.
 
+### Recitazioni recenti e ricerca sul parlato
+
+- **Delio Tessa, *Primavera*, voce di Annibale Covini Gerolamo.** La scheda è
+  datata 23 giugno 2021, indica una revisione del testo l’8 maggio 2026 e
+  presenta una trascrizione milanese con traduzione italiana. Il nome del
+  file audio reca la data 1 ottobre 2018. Nel monologo finale il
+  personaggio passa da «mì voù a spàs» a «doùve voù?».
+  [Scheda e trascrizione](https://archive.org/details/delio-tessa-primavera)
+- **Delio Tessa, *A Carlo Porta*, voce di Annibale Covini Gerolamo.** La
+  scheda del 20 maggio 2026 include il testo della recitazione. Nella
+  prima strofa si trovano le battute «vàrda, vàrda» e «l’è chì».
+  [Scheda e trascrizione](https://archive.org/details/2026-05-19-tessa-delio-a-carlo-porta-acg-pulito-01)
+
+Sono state consultate le trascrizioni pubblicate dal recitante. Gli MP3
+rinviano rispettivamente a `dn720307.ca.archive.org` e
+`dn710904.ca.archive.org`, con risposta 403 dal proxy Cloud. Anche il
+video collegato al ricordo di Giuliana Rivera nell’archivio del Circolo
+è irraggiungibile dal Cloud per un 403 su YouTube. Non è stato quindi
+possibile confrontare fonetica e trascrizioni con l’audio.
+
+Le due fonti documentano recitazioni recenti di testi letterari storici.
+L’attestazione riguarda le battute riportate nelle trascrizioni, e la
+ricerca di un campione verificabile di conversazione spontanea nel
+milanese cittadino contemporaneo resta aperta. Il catalogo cita brevi
+frammenti testuali. Per l’audio, le descrizioni indicano CC BY-NC-ND 4.0
+e i metadati di Internet Archive riportano CC BY-NC-SA 4.0. Nessuna
+traccia è integrata.
+
 ### Lezioni della prima unità
 
 1. **Leggere oeu e sci** introduce quattro parole e le relative indicazioni
@@ -83,10 +111,15 @@ Lingua Lombarda e La Vita Felice hanno risposto con 403 al tunnel.
    [Archivio del Circolo](https://www.filologico.it/archivio/)
    · [Comunicazioni del Circolo](https://www.filologico.it/comunicazioni/)
 
+5. **Da mì voù a doùve voù?** confronta un’affermazione e una domanda
+   nella trascrizione bilingue di *Primavera*.
+6. **Richiamare l’attenzione con vàrda** distingue un invito a guardare
+   da un’indicazione di luogo nella trascrizione di *A Carlo Porta*.
+
 Ogni lezione contiene 10 esercizi. Nelle prime due si segue la grafia
 classica attestata e si indicano le alternative documentate, ad esempio
-*coeur / cœur / cör* e *bon / bun*. Le due nuove lezioni conservano la
-grafia dei rispettivi esempi scritti.
+*coeur / cœur / cör* e *bon / bun*. Le lezioni dalla 3 alla 6 conservano la
+grafia delle rispettive fonti.
 
 ### Consultazione effettiva
 
@@ -112,7 +145,7 @@ significato specifico legato alla pioggia: estrarre automaticamente le prime
 traduzioni produrrebbe materiale didattico ingannevole. Non è stato fatto.
 
 Restano da consultare i facsimili dei dizionari, materiali didattici e
-grammatiche cittadine indipendenti, testi di Delio Tessa, *Andeghee* di
+grammatiche cittadine indipendenti, edizioni critiche di Delio Tessa, *Andeghee* di
 Elena Paredi e archivi fonetici. Nessuna registrazione audio è stata
 validata.
 
@@ -120,11 +153,11 @@ validata.
 
 | Contenuto | Incluso | Obiettivo richiesto |
 | --- | ---: | ---: |
-| Voci di riferimento storico | 46 (44 Cherubini e 2 formule da Porta) | Non sostituiscono il lessico del corso |
+| Voci di riferimento storico | 50 (44 Cherubini, 2 formule da Porta e 4 espressioni da Tessa) | Non sostituiscono il lessico del corso |
 | Voci del percorso pilota con riscontro lessicografico o testuale | 8 | 1.000 |
 | Unità didattiche nel catalogo | 1 parziale | 12 |
-| Lezioni complete nei contenuti pilota | 4 | 120 |
-| Esercizi didattici | 40 | 1.500 |
+| Lezioni complete nei contenuti pilota | 6 | 120 |
+| Esercizi didattici | 60 | 1.500 |
 | Test di unità | 0 | 12 |
 | Schede grammaticali | 1 | 40 |
 | Modi di dire e proverbi | 0 | 100 |
@@ -183,7 +216,7 @@ in questi conteggi. Non copiarli nel catalogo o in produzione.
 
 Il catalogo è `resources/content/milanese/course.json`. Le 12 unità desiderate
 sono elencate nel piano editoriale nei metadati. Il catalogo contiene i
-record didattici delle prime quattro lezioni dell’unità 1. Ogni record pubblicato deve avere fonte consultata e stato
+record didattici delle prime sei lezioni dell’unità 1. Ogni record pubblicato deve avere fonte consultata e stato
 di verifica; ogni lezione deve avere teoria, obiettivo, pronuncia, esempi,
 vocaboli e 10–15 esercizi effettivi. ID stabili, niente duplicazioni di esercizi
 per incrementare il conteggio. Le voci storiche sono marcate
@@ -199,7 +232,7 @@ corso sia completo.
 `milanese:verify-course` controlla i minimi quantitativi e la struttura per unità:
 **deve terminare con codice 1 nello stato attuale**. Non rimuovere il controllo o
 abbassare le soglie per farlo passare. Il report distingue il conteggio complessivo del dizionario dal conteggio del
-corso: le 46 voci storiche sono escluse automaticamente dal minimo di 1.000
+corso: le 50 voci storiche sono escluse automaticamente dal minimo di 1.000
 vocaboli del corso moderno.
 
 ## Verifiche e ripresa
@@ -258,7 +291,7 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 
 - `milanese:import --check` passa. Due importazioni consecutive in SQLite
   isolato restituiscono gli stessi conteggi.
-- PHPUnit passa con 53 test e 428 asserzioni. Il test delle lezioni pilota usa
-  l’API del corso, verifica lo sblocco sequenziale e completa i 40 esercizi.
+- PHPUnit passa con 53 test e 488 asserzioni. Il test delle lezioni pilota usa
+  l’API del corso, verifica lo sblocco sequenziale e completa i 60 esercizi.
 - `milanese:verify-course` restituisce il codice 1 previsto per il corso
-  incompleto. Mancano ancora 116 lezioni e tutti i test finali di unità.
+  incompleto. Mancano ancora 114 lezioni e tutti i test finali di unità.
