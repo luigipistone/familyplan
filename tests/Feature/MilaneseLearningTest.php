@@ -206,20 +206,48 @@ class MilaneseLearningTest extends TestCase
         $this->artisan('milanese:verify-course')->assertFailed();
     }
 
-    public function test_real_catalog_has_only_attested_historical_entries_and_does_not_claim_a_complete_course(): void
+    public function test_real_catalog_excludes_historical_vocabulary_from_course_readiness(): void
     {
         $importer = new ContentImporter;
         $catalog = $importer->read();
         $this->assertSame([], $importer->validate($catalog));
         $counts = $importer->import($catalog);
-        $this->assertSame(44, $counts['vocabulary']);
-        $this->assertFalse($importer->readiness()['ready']);
-        $this->assertSame(120, $importer->readiness()['missing']['lesson']);
-        $this->assertSame(1000, $importer->readiness()['missing']['vocabulary']);
-        foreach ($catalog['records'] as $record) {
-            $this->assertSame('historical-reference', $record['body']['scope']);
+        $report = $importer->readiness();
+
+        $historical = array_filter($catalog['records'], fn ($record) => $record['kind'] === 'vocabulary'
+            && ($record['body']['scope'] ?? null) === 'historical-reference'
+            && $record['published']);
+        $this->assertCount(44, $historical);
+        $this->assertSame($counts['vocabulary'] - count($historical), $report['curriculum_counts']['vocabulary']);
+        $this->assertFalse($report['ready']);
+        foreach ($historical as $record) {
             $this->assertNotEmpty($record['body']['source_locator']);
             $this->assertNull($record['body']['audio']);
+        }
+    }
+
+    public function test_pilot_lessons_can_be_completed_in_sequence_through_the_course_api(): void
+    {
+        $importer = new ContentImporter;
+        $importer->import($importer->read());
+        $this->actingAs($this->learner());
+
+        $lessons = [
+            'lesson.01.leggere-i-suoni' => ['oeu', 'uovo', '/f/', 'oeu', 'true', 'sciura', 'sciura', '/u/', 'signore', 'cœur'],
+            'lesson.01.bon-e-minga' => ['È gustoso.', 'capace', 'Subito dopo l’è.', 'minga', 'non sa scrivere', 'de', 'false', 'bun', 'Sulla prima.', ['l’è', 'propi', 'bon']],
+        ];
+        $this->postJson(route('milanese.start'), ['lesson_id' => 'lesson.01.bon-e-minga'])
+            ->assertForbidden();
+
+        foreach ($lessons as $lessonId => $answers) {
+            $session = $this->postJson(route('milanese.start'), ['lesson_id' => $lessonId])
+                ->assertOk()->assertJsonPath('total', count($answers))->assertJsonMissingPath('exercise.answers');
+            foreach ($answers as $position => $answer) {
+                $result = $this->postJson('/impara-milanese/sessioni/'.$session->json('id').'/risposte', [
+                    'position' => $position, 'answer' => $answer, 'active_seconds' => 0,
+                ])->assertOk()->assertJsonPath('feedback.correct', true);
+            }
+            $result->assertJsonPath('session.completed', true)->assertJsonPath('session.score', 100);
         }
     }
 }

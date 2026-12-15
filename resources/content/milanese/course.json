@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "name": "Imparèm el milanés",
-  "curriculum_status": "blocked-source-access",
-  "orthography": "Grafia storica conservata per le voci d’archivio. Grafia del corso contemporaneo da definire con fonti primarie e grammaticali.",
+  "curriculum_status": "pilot-in-progress",
+  "orthography": "Le lezioni pilota usano le forme milanesi classiche attestate nelle voci citate. Le grafie alternative sono indicate parola per parola. Il dizionario storico conserva la grafia delle sue fonti.",
   "plan": [
     "Pronuncia, saluti e presentazioni",
     "Articoli, pronomi e frasi semplici",
@@ -31,30 +31,30 @@
     {
       "id": "filologico",
       "title": "Circolo Filologico Milanese",
-      "url": "https://www.filologico.it",
-      "consulted": false,
-      "note": "Accesso di rete negato: materiali e licenze non ancora verificati."
+      "url": "https://www.filologico.it/attivita_culturale/corso-di-lingua-e-cultura-milanese/",
+      "consulted": true,
+      "note": "Consultata la scheda del corso di Piero Dragan. Il programma indica grammatica, letture, dettati e traduzioni. Le dispense sono incluse nel costo del corso e non sono disponibili nella scheda. Nessun materiale didattico riprodotto."
     },
     {
       "id": "cherubini-original",
       "title": "Cherubini: edizione originale",
       "url": "https://it.wikisource.org/wiki/Autore:Francesco_Cherubini",
       "consulted": false,
-      "note": "Accesso di rete negato. Non è stato consultato il facsimile originale."
+      "note": "Consultata la pagina autore. Il download del facsimile disponibile su Internet Archive rinvia a un sottodominio non consentito dalla rete Cloud."
     },
     {
       "id": "arrighi-angiolini",
       "title": "Dizionari di Cletto Arrighi e Francesco Angiolini",
       "url": "https://archive.org",
       "consulted": false,
-      "note": "Ricerca sugli originali bloccata dalla rete. Nessuna voce attribuita a queste fonti."
+      "note": "Consultato il catalogo di Internet Archive. Il download di Angiolini rinvia a un sottodominio non consentito. Arrighi è citato da Wikizionario alla voce «coeur», senza verifica diretta della pagina a stampa."
     },
     {
       "id": "porta-tessa",
       "title": "Carlo Porta e Delio Tessa",
       "url": "https://it.wikisource.org",
       "consulted": false,
-      "note": "Testi originali e condizioni delle edizioni digitali da verificare. Nessuna citazione riprodotta."
+      "note": "Consultati la pagina autore di Porta e il sonetto «Ricchezza del vocabolari milanes», revisione 3745734. Nessun testo di Tessa consultato."
     },
     {
       "id": "andeghee",
@@ -62,6 +62,62 @@
       "url": null,
       "consulted": false,
       "note": "Edizione, materiali disponibili e diritti da accertare; nessun contenuto riprodotto."
+    },
+    {
+      "id": "porta-ricchezza",
+      "title": "Carlo Porta, Ricchezza del vocabolari milanes",
+      "url": "https://it.wikisource.org/w/index.php?oldid=3745734",
+      "consulted": true,
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.it",
+      "note": "Originale ottocentesco in pubblico dominio. Consultata la trascrizione di Wikisource, dove «oeuv» compare al verso 5. La pagina non identifica la versione cartacea a fronte. Attestazione letteraria storica."
+    },
+    {
+      "id": "wikizionario-oeuv",
+      "title": "Wikizionario, «oeuv», sezione lombarda",
+      "url": "https://it.wiktionary.org/w/index.php?oldid=3230697",
+      "consulted": true,
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.it",
+      "note": "Consultate la sezione lombarda, le indicazioni di pronuncia e le varianti presenti nella revisione citata. Testi didattici ed esercizi scritti per il corso."
+    },
+    {
+      "id": "wikizionario-coeur",
+      "title": "Wikizionario, «coeur», sezione lombarda",
+      "url": "https://it.wiktionary.org/w/index.php?oldid=2871403",
+      "consulted": true,
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.it",
+      "note": "Consultate la sezione lombarda, le indicazioni di pronuncia e le varianti presenti nella revisione citata. Testi didattici ed esercizi scritti per il corso."
+    },
+    {
+      "id": "wikizionario-sciur",
+      "title": "Wikizionario, «sciur», sezione lombarda",
+      "url": "https://it.wiktionary.org/w/index.php?oldid=3502794",
+      "consulted": true,
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.it",
+      "note": "Consultate la sezione lombarda, le indicazioni di pronuncia e le varianti presenti nella revisione citata. Testi didattici ed esercizi scritti per il corso."
+    },
+    {
+      "id": "wikizionario-sciura",
+      "title": "Wikizionario, «sciura», sezione lombarda",
+      "url": "https://it.wiktionary.org/w/index.php?oldid=3649213",
+      "consulted": true,
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.it",
+      "note": "Consultate la sezione lombarda, le indicazioni di pronuncia e le varianti presenti nella revisione citata. Testi didattici ed esercizi scritti per il corso."
+    },
+    {
+      "id": "wikizionario-bon",
+      "title": "Wikizionario, «bon», sezione lombarda",
+      "url": "https://it.wiktionary.org/w/index.php?oldid=3992191",
+      "consulted": true,
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.it",
+      "note": "Consultate la sezione lombarda, le indicazioni di pronuncia e le varianti presenti nella revisione citata. Testi didattici ed esercizi scritti per il corso."
+    },
+    {
+      "id": "wikizionario-minga",
+      "title": "Wikizionario, «minga», sezione lombarda",
+      "url": "https://it.wiktionary.org/w/index.php?oldid=3423698",
+      "consulted": true,
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.it",
+      "note": "Consultate la sezione lombarda, le indicazioni di pronuncia e le varianti presenti nella revisione citata. Testi didattici ed esercizi scritti per il corso."
     }
   ],
   "records": [
@@ -1083,6 +1139,795 @@
         "variants": [],
         "examples": [],
         "audio": null
+      }
+    },
+    {
+      "id": "unit.01",
+      "kind": "unit",
+      "position": 1,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-oeuv",
+          "wikizionario-sciur"
+        ],
+        "title": "Pronuncia, saluti e presentazioni",
+        "description": "Prime lezioni pilota sulla lettura e sulle forme di rispetto."
+      }
+    },
+    {
+      "id": "word.oeuv",
+      "kind": "vocabulary",
+      "position": 1,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-oeuv"
+        ],
+        "milanese": "oeuv",
+        "italian": "uovo",
+        "category": "sostantivo maschile",
+        "register": "milanese, grafia della lezione",
+        "scope": "curriculum",
+        "source_locator": "Voce «oeuv», sezione lombarda",
+        "usage_note": "La v finale è trascritta /f/ in questa voce.",
+        "pronunciation": "/øːf/",
+        "variants": [
+          "öv"
+        ],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.coeur",
+      "kind": "vocabulary",
+      "position": 2,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-coeur"
+        ],
+        "milanese": "coeur",
+        "italian": "cuore",
+        "category": "sostantivo maschile",
+        "register": "milanese, grafia della lezione",
+        "scope": "curriculum",
+        "source_locator": "Voce «coeur», sezione lombarda",
+        "usage_note": "La voce indica cœur come grafia alternativa e cör come grafia moderna.",
+        "pronunciation": "/køːr/",
+        "variants": [
+          "cœur",
+          "cör"
+        ],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.sciur",
+      "kind": "vocabulary",
+      "position": 3,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-sciur"
+        ],
+        "milanese": "sciur",
+        "italian": "signore",
+        "category": "sostantivo maschile",
+        "register": "milanese, grafia della lezione",
+        "scope": "curriculum",
+        "source_locator": "Voce «sciur», sezione lombarda",
+        "usage_note": "Qui si studia il titolo di rispetto. La voce attesta anche il senso di «persona ricca».",
+        "pronunciation": "/ʃuːr/",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.sciura",
+      "kind": "vocabulary",
+      "position": 4,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-sciura"
+        ],
+        "milanese": "sciura",
+        "italian": "signora",
+        "category": "sostantivo femminile",
+        "register": "milanese, grafia della lezione",
+        "scope": "curriculum",
+        "source_locator": "Voce «sciura», sezione lombarda",
+        "usage_note": "Femminile singolare di sciur.",
+        "pronunciation": "/ˈʃuːra/",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.bon",
+      "kind": "vocabulary",
+      "position": 5,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-bon"
+        ],
+        "milanese": "bon",
+        "italian": "buono",
+        "category": "aggettivo maschile",
+        "register": "milanese, grafia della lezione",
+        "scope": "curriculum",
+        "source_locator": "Voce «bon», sezione lombarda",
+        "usage_note": "La voce attesta anche «capace» nella costruzione bon de seguita da un verbo.",
+        "pronunciation": "/buŋ/",
+        "variants": [
+          "bun"
+        ],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.minga",
+      "kind": "vocabulary",
+      "position": 6,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-minga"
+        ],
+        "milanese": "minga",
+        "italian": "mica, non",
+        "category": "avverbio",
+        "register": "milanese, grafia della lezione",
+        "scope": "curriculum",
+        "source_locator": "Voce «minga», sezione lombarda",
+        "usage_note": "Nella costruzione studiata segue il verbo coniugato.",
+        "pronunciation": "/ˈmĩːɡa/",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "lesson.01.leggere-i-suoni",
+      "kind": "lesson",
+      "position": 1,
+      "published": true,
+      "parent_id": "unit.01",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-oeuv",
+          "wikizionario-coeur",
+          "wikizionario-sciur",
+          "wikizionario-sciura",
+          "porta-ricchezza"
+        ],
+        "title": "Leggere oeu e sci",
+        "objective": "Riconosci quattro parole e leggi i gruppi oeu e sci negli esempi.",
+        "theory": "Nelle parole oeuv e coeur la sequenza oeu indica la stessa vocale. Leggila come un suono solo. In sciur e sciura, sci davanti a u rende il suono iniziale dell’italiano «scena». Il finale -a distingue sciura, «signora», da sciur, «signore». Carlo Porta usa oeuv nella poesia Ricchezza del vocabolari milanes: è un’attestazione letteraria della grafia.",
+        "examples": [
+          {
+            "milanese": "oeuv /øːf/",
+            "italian": "uovo"
+          },
+          {
+            "milanese": "coeur /køːr/",
+            "italian": "cuore"
+          },
+          {
+            "milanese": "sciur /ʃuːr/ · sciura /ˈʃuːra/",
+            "italian": "signore · signora"
+          }
+        ],
+        "pronunciation": "Per /ø/, parti dalla posizione della lingua di una e chiusa e arrotonda le labbra come per una o. Il segno ː indica una vocale lunga. Nelle trascrizioni citate oeuv termina con /f/. In sciura l’accento cade sulla prima sillaba.",
+        "summary": "Hai letto oeu in oeuv e coeur e riconosciuto sciur e sciura come forme di rispetto.",
+        "vocabulary_ids": [
+          "word.oeuv",
+          "word.coeur",
+          "word.sciur",
+          "word.sciura"
+        ],
+        "exercise_ids": [
+          "lesson.01.leggere-i-suoni.01",
+          "lesson.01.leggere-i-suoni.02",
+          "lesson.01.leggere-i-suoni.03",
+          "lesson.01.leggere-i-suoni.04",
+          "lesson.01.leggere-i-suoni.05",
+          "lesson.01.leggere-i-suoni.06",
+          "lesson.01.leggere-i-suoni.07",
+          "lesson.01.leggere-i-suoni.08",
+          "lesson.01.leggere-i-suoni.09",
+          "lesson.01.leggere-i-suoni.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.leggere-i-suoni.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.01.leggere-i-suoni",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-oeuv"
+        ],
+        "type": "choice",
+        "prompt": "Quale gruppo rappresenta la vocale /øː/ in oeuv?",
+        "answers": [
+          "oeu"
+        ],
+        "explanation": "Le tre lettere oeu rappresentano un solo suono in questa parola.",
+        "vocabulary_ids": [
+          "word.oeuv"
+        ],
+        "options": [
+          "eu",
+          "oeu",
+          "oe"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.leggere-i-suoni.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.01.leggere-i-suoni",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-oeuv"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «oeuv».",
+        "answers": [
+          "uovo",
+          "un uovo"
+        ],
+        "explanation": "Oeuv significa «uovo».",
+        "vocabulary_ids": [
+          "word.oeuv"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.leggere-i-suoni.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.01.leggere-i-suoni",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-oeuv"
+        ],
+        "type": "choice",
+        "prompt": "Quale consonante senti in fondo a oeuv secondo la trascrizione della scheda?",
+        "answers": [
+          "/f/"
+        ],
+        "explanation": "La voce riporta /øːf/.",
+        "vocabulary_ids": [
+          "word.oeuv"
+        ],
+        "options": [
+          "/v/",
+          "/r/",
+          "/f/"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.leggere-i-suoni.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.01.leggere-i-suoni",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-coeur"
+        ],
+        "type": "cloze",
+        "prompt": "Completa la grafia della lezione: c___r («cuore»). Scrivi solo le lettere mancanti.",
+        "answers": [
+          "oeu"
+        ],
+        "explanation": "La forma della lezione è coeur.",
+        "vocabulary_ids": [
+          "word.coeur"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.leggere-i-suoni.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.01.leggere-i-suoni",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-oeuv",
+          "wikizionario-coeur"
+        ],
+        "type": "boolean",
+        "prompt": "Oeuv e coeur contengono la stessa vocale lunga.",
+        "answers": [
+          "true"
+        ],
+        "explanation": "Le trascrizioni delle due voci riportano entrambe /øː/.",
+        "vocabulary_ids": [
+          "word.oeuv",
+          "word.coeur"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.leggere-i-suoni.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.01.leggere-i-suoni",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-sciura",
+          "wikizionario-oeuv",
+          "wikizionario-coeur"
+        ],
+        "type": "choice",
+        "prompt": "Quale parola comincia con lo stesso suono di «scena»?",
+        "answers": [
+          "sciura"
+        ],
+        "explanation": "Il suono iniziale di sciura è /ʃ/.",
+        "vocabulary_ids": [
+          "word.sciura",
+          "word.oeuv",
+          "word.coeur"
+        ],
+        "options": [
+          "coeur",
+          "sciura",
+          "oeuv"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.leggere-i-suoni.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.01.leggere-i-suoni",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-sciura"
+        ],
+        "type": "flashcard",
+        "prompt": "Scrivi «signora» nella forma studiata.",
+        "answers": [
+          "sciura"
+        ],
+        "explanation": "Sciura è il femminile singolare di sciur.",
+        "vocabulary_ids": [
+          "word.sciura"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.leggere-i-suoni.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.01.leggere-i-suoni",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-sciura"
+        ],
+        "type": "choice",
+        "prompt": "Qual è la vocale accentata in /ˈʃuːra/?",
+        "answers": [
+          "/u/"
+        ],
+        "explanation": "Il segno ˈ precede la sillaba accentata, che contiene /uː/.",
+        "vocabulary_ids": [
+          "word.sciura"
+        ],
+        "options": [
+          "/a/",
+          "/u/"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.leggere-i-suoni.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.01.leggere-i-suoni",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-sciur"
+        ],
+        "type": "translate_it",
+        "prompt": "Che cosa significa «sciur» quando è un titolo di rispetto?",
+        "answers": [
+          "signore",
+          "signor",
+          "il signore"
+        ],
+        "explanation": "Sciur è usato anche come titolo, per esempio davanti a un nome o una professione.",
+        "vocabulary_ids": [
+          "word.sciur"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.leggere-i-suoni.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.01.leggere-i-suoni",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-coeur"
+        ],
+        "type": "choice",
+        "prompt": "Per la parola «cuore», quale grafia alternativa usa la legatura œ?",
+        "answers": [
+          "cœur"
+        ],
+        "explanation": "La voce registra cœur accanto a coeur e cör.",
+        "vocabulary_ids": [
+          "word.coeur"
+        ],
+        "options": [
+          "cör",
+          "coeur",
+          "cœur"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.bon-e-minga",
+      "kind": "lesson",
+      "position": 2,
+      "published": true,
+      "parent_id": "unit.01",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-bon",
+          "wikizionario-minga"
+        ],
+        "title": "Dire «buono» e negare con minga",
+        "objective": "Distingui i due sensi di bon e trova il posto di minga in una frase.",
+        "theory": "Bon può descrivere una qualità: riferito a un cibo significa «buono» o «gustoso». Nella costruzione bon de più un verbo, significa «capace di». Per negare l’esempio con l’è, si mette minga subito dopo l’è. In italiano la negazione di solito precede il verbo: «non è capace di scrivere».",
+        "examples": [
+          {
+            "milanese": "l’è propi bon",
+            "italian": "è proprio buono (detto di un cibo)"
+          },
+          {
+            "milanese": "l’è minga bon de scriv",
+            "italian": "non è capace di scrivere"
+          }
+        ],
+        "pronunciation": "Il Wikizionario trascrive bon /buŋ/. La vocale è /u/ e il suono finale /ŋ/ ricorda la n prima della c in «anca». In minga /ˈmĩːɡa/ l’accento cade sulla prima sillaba; la g è quella di «gatto».",
+        "summary": "Bon può descrivere il gusto o la capacità. Nell’esempio negativo, minga segue l’è.",
+        "vocabulary_ids": [
+          "word.bon",
+          "word.minga"
+        ],
+        "exercise_ids": [
+          "lesson.01.bon-e-minga.01",
+          "lesson.01.bon-e-minga.02",
+          "lesson.01.bon-e-minga.03",
+          "lesson.01.bon-e-minga.04",
+          "lesson.01.bon-e-minga.05",
+          "lesson.01.bon-e-minga.06",
+          "lesson.01.bon-e-minga.07",
+          "lesson.01.bon-e-minga.08",
+          "lesson.01.bon-e-minga.09",
+          "lesson.01.bon-e-minga.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.bon-e-minga.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.01.bon-e-minga",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-bon"
+        ],
+        "type": "choice",
+        "prompt": "Un piatto è «propi bon». Quale qualità descrive bon qui?",
+        "answers": [
+          "È gustoso."
+        ],
+        "explanation": "Riferito a un piatto, bon esprime un giudizio sul gusto.",
+        "vocabulary_ids": [
+          "word.bon"
+        ],
+        "options": [
+          "È capace.",
+          "È gustoso.",
+          "È piccante."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.bon-e-minga.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.01.bon-e-minga",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-bon"
+        ],
+        "type": "choice",
+        "prompt": "In «bon de scriv», quale significato ha bon?",
+        "answers": [
+          "capace"
+        ],
+        "explanation": "Bon de seguito da un verbo è «capace di».",
+        "vocabulary_ids": [
+          "word.bon"
+        ],
+        "options": [
+          "gentile",
+          "gustoso",
+          "capace"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.bon-e-minga.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.01.bon-e-minga",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-minga"
+        ],
+        "type": "choice",
+        "prompt": "Dove va minga nell’esempio con l’è e bon de scriv?",
+        "answers": [
+          "Subito dopo l’è."
+        ],
+        "explanation": "La costruzione del modello è l’è minga bon de scriv.",
+        "vocabulary_ids": [
+          "word.minga"
+        ],
+        "options": [
+          "Prima di l’è.",
+          "Subito dopo l’è.",
+          "Fra de e scriv."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.bon-e-minga.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.01.bon-e-minga",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-minga"
+        ],
+        "type": "cloze",
+        "prompt": "Scrivi la parola mancante per negare: «l’è ___ bon de scriv».",
+        "answers": [
+          "minga"
+        ],
+        "explanation": "Minga nega la capacità di scrivere.",
+        "vocabulary_ids": [
+          "word.minga"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.bon-e-minga.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.01.bon-e-minga",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-bon",
+          "wikizionario-minga"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «l’è minga bon de scriv».",
+        "answers": [
+          "non è capace di scrivere",
+          "non sa scrivere",
+          "non è in grado di scrivere",
+          "non è mica capace di scrivere",
+          "non sa mica scrivere",
+          "non è mica in grado di scrivere"
+        ],
+        "explanation": "In questo contesto bon de indica la capacità, e minga la nega.",
+        "vocabulary_ids": [
+          "word.bon",
+          "word.minga"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.bon-e-minga.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.01.bon-e-minga",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-bon"
+        ],
+        "type": "error",
+        "prompt": "Correggi «l’è minga bon scriv» scrivendo soltanto la parola mancante tra bon e scriv.",
+        "answers": [
+          "de"
+        ],
+        "explanation": "La costruzione richiede de prima del verbo.",
+        "vocabulary_ids": [
+          "word.bon"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.bon-e-minga.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.01.bon-e-minga",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-bon"
+        ],
+        "type": "boolean",
+        "prompt": "Nella pronuncia /buŋ/ di bon, la vocale è /o/.",
+        "answers": [
+          "false"
+        ],
+        "explanation": "La grafia ha o, ma la trascrizione riporta /u/.",
+        "vocabulary_ids": [
+          "word.bon"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.bon-e-minga.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.01.bon-e-minga",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-bon"
+        ],
+        "type": "choice",
+        "prompt": "Quale forma è indicata come variante grafica moderna di bon?",
+        "answers": [
+          "bun"
+        ],
+        "explanation": "Bun usa u, coerente con la trascrizione /buŋ/ della voce.",
+        "vocabulary_ids": [
+          "word.bon"
+        ],
+        "options": [
+          "bun",
+          "ben",
+          "bün"
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.bon-e-minga.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.01.bon-e-minga",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-minga"
+        ],
+        "type": "choice",
+        "prompt": "In minga, su quale sillaba cade l’accento?",
+        "answers": [
+          "Sulla prima."
+        ],
+        "explanation": "La trascrizione /ˈmĩːɡa/ segna l’accento prima della prima sillaba.",
+        "vocabulary_ids": [
+          "word.minga"
+        ],
+        "options": [
+          "Sulla seconda.",
+          "Sulla prima."
+        ]
+      }
+    },
+    {
+      "id": "lesson.01.bon-e-minga.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.01.bon-e-minga",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-bon"
+        ],
+        "type": "order",
+        "prompt": "Ricostruisci l’esempio «È proprio buono».",
+        "answers": [
+          "l’è propi bon"
+        ],
+        "explanation": "L’avverbio propi rafforza l’aggettivo bon.",
+        "vocabulary_ids": [
+          "word.bon"
+        ],
+        "tokens": [
+          "bon",
+          "l’è",
+          "propi"
+        ]
+      }
+    },
+    {
+      "id": "grammar.minga",
+      "kind": "grammar",
+      "position": 1,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "wikizionario-bon",
+          "wikizionario-minga"
+        ],
+        "title": "La posizione di minga",
+        "text": "Nel modello l’è minga bon de scriv, minga segue il verbo coniugato l’è. Il gruppo bon de scriv indica la capacità di scrivere. Isola prima l’è minga, poi leggi il resto della frase.",
+        "examples": [
+          {
+            "milanese": "l’è minga bon de scriv",
+            "italian": "non è capace di scrivere"
+          }
+        ]
       }
     }
   ]

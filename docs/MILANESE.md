@@ -7,22 +7,52 @@ esercizi seriali o varianti artificiali per raggiungere i numeri richiesti.
 Nessun merge/deploy o modifica di utenti/configurazioni/dati di produzione è
 stato eseguito. Il branch è `codex/imparem-milanese`.
 
-## Blocco della ricerca linguistica
+## Accesso alle fonti e lezioni pilota
 
-La rete Cloud consente GitHub e i repository di pacchetti. Le richieste effettive
-verso `it.wikisource.org`, `www.filologico.it` e `archive.org` hanno ricevuto
-`Tunnel connection failed: 403 Forbidden`. La richiesta di aggiungere i domini
-necessari tramite `cloud_environment.request_changes` è stata rifiutata con
-«The owner did not approve the change. No settings changed.» Nessun aggiramento
-delle restrizioni è stato utilizzato.
+Il blocco iniziale sui domini principali è superato. Dall’ambiente Cloud,
+le richieste GET alle pagine di Wikisource, all’API di Wikizionario e alla
+scheda del Circolo Filologico Milanese hanno restituito i contenuti. Anche
+la ricerca bibliografica su Archive.org funziona. Il download diretto dei
+file di Angiolini e Cherubini reindirizza rispettivamente a
+`dn790001.ca.archive.org` e `dn720001.ca.archive.org`, dove il proxy restituisce
+403. Le schede bibliografiche restano consultabili.
 
-Per proseguire occorre consentire la consultazione delle fonti originali nelle
-impostazioni dell’ambiente Cloud. Domini prioritari: `it.wikisource.org`,
-`it.wiktionary.org`, `archive.org` e sottodomini per i facsimili,
-`filologico.it` / `www.filologico.it`. Verificare poi i domini effettivi degli
-editori e degli archivi senza inventare indirizzi o diritti d’uso. Non occorrono
-API AI o servizi a pagamento. È un requisito di ricerca, non una richiesta
-all’utente di produrre lezioni o traduzioni.
+- **Circolo Filologico Milanese.** La scheda del corso di Piero Dragan indica
+  grammatica, letture, dettati e traduzioni. Le dispense sono incluse nel costo
+  del corso. La pagina pubblica descrive il programma.
+  [Scheda del corso](https://www.filologico.it/attivita_culturale/corso-di-lingua-e-cultura-milanese/)
+- **Carlo Porta.** Consultati il sonetto *Ricchezza del vocabolari milanes*
+  (verso 5, «oeuv») e il proemio dell’edizione del 1921 (pp. 6–10).
+  L’opera di Porta è in pubblico dominio. La trascrizione del sonetto è
+  priva di una versione cartacea a fronte e serve come attestazione storica
+  della grafia. [Sonetto, revisione 3745734](https://it.wikisource.org/w/index.php?oldid=3745734)
+  · [Proemio, revisione 3822876](https://it.wikisource.org/w/index.php?oldid=3822876)
+- **Wikizionario.** Consultate le sezioni lombarde di *oeuv*, *coeur*,
+  *sciur*, *sciura*, *bon* e *minga*. Le voci indicano grafie, significati
+  e pronuncia in AFI. Le revisioni e l’attribuzione sono registrate nel
+  catalogo. *Coeur* rinvia ad Arrighi, p. 129. *Oeuv* e *minga* rinviano a
+  Cherubini, vol. 3, pp. 192 e 112. Sono citazioni indirette: quelle
+  pagine a stampa restano da confrontare.
+  [oeuv](https://it.wiktionary.org/w/index.php?oldid=3230697)
+  · [coeur](https://it.wiktionary.org/w/index.php?oldid=2871403)
+  · [sciur](https://it.wiktionary.org/w/index.php?oldid=3502794)
+  · [sciura](https://it.wiktionary.org/w/index.php?oldid=3649213)
+  · [bon](https://it.wiktionary.org/w/index.php?oldid=3992191)
+  · [minga](https://it.wiktionary.org/w/index.php?oldid=3423698)
+- **Facsimili.** Individuate le schede di Angiolini, *Vocabolario milanese-italiano
+  coi segni per la pronuncia*, e Cherubini, *Vocabolario milanese-italiano*.
+  L’accesso al testo integrale dei due esemplari è ancora da verificare.
+  [Angiolini](https://archive.org/details/vocabolariomilan00angiuoft)
+  · [Cherubini](https://archive.org/details/vocabolariomilan01cher)
+
+La prima unità contiene due lezioni pilota, **Leggere oeu e sci** e
+**Dire «buono» e negare con minga**, con 10 esercizi ciascuna e una scheda
+sulla posizione di *minga*. La scelta editoriale è usare le grafie classiche
+attestate e riportare le alternative dove documentate, ad esempio
+*coeur / cœur / cör* e *bon / bun*. La pronuncia è attribuita alle singole
+voci. I sei lemmi pilota sono verificati rispetto alle fonti citate.
+La diffusione e il registro nel parlato cittadino di oggi restano da
+confermare con una fonte contemporanea indipendente.
 
 ### Consultazione effettiva
 
@@ -47,24 +77,22 @@ cittadino contemporaneo. Per esempio, la voce «Acqua» ha nella selezione un
 significato specifico legato alla pioggia: estrarre automaticamente le prime
 traduzioni produrrebbe materiale didattico ingannevole. Non è stato fatto.
 
-Fonti **ancora da consultare**, non citate come consultate: facsimili originali
-Cherubini; Arrighi; Angiolini; materiali del Circolo Filologico Milanese; opere
-di Carlo Porta e Delio Tessa nelle rispettive edizioni; Andeghee di Elena Paredi;
-grammatiche cittadine e archivi fonetici. Verificare per ogni edizione testo,
-provenienza e licenza. Nessuna registrazione audio è stata reperita e validata:
-non significa che non esistano registrazioni utilizzabili.
+Restano da consultare i facsimili dei dizionari, materiali didattici e
+grammatiche cittadine indipendenti, testi di Delio Tessa, *Andeghee* di
+Elena Paredi e archivi fonetici. Nessuna registrazione audio è stata
+validata.
 
 ## Conteggi effettivi dei contenuti versionati
 
 | Contenuto | Incluso | Obiettivo richiesto |
 | --- | ---: | ---: |
 | Voci di riferimento storico | 44 | Non sostituiscono il lessico del corso |
-| Vocaboli del corso moderno validati | 0 | 1.000 |
-| Unità didattiche pubblicate | 0 | 12 |
-| Lezioni complete | 0 | 120 |
-| Esercizi didattici | 0 | 1.500 |
+| Vocaboli del percorso pilota con riscontro lessicografico | 6 | 1.000 |
+| Unità didattiche nel catalogo | 1 parziale | 12 |
+| Lezioni complete nei contenuti pilota | 2 | 120 |
+| Esercizi didattici | 20 | 1.500 |
 | Test di unità | 0 | 12 |
-| Schede grammaticali | 0 | 40 |
+| Schede grammaticali | 1 | 40 |
 | Modi di dire e proverbi | 0 | 100 |
 | Dialoghi | 0 | 50 |
 | Audio autentici integrati | 0 | Solo se legalmente verificati |
@@ -120,8 +148,8 @@ in questi conteggi. Non copiarli nel catalogo o in produzione.
 ## Contenuti e importazione
 
 Il catalogo è `resources/content/milanese/course.json`. Le 12 unità desiderate
-sono conservate come piano editoriale nei metadati, **non come lezioni finte o
-unità pubblicate**. Ogni record pubblicato deve avere fonte consultata e stato
+sono elencate nel piano editoriale nei metadati. Il catalogo contiene i
+record didattici delle prime due lezioni dell’unità 1. Ogni record pubblicato deve avere fonte consultata e stato
 di verifica; ogni lezione deve avere teoria, obiettivo, pronuncia, esempi,
 vocaboli e 10–15 esercizi effettivi. ID stabili, niente duplicazioni di esercizi
 per incrementare il conteggio. Le voci storiche sono marcate
@@ -131,7 +159,7 @@ per incrementare il conteggio. Le voci storiche sono marcate
 cancellare progressi o contenuti referenziati. L’importazione idempotente è
 collegata al deploy dopo le migration **per una futura pubblicazione approvata**.
 Non abilita permessi. `milanese:import --check` controlla solo l’integrità dei
-record presenti e passa con il repertorio storico attuale. Non certifica che il
+record presenti e passa con il catalogo pilota e il repertorio storico. Non certifica che il
 corso sia completo.
 
 `milanese:verify-course` controlla i minimi quantitativi e la struttura per unità:
@@ -163,11 +191,11 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 
 ### Lavoro ancora necessario, prima di dichiarare il corso pronto
 
-1. Sbloccare l’accesso alle fonti, consultarle realmente e registrare edizione,
-   pagina/lemma, URL, licenza e ambito cittadino/storico per ogni materiale.
-2. Definire grafia coerente del corso e gestione esplicita delle varianti,
-   distinguendo lombardo generale, milanese cittadino e grafie storiche.
-3. Scrivere e verificare tutte le 120 lezioni del piano richiesto, il lessico,
+1. Consultare i facsimili e altre fonti cittadine contemporanee. Registrare
+   edizione, pagina o lemma, URL, licenza e ambito per ogni materiale.
+2. Verificare la scelta grafica del progetto pilota con ulteriori fonti e
+   mantenere esplicita la provenienza delle varianti.
+3. Completare e verificare le 120 lezioni del piano richiesto, il lessico,
    esempi e pronuncia; produrre 1.500 esercizi non duplicati, 12 test, 40 schede,
    100 modi di dire e 50 dialoghi. Nessun contenuto da far compilare all’utente.
 4. Rivedere sequenza, prerequisiti, ambiguità dei distrattori, alternative corrette
@@ -179,7 +207,7 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 7. Solo dopo revisione della PR e autorizzazione del proprietario, valutare
    merge/deploy e abilitazione del profilo Luigi. Non eseguirli autonomamente.
 
-### Esiti delle verifiche di questa implementazione
+### Verifiche iniziali della piattaforma
 
 - PHPUnit: 52 test complessivi, inclusi 10 test dedicati al modulo; tutti passati.
 - Build Vite di produzione passata, componente Vue caricato separatamente.
@@ -191,3 +219,12 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 - Test automatici del ripasso fino a 60 giorni e attraverso il cambio d’ora.
 - `milanese:verify-course`: fallimento atteso, mancano i contenuti del corso.
 - Nessuna verifica linguistica del corso moderno è stata dichiarata completata.
+
+### Verifiche delle lezioni pilota
+
+- `milanese:import --check` passa. Due importazioni consecutive in SQLite
+  isolato restituiscono gli stessi conteggi.
+- PHPUnit passa con 53 test e 372 asserzioni. Il test delle lezioni pilota usa
+  l’API del corso, verifica lo sblocco sequenziale e completa i 20 esercizi.
+- `milanese:verify-course` restituisce il codice 1 previsto per il corso
+  incompleto. Mancano ancora 118 lezioni e tutti i test finali di unità.
