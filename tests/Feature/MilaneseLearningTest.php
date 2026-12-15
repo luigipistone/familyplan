@@ -220,8 +220,8 @@ class MilaneseLearningTest extends TestCase
         $this->assertCount(44, array_filter($historical, fn ($record) => str_starts_with($record['id'], 'historical.cherubini.')));
         $this->assertSame($counts['vocabulary'] - count($historical), $report['curriculum_counts']['vocabulary']);
         $this->assertFalse($report['ready']);
-        $this->assertSame(13, $counts['lesson']);
-        $this->assertSame(12, $report['curriculum_counts']['lesson']);
+        $this->assertSame(15, $counts['lesson']);
+        $this->assertSame(14, $report['curriculum_counts']['lesson']);
         $this->assertSame(1, $report['curriculum_counts']['unit_test']);
         $this->assertSame([
             'L’unità unit.02 deve contenere 10 lezioni complete.',
@@ -294,6 +294,16 @@ class MilaneseLearningTest extends TestCase
                 'mì', 'ti', 'lui', 'te', 'el',
                 ['mi ˈvedi' => 'io vedo', 'ti te ˈvedet' => 'tu vedi', 'ly el veːt' => 'lui vede'],
                 'el coeur', 'false', 'lü', 'Arrotondo le labbra.',
+            ],
+            'lesson.02.articoli-un-una' => [
+                'un', 'un dente', 'una', ['una', 'bella', 'sciura'], 'la sciura',
+                ['un mantell' => 'un mantello', 'un dent' => 'un dente', 'una bella sciura' => 'una bella signora'],
+                'Sulla seconda sillaba.', 'un dent', 'un mantell', 'true',
+            ],
+            'lesson.02.dire-che-ce' => [
+                'gh’è', 'c’è poco pane', 'pan', ['Gh’è', 'un', 'mantell'],
+                'Che la quantità di pane è piccola.', "gh'è", 'C’è una macchia.',
+                'La g di «gatto».', 'true', 'gh’è poc pan',
             ],
         ];
         $this->getJson(route('milanese.data'))

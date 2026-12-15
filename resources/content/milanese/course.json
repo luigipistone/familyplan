@@ -5904,6 +5904,721 @@
           "Passo alla posizione aperta della a."
         ]
       }
+    },
+    {
+      "id": "word.mantell",
+      "kind": "vocabulary",
+      "position": 67,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "mantell",
+        "italian": "mantello",
+        "category": "sostantivo maschile",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[manˈtɛl]",
+        "source_locator": "Milano 261, carta 1570, risposta 240319",
+        "usage_note": "Il gruppo un mantell è ricavato da [un manˈtɛl laːrk̬], risposta per «un mantello largo».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.dent",
+      "kind": "vocabulary",
+      "position": 68,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "dent",
+        "italian": "dente",
+        "category": "sostantivo maschile",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[deːnt]",
+        "source_locator": "Milano 261, carte 107 e 108, risposte 12172 e 12333",
+        "usage_note": "Il questionario documenta i denti [i deːnt] e un dente marcio [un deːnt kariˈaː].",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.gh-e",
+      "kind": "vocabulary",
+      "position": 69,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "gh’è",
+        "italian": "c’è",
+        "category": "espressione di presenza",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ɡɛ]",
+        "source_locator": "Milano 261, carte 985 e 1550, risposte 212359 e 241601",
+        "usage_note": "La grafia didattica gh’è rende la forma fonetica che apre due risposte per «c’è».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.pan",
+      "kind": "vocabulary",
+      "position": 70,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "pan",
+        "italian": "pane",
+        "category": "sostantivo maschile",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[pãˑŋ]",
+        "source_locator": "Milano 261, carta 985, risposta 212359",
+        "usage_note": "Il nome è attestato nel gruppo [ɡɛ pɔk pãˑŋ], «c’è poco pane».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "lesson.02.articoli-un-una",
+      "kind": "lesson",
+      "position": 14,
+      "published": true,
+      "parent_id": "unit.02",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "wikizionario-sciura"
+        ],
+        "title": "Presentare qualcosa con un e una",
+        "objective": "Usa gli articoli indeterminativi nei modelli al maschile e al femminile.",
+        "theory": "Se presenti un oggetto senza specificare quale, puoi usare un. Nelle risposte del questionario trovi un mantell e un dent. Davanti a un femminile, nel modello registrato per «una bella signora» trovi [ˈunɐ], qui scritto una. Puoi poi riprendere la stessa persona con l’articolo determinativo la, come negli esempi «una bella sciura» e «la sciura».",
+        "examples": [
+          {
+            "milanese": "un mantell",
+            "italian": "un mantello (estratto dalla risposta della carta 1570)"
+          },
+          {
+            "milanese": "un dent",
+            "italian": "un dente (estratto dalla risposta della carta 108)"
+          },
+          {
+            "milanese": "una bella sciura",
+            "italian": "una bella signora (grafia didattica per la carta 49)"
+          },
+          {
+            "milanese": "la sciura",
+            "italian": "la signora (ripresa didattica)"
+          }
+        ],
+        "pronunciation": "La trascrizione [un manˈtɛl] ha l’accento sull’ultima sillaba di mantell. In [ˈunɐ ˈbɛlɐ ˈʃʊˑrɐ], [ɐ] è la vocale finale che qui si scrive a.",
+        "summary": "Hai introdotto nomi singolari con un e una e ripreso una persona già individuata con la.",
+        "vocabulary_ids": [
+          "word.mantell",
+          "word.dent",
+          "word.sciura"
+        ],
+        "exercise_ids": [
+          "lesson.02.articoli-un-una.01",
+          "lesson.02.articoli-un-una.02",
+          "lesson.02.articoli-un-una.03",
+          "lesson.02.articoli-un-una.04",
+          "lesson.02.articoli-un-una.05",
+          "lesson.02.articoli-un-una.06",
+          "lesson.02.articoli-un-una.07",
+          "lesson.02.articoli-un-una.08",
+          "lesson.02.articoli-un-una.09",
+          "lesson.02.articoli-un-una.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.articoli-un-una.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.02.articoli-un-una",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Scrivi solo l’articolo mancante in «___ mantell» (un mantello).",
+        "answers": [
+          "un"
+        ],
+        "explanation": "La risposta trascritta per Milano inizia con [un manˈtɛl].",
+        "vocabulary_ids": [
+          "word.mantell"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.articoli-un-una.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.02.articoli-un-una",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Che cosa indica il gruppo «un dent»?",
+        "answers": [
+          "un dente"
+        ],
+        "explanation": "Nel gruppo un dent, dent corrisponde a «dente».",
+        "vocabulary_ids": [
+          "word.dent"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.articoli-un-una.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.02.articoli-un-una",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "wikizionario-sciura"
+        ],
+        "type": "choice",
+        "prompt": "Quale articolo apre «una bella signora» nel modello milanese della lezione?",
+        "answers": [
+          "una"
+        ],
+        "explanation": "La risposta della carta 49 inizia con [ˈunɐ]; nella lezione usiamo la grafia una.",
+        "vocabulary_ids": [
+          "word.sciura"
+        ],
+        "options": [
+          "la",
+          "un",
+          "una"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.articoli-un-una.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.02.articoli-un-una",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "wikizionario-sciura"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi «una bella signora» usando il modello della carta 49.",
+        "answers": [
+          "una bella sciura"
+        ],
+        "explanation": "Una precede l’aggettivo bella e il nome sciura.",
+        "vocabulary_ids": [
+          "word.sciura"
+        ],
+        "tokens": [
+          "sciura",
+          "una",
+          "bella"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.articoli-un-una.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.02.articoli-un-una",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "wikizionario-sciura"
+        ],
+        "type": "choice",
+        "prompt": "Hai già nominato una signora. Quale gruppo significa «la signora»?",
+        "answers": [
+          "la sciura"
+        ],
+        "explanation": "L’articolo determinativo la può riprendere la persona già individuata.",
+        "vocabulary_ids": [
+          "word.sciura"
+        ],
+        "options": [
+          "una sciura",
+          "la sciura",
+          "el sciur"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.articoli-un-una.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.02.articoli-un-una",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina i gruppi al significato italiano.",
+        "answers": [
+          {
+            "un mantell": "un mantello",
+            "un dent": "un dente",
+            "una bella sciura": "una bella signora"
+          }
+        ],
+        "explanation": "Nei gruppi del questionario, un e una introducono nomi singolari.",
+        "vocabulary_ids": [
+          "word.mantell",
+          "word.dent",
+          "word.sciura"
+        ],
+        "pairs": [
+          {
+            "left": "un mantell"
+          },
+          {
+            "left": "un dent"
+          },
+          {
+            "left": "una bella sciura"
+          }
+        ],
+        "right_options": [
+          "una bella signora",
+          "un dente",
+          "un mantello"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.articoli-un-una.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.02.articoli-un-una",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "In [manˈtɛl], dove cade l’accento di mantell?",
+        "answers": [
+          "Sulla seconda sillaba."
+        ],
+        "explanation": "Il segno ˈ precede [tɛl], la seconda sillaba.",
+        "vocabulary_ids": [
+          "word.mantell"
+        ],
+        "options": [
+          "Sulla prima sillaba.",
+          "Sulla seconda sillaba."
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.articoli-un-una.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.02.articoli-un-una",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "error",
+        "prompt": "Correggi «una dent» in modo che significhi «un dente».",
+        "answers": [
+          "un dent"
+        ],
+        "explanation": "Il gruppo maschile attestato usa un.",
+        "vocabulary_ids": [
+          "word.dent"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.articoli-un-una.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.02.articoli-un-una",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale gruppo introduce un mantello lasciando aperto di quale mantello si tratti?",
+        "answers": [
+          "un mantell"
+        ],
+        "explanation": "Un introduce un referente senza individuarlo come farebbe el.",
+        "vocabulary_ids": [
+          "word.mantell"
+        ],
+        "options": [
+          "el mantell",
+          "un mantell",
+          "i mantell"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.articoli-un-una.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.02.articoli-un-una",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "wikizionario-sciura"
+        ],
+        "type": "boolean",
+        "prompt": "In «una bella sciura», l’articolo precede sia l’aggettivo sia il nome.",
+        "answers": [
+          "true"
+        ],
+        "explanation": "L’ordine del modello è articolo, aggettivo, nome.",
+        "vocabulary_ids": [
+          "word.sciura"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.dire-che-ce",
+      "kind": "lesson",
+      "position": 15,
+      "published": true,
+      "parent_id": "unit.02",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Dire che c’è qualcosa con gh’è",
+        "objective": "Riconosci e usa gh’è per segnalare la presenza di qualcosa al singolare.",
+        "theory": "Nelle risposte raccolte a Milano, «c’è poco pane» comincia con [ɡɛ], scritto gh’è nella lezione. Lo stesso attacco compare nella risposta per «c’è una macchia». Questi esempi mettono per prima la formula gh’è e poi ciò che c’è. Puoi applicare lo stesso schema al mantello già studiato e ottenere «Gh’è un mantell».",
+        "examples": [
+          {
+            "milanese": "gh’è poc pan",
+            "italian": "c’è poco pane (grafia didattica per la carta 985)"
+          },
+          {
+            "milanese": "[ɡ ɛ ˈunɐ z̠ˈmadʒɐ]",
+            "italian": "c’è una macchia (una delle risposte della carta 1550)"
+          },
+          {
+            "milanese": "Gh’è un mantell.",
+            "italian": "C’è un mantello. (esempio didattico)"
+          }
+        ],
+        "pronunciation": "Nella trascrizione [ɡɛ], [ɡ] è la g dura di «gatto» e [ɛ] è una e aperta. Nella grafia gh’è si scrive un apostrofo.",
+        "summary": "Hai riconosciuto gh’è all’inizio di una frase e lo hai usato per dire che qualcosa è presente.",
+        "vocabulary_ids": [
+          "word.gh-e",
+          "word.pan",
+          "word.mantell"
+        ],
+        "exercise_ids": [
+          "lesson.02.dire-che-ce.01",
+          "lesson.02.dire-che-ce.02",
+          "lesson.02.dire-che-ce.03",
+          "lesson.02.dire-che-ce.04",
+          "lesson.02.dire-che-ce.05",
+          "lesson.02.dire-che-ce.06",
+          "lesson.02.dire-che-ce.07",
+          "lesson.02.dire-che-ce.08",
+          "lesson.02.dire-che-ce.09",
+          "lesson.02.dire-che-ce.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.dire-che-ce.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.02.dire-che-ce",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale espressione significa «c’è» nei modelli della lezione?",
+        "answers": [
+          "gh’è"
+        ],
+        "explanation": "La trascrizione [ɡɛ] corrisponde qui a gh’è.",
+        "vocabulary_ids": [
+          "word.gh-e"
+        ],
+        "options": [
+          "gh’è",
+          "l’è chì",
+          "el se ciama"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.dire-che-ce.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.02.dire-che-ce",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «Gh’è poc pan».",
+        "answers": [
+          "c’è poco pane",
+          "ci è poco pane"
+        ],
+        "explanation": "La carta 985 ha come stimolo «C’è poco pane».",
+        "vocabulary_ids": [
+          "word.gh-e",
+          "word.pan"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.dire-che-ce.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.02.dire-che-ce",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa con il solo nome che significa «pane»: «Gh’è poc ___».",
+        "answers": [
+          "pan"
+        ],
+        "explanation": "Pan è il nome che chiude il gruppo studiato.",
+        "vocabulary_ids": [
+          "word.pan"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.dire-che-ce.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.02.dire-che-ce",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi «C’è un mantello» secondo l’esempio didattico.",
+        "answers": [
+          "gh’è un mantell"
+        ],
+        "explanation": "Gh’è viene prima del gruppo un mantell.",
+        "vocabulary_ids": [
+          "word.gh-e",
+          "word.mantell"
+        ],
+        "tokens": [
+          "mantell",
+          "Gh’è",
+          "un"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.dire-che-ce.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.02.dire-che-ce",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Che cosa dice il gruppo poc pan rispetto al solo pan?",
+        "answers": [
+          "Che la quantità di pane è piccola."
+        ],
+        "explanation": "Poc specifica la quantità di pane.",
+        "vocabulary_ids": [
+          "word.pan"
+        ],
+        "options": [
+          "Che il pane è nuovo.",
+          "Che la quantità di pane è piccola.",
+          "Che il pane è nel forno."
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.dire-che-ce.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.02.dire-che-ce",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "error",
+        "prompt": "In «ghè» manca un segno della grafia didattica. Riscrivi l’espressione «c’è».",
+        "answers": [
+          "gh’è"
+        ],
+        "explanation": "La grafia della lezione inserisce un apostrofo tra gh ed è.",
+        "vocabulary_ids": [
+          "word.gh-e"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.dire-che-ce.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.02.dire-che-ce",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale frase italiana corrisponde alla risposta [ɡ ɛ ˈunɐ z̠ˈmadʒɐ]?",
+        "answers": [
+          "C’è una macchia."
+        ],
+        "explanation": "Lo stimolo dell’atlante per questa risposta è «C’è una macchia».",
+        "vocabulary_ids": [
+          "word.gh-e"
+        ],
+        "options": [
+          "C’è poco pane.",
+          "C’è un mantello.",
+          "C’è una macchia."
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.dire-che-ce.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.02.dire-che-ce",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale suono apre [ɡɛ]?",
+        "answers": [
+          "La g di «gatto»."
+        ],
+        "explanation": "Il simbolo [ɡ] indica la consonante iniziale di «gatto».",
+        "vocabulary_ids": [
+          "word.gh-e"
+        ],
+        "options": [
+          "La g di «gelo».",
+          "La g di «gatto».",
+          "La c di «cena»."
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.dire-che-ce.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.02.dire-che-ce",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "boolean",
+        "prompt": "In «Gh’è un mantell», il gruppo un mantell dice che cosa è presente.",
+        "answers": [
+          "true"
+        ],
+        "explanation": "Gh’è introduce la presenza e un mantell identifica la cosa presente.",
+        "vocabulary_ids": [
+          "word.gh-e",
+          "word.mantell"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.dire-che-ce.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.02.dire-che-ce",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_mi",
+        "prompt": "Scrivi «C’è poco pane» con la grafia didattica della lezione.",
+        "answers": [
+          "gh’è poc pan"
+        ],
+        "explanation": "La forma studiata è gh’è poc pan, con l’apostrofo in gh’è.",
+        "vocabulary_ids": [
+          "word.gh-e",
+          "word.pan"
+        ]
+      }
     }
   ]
 }
