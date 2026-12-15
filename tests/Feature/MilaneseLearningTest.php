@@ -220,8 +220,8 @@ class MilaneseLearningTest extends TestCase
         $this->assertCount(44, array_filter($historical, fn ($record) => str_starts_with($record['id'], 'historical.cherubini.')));
         $this->assertSame($counts['vocabulary'] - count($historical), $report['curriculum_counts']['vocabulary']);
         $this->assertFalse($report['ready']);
-        $this->assertSame(15, $counts['lesson']);
-        $this->assertSame(14, $report['curriculum_counts']['lesson']);
+        $this->assertSame(17, $counts['lesson']);
+        $this->assertSame(16, $report['curriculum_counts']['lesson']);
         $this->assertSame(1, $report['curriculum_counts']['unit_test']);
         $this->assertSame([
             'L’unità unit.02 deve contenere 10 lezioni complete.',
@@ -304,6 +304,17 @@ class MilaneseLearningTest extends TestCase
                 'gh’è', 'c’è poco pane', 'pan', ['Gh’è', 'un', 'mantell'],
                 'Che la quantità di pane è piccola.', "gh'è", 'C’è una macchia.',
                 'La g di «gatto».', 'true', 'gh’è poc pan',
+            ],
+            'lesson.02.non-capisco-con-minga' => [
+                'Capissi minga.', 'capissi minga', 'capissi', 'capissi minga', 'Non ho mangiato.',
+                'La forma corrispondente a «ho».', 'false', 'La sillaba con pi.',
+                ['capissi minga' => 'non capisco', '[ʊ ˈmiŋɡɐ manˈdʒaː]' => 'non ho mangiato'],
+                'La forma corrispondente a «mangiato».',
+            ],
+            'lesson.02.domande-di-motivo-e-luogo' => [
+                'perchè', 'come mai taci', 'te', ['Perchè', 'te', 'taset?'], '[in ˈdue te veː]',
+                ['Perchè te taset?' => 'Il motivo', '[in ˈdue te veː]' => 'La destinazione'],
+                'true', 'A chi ascolta.', '[ɛ], una e aperta.', 'taset',
             ],
         ];
         $this->getJson(route('milanese.data'))

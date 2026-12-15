@@ -170,6 +170,15 @@
       "consulted": true,
       "revision": "edcd27193dfb9b6d6ba7fcfe00e79b326b613c6f",
       "note": "CSV depositati da LiRI, Università di Zurigo. Consultate le righe present per il punto AIS 261, Milano. Si tratta di risposte a stimoli del questionario. I percorsi WAV sono registrati nel CSV; le lezioni usano il riscontro fonetico scritto."
+    },
+    {
+      "id": "porta-sissignor-capissi",
+      "title": "Carlo Porta, Sissignor! Saran fors anch",
+      "url": "https://it.wikisource.org/w/index.php?oldid=3745661",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.it",
+      "consulted": true,
+      "revision": "3745661",
+      "note": "Riscontro storico della grafia capissi al v. 5 («quest el capissi»). Originale in pubblico dominio; trascrizione Wikisource."
     }
   ],
   "records": [
@@ -6617,6 +6626,710 @@
         "vocabulary_ids": [
           "word.gh-e",
           "word.pan"
+        ]
+      }
+    },
+    {
+      "id": "word.capissi",
+      "kind": "vocabulary",
+      "position": 71,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "porta-sissignor-capissi"
+        ],
+        "milanese": "capissi",
+        "italian": "capisco",
+        "category": "verbo, prima persona singolare",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[kaˈpis̠i]",
+        "source_locator": "Milano 261, carta 1658, risposta 272516. Porta, Sissignor! Saran fors anch, v. 5.",
+        "usage_note": "Forma isolata dalla risposta per «non capisco», [kaˈpis̠i ˈmĩˑŋɡɐ]. La grafia capissi è attestata in Porta.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.perche-motivo",
+      "kind": "vocabulary",
+      "position": 72,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "perchè",
+        "italian": "perché? (per quale motivo?)",
+        "category": "avverbio interrogativo",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[perˈkɛ]",
+        "source_locator": "Milano 261, carta 1600, risposta 73287.",
+        "usage_note": "Grafia didattica per la forma che apre le risposte allo stimolo «Perché taci?».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.taset",
+      "kind": "vocabulary",
+      "position": 73,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "taset",
+        "italian": "taci",
+        "category": "verbo, seconda persona singolare",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈtaz̠et]",
+        "source_locator": "Milano 261, carta 1600, risposta 73287.",
+        "usage_note": "Grafia didattica per la forma che segue te nella prima risposta allo stimolo «Perché taci?».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "lesson.02.non-capisco-con-minga",
+      "kind": "lesson",
+      "position": 16,
+      "published": true,
+      "parent_id": "unit.02",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "porta-sissignor-capissi",
+          "wikizionario-minga"
+        ],
+        "title": "Dire che non capisci con minga",
+        "objective": "Usa capissi minga per segnalare che non hai capito e riconosci la posizione di minga in due frasi.",
+        "theory": "Se qualcuno dice qualcosa che non capisci, puoi usare capissi minga. Nel questionario di Milano, la risposta a «Non capisco» è [kaˈpis̠i ˈmĩˑŋɡɐ]. Capissi significa «capisco» e minga viene dopo il verbo. In un altro esempio, [ʊ ˈmiŋɡɐ manˈdʒaː], la risposta significa «non ho mangiato»: minga viene dopo la forma che corrisponde a «ho» e prima della forma che corrisponde a «mangiato». In entrambe le frasi, guarda quale parte del verbo precede minga.",
+        "examples": [
+          {
+            "milanese": "capissi minga",
+            "italian": "non capisco (grafia didattica della risposta alla carta 1658)"
+          },
+          {
+            "milanese": "[ʊ ˈmiŋɡɐ manˈdʒaː]",
+            "italian": "non ho mangiato (risposta allo stimolo «Sono digiuno», carta 1013)"
+          }
+        ],
+        "pronunciation": "La trascrizione [kaˈpis̠i] mette l’accento sulla sillaba [pi]. In [ˈmĩˑŋɡɐ], il segno ˈ introduce la prima sillaba, che è quella accentata.",
+        "summary": "Sai dire che non capisci e riconosci dove si colloca minga quando il verbo è formato da una o più parole.",
+        "vocabulary_ids": [
+          "word.capissi",
+          "word.minga"
+        ],
+        "exercise_ids": [
+          "lesson.02.non-capisco-con-minga.01",
+          "lesson.02.non-capisco-con-minga.02",
+          "lesson.02.non-capisco-con-minga.03",
+          "lesson.02.non-capisco-con-minga.04",
+          "lesson.02.non-capisco-con-minga.05",
+          "lesson.02.non-capisco-con-minga.06",
+          "lesson.02.non-capisco-con-minga.07",
+          "lesson.02.non-capisco-con-minga.08",
+          "lesson.02.non-capisco-con-minga.09",
+          "lesson.02.non-capisco-con-minga.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.non-capisco-con-minga.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.02.non-capisco-con-minga",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "porta-sissignor-capissi"
+        ],
+        "type": "choice",
+        "prompt": "Se non hai capito una spiegazione, quale formula lo dice?",
+        "answers": [
+          "Capissi minga."
+        ],
+        "explanation": "La carta 1658 documenta questa risposta per «non capisco».",
+        "vocabulary_ids": [
+          "word.capissi",
+          "word.minga"
+        ],
+        "options": [
+          "Capissi minga.",
+          "Spetta un moment.",
+          "Gh’è poc pan."
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.non-capisco-con-minga.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.02.non-capisco-con-minga",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "porta-sissignor-capissi"
+        ],
+        "type": "flashcard",
+        "prompt": "Scrivi «Non capisco» nella grafia della lezione.",
+        "answers": [
+          "capissi minga"
+        ],
+        "explanation": "Capissi è il verbo e minga lo nega.",
+        "vocabulary_ids": [
+          "word.capissi",
+          "word.minga"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.non-capisco-con-minga.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.02.non-capisco-con-minga",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "porta-sissignor-capissi"
+        ],
+        "type": "cloze",
+        "prompt": "Completa con il solo verbo: «___ minga» (non capisco).",
+        "answers": [
+          "capissi"
+        ],
+        "explanation": "La forma corrispondente a «capisco» è capissi.",
+        "vocabulary_ids": [
+          "word.capissi"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.non-capisco-con-minga.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.02.non-capisco-con-minga",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "error",
+        "prompt": "Correggi l’ordine in «minga capissi» secondo la risposta della carta 1658.",
+        "answers": [
+          "capissi minga"
+        ],
+        "explanation": "Nella risposta milanese minga segue capissi.",
+        "vocabulary_ids": [
+          "word.capissi",
+          "word.minga"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.non-capisco-con-minga.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.02.non-capisco-con-minga",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale significato ha [ʊ ˈmiŋɡɐ manˈdʒaː] nella lezione?",
+        "answers": [
+          "Non ho mangiato."
+        ],
+        "explanation": "Il questionario registra questa risposta allo stimolo «Sono digiuno».",
+        "vocabulary_ids": [
+          "word.minga"
+        ],
+        "options": [
+          "Non ho capito.",
+          "Non mangio qui.",
+          "Non ho mangiato."
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.non-capisco-con-minga.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.02.non-capisco-con-minga",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale parte della frase [ʊ ˈmiŋɡɐ manˈdʒaː] precede minga?",
+        "answers": [
+          "La forma corrispondente a «ho»."
+        ],
+        "explanation": "Il gruppo iniziale [ʊ] corrisponde a «ho» nella traduzione.",
+        "vocabulary_ids": [
+          "word.minga"
+        ],
+        "options": [
+          "La forma corrispondente a «mangiato».",
+          "La forma corrispondente a «ho».",
+          "Nessuna parola."
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.non-capisco-con-minga.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.02.non-capisco-con-minga",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "boolean",
+        "prompt": "In entrambe le risposte studiate, minga apre la frase.",
+        "answers": [
+          "false"
+        ],
+        "explanation": "Minga segue capissi nel primo esempio e [ʊ] nel secondo.",
+        "vocabulary_ids": [
+          "word.capissi",
+          "word.minga"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.non-capisco-con-minga.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.02.non-capisco-con-minga",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale sillaba porta l’accento in [kaˈpis̠i]?",
+        "answers": [
+          "La sillaba con pi."
+        ],
+        "explanation": "Il segno ˈ precede la sillaba che inizia con pi.",
+        "vocabulary_ids": [
+          "word.capissi"
+        ],
+        "options": [
+          "La sillaba con ca.",
+          "La sillaba con pi.",
+          "L’ultima sillaba."
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.non-capisco-con-minga.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.02.non-capisco-con-minga",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina ciascuna risposta alla traduzione.",
+        "answers": [
+          {
+            "capissi minga": "non capisco",
+            "[ʊ ˈmiŋɡɐ manˈdʒaː]": "non ho mangiato"
+          }
+        ],
+        "explanation": "La prima risposta riguarda la comprensione. La seconda riguarda il mangiare.",
+        "vocabulary_ids": [
+          "word.capissi",
+          "word.minga"
+        ],
+        "pairs": [
+          {
+            "left": "capissi minga"
+          },
+          {
+            "left": "[ʊ ˈmiŋɡɐ manˈdʒaː]"
+          }
+        ],
+        "right_options": [
+          "non ho mangiato",
+          "non capisco"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.non-capisco-con-minga.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.02.non-capisco-con-minga",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale parte di [ʊ ˈmiŋɡɐ manˈdʒaː] segue minga?",
+        "answers": [
+          "La forma corrispondente a «mangiato»."
+        ],
+        "explanation": "Il participio [manˈdʒaː] compare dopo minga.",
+        "vocabulary_ids": [
+          "word.minga"
+        ],
+        "options": [
+          "La forma corrispondente a «ho».",
+          "La forma corrispondente a «mangiato».",
+          "La forma corrispondente a «capisco»."
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.domande-di-motivo-e-luogo",
+      "kind": "lesson",
+      "position": 17,
+      "published": true,
+      "parent_id": "unit.02",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Chiedere un motivo o un luogo",
+        "objective": "Distingui una domanda con perchè da una domanda di luogo e riconosci te nei due modelli.",
+        "theory": "Nel questionario di Milano, una risposta a «Perché taci?» è [perˈkɛ te ˈtaz̠et]. Nella grafia didattica la scriviamo «Perchè te taset?». Perchè introduce una domanda sul motivo. In [in ˈdue te veː], già incontrata nella prima unità, si domanda invece la destinazione. Entrambi gli esempi si rivolgono a chi ascolta e hanno te davanti al verbo.",
+        "examples": [
+          {
+            "milanese": "Perchè te taset?",
+            "italian": "Perché taci? (grafia didattica per la carta 1600)"
+          },
+          {
+            "milanese": "[in ˈdue te veː]",
+            "italian": "Dove vai? (trascrizione della carta 821)"
+          }
+        ],
+        "pronunciation": "La trascrizione [perˈkɛ] indica una e aperta accentata alla fine. Nella grafia didattica della lezione la scriviamo è, con accento grave. In [ˈtaz̠et] l’accento è sulla prima sillaba.",
+        "summary": "Sai riconoscere una domanda sul motivo e distinguerla da una domanda sulla destinazione.",
+        "vocabulary_ids": [
+          "word.perche-motivo",
+          "word.taset",
+          "word.ti-soggetto",
+          "word.in-due-te-ve"
+        ],
+        "exercise_ids": [
+          "lesson.02.domande-di-motivo-e-luogo.01",
+          "lesson.02.domande-di-motivo-e-luogo.02",
+          "lesson.02.domande-di-motivo-e-luogo.03",
+          "lesson.02.domande-di-motivo-e-luogo.04",
+          "lesson.02.domande-di-motivo-e-luogo.05",
+          "lesson.02.domande-di-motivo-e-luogo.06",
+          "lesson.02.domande-di-motivo-e-luogo.07",
+          "lesson.02.domande-di-motivo-e-luogo.08",
+          "lesson.02.domande-di-motivo-e-luogo.09",
+          "lesson.02.domande-di-motivo-e-luogo.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.domande-di-motivo-e-luogo.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.02.domande-di-motivo-e-luogo",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale parola apre la domanda sul motivo nella grafia di questa lezione?",
+        "answers": [
+          "perchè"
+        ],
+        "explanation": "Perchè, qui scritto con è grave, introduce la domanda sul motivo.",
+        "vocabulary_ids": [
+          "word.perche-motivo"
+        ],
+        "options": [
+          "te",
+          "taset",
+          "perchè"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.domande-di-motivo-e-luogo.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.02.domande-di-motivo-e-luogo",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «Perchè te taset?».",
+        "answers": [
+          "perché taci",
+          "perchè taci",
+          "come mai taci",
+          "perché stai zitto",
+          "perché stai zitta",
+          "perché non parli"
+        ],
+        "explanation": "Lo stimolo della carta 1600 è «Perché taci?».",
+        "vocabulary_ids": [
+          "word.perche-motivo",
+          "word.taset"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.domande-di-motivo-e-luogo.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.02.domande-di-motivo-e-luogo",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa con la parola breve mancante: «Perchè ___ taset?».",
+        "answers": [
+          "te"
+        ],
+        "explanation": "Nella prima risposta della carta 1600, te precede il verbo.",
+        "vocabulary_ids": [
+          "word.ti-soggetto",
+          "word.taset"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.domande-di-motivo-e-luogo.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.02.domande-di-motivo-e-luogo",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi «Perché taci?» secondo il modello della lezione.",
+        "answers": [
+          "perchè te taset"
+        ],
+        "explanation": "La domanda comincia con perchè e prosegue con te taset.",
+        "vocabulary_ids": [
+          "word.perche-motivo",
+          "word.taset"
+        ],
+        "tokens": [
+          "taset?",
+          "te",
+          "Perchè"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.domande-di-motivo-e-luogo.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.02.domande-di-motivo-e-luogo",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale domanda useresti per conoscere una destinazione?",
+        "answers": [
+          "[in ˈdue te veː]"
+        ],
+        "explanation": "La carta 821 documenta questa risposta per «Dove vai?».",
+        "vocabulary_ids": [
+          "word.in-due-te-ve",
+          "word.perche-motivo"
+        ],
+        "options": [
+          "Perchè te taset?",
+          "[in ˈdue te veː]",
+          "Capissi minga."
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.domande-di-motivo-e-luogo.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.02.domande-di-motivo-e-luogo",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina le domande al tipo di informazione richiesto.",
+        "answers": [
+          {
+            "Perchè te taset?": "Il motivo",
+            "[in ˈdue te veː]": "La destinazione"
+          }
+        ],
+        "explanation": "Perchè chiede il motivo. In due chiede dove si va.",
+        "vocabulary_ids": [
+          "word.perche-motivo",
+          "word.taset",
+          "word.in-due-te-ve"
+        ],
+        "pairs": [
+          {
+            "left": "Perchè te taset?"
+          },
+          {
+            "left": "[in ˈdue te veː]"
+          }
+        ],
+        "right_options": [
+          "La destinazione",
+          "Il motivo"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.domande-di-motivo-e-luogo.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.02.domande-di-motivo-e-luogo",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "boolean",
+        "prompt": "Nei due modelli, te si trova subito prima del verbo.",
+        "answers": [
+          "true"
+        ],
+        "explanation": "Nelle risposte si leggono te taset e [te veː].",
+        "vocabulary_ids": [
+          "word.ti-soggetto",
+          "word.taset",
+          "word.in-due-te-ve"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.domande-di-motivo-e-luogo.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.02.domande-di-motivo-e-luogo",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "A chi si rivolgono le due domande della lezione?",
+        "answers": [
+          "A chi ascolta."
+        ],
+        "explanation": "I due modelli corrispondono a «taci» e «vai», alla seconda persona singolare.",
+        "vocabulary_ids": [
+          "word.taset",
+          "word.in-due-te-ve"
+        ],
+        "options": [
+          "A chi ascolta.",
+          "A chi parla.",
+          "A una terza persona."
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.domande-di-motivo-e-luogo.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.02.domande-di-motivo-e-luogo",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale vocale finale è trascritta in [perˈkɛ]?",
+        "answers": [
+          "[ɛ], una e aperta."
+        ],
+        "explanation": "La trascrizione termina in [ɛ] e la lezione la rappresenta con è.",
+        "vocabulary_ids": [
+          "word.perche-motivo"
+        ],
+        "options": [
+          "[e], una e chiusa.",
+          "[i], una i.",
+          "[ɛ], una e aperta."
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.domande-di-motivo-e-luogo.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.02.domande-di-motivo-e-luogo",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi solo il verbo che significa «taci» nel modello «Perchè te ___?».",
+        "answers": [
+          "taset"
+        ],
+        "explanation": "Taset è il verbo che segue te nella grafia didattica.",
+        "vocabulary_ids": [
+          "word.taset"
         ]
       }
     }

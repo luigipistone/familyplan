@@ -176,6 +176,20 @@ consultabile.
 [Mai morti](https://archive.org/details/Radioteatro.MaiMorti)
 · [Sala Attesa Gioco #003](https://archive.org/details/SalaAttesaGioco003)
 
+La ricerca successiva ha individuato due schede radiofoniche
+consultabili: *Primo Moroni su Milano e i suoi quartieri* (Radio
+Popolare, data indicata come imprecisata nella descrizione) e
+*Milanesi brava gente? Balordi, sbirri e banditi con Radiografia nera*
+(Radio Vanloon, 8 giugno 2019). Entrambe sono catalogate in italiano e
+non offrono una trascrizione. Il download degli MP3 reindirizza
+rispettivamente a `dn710705.ca.archive.org` e
+`dn711306.ca.archive.org`, con risposta 403 dal proxy Cloud. Le schede
+consentono di individuare gli interventi, ma senza ascolto o
+trascrizione non si può verificare un eventuale passaggio spontaneo in
+milanese.
+[Primo Moroni su Milano e i suoi quartieri](https://archive.org/details/ac-1001-a-primo-su-milano-quartieri-ott)
+· [Milanesi brava gente?](https://archive.org/details/RadioVanloon-7_33)
+
 ### Lezioni della prima unità
 
 1. **Leggere oeu e sci** introduce quattro parole e le relative indicazioni
@@ -246,7 +260,20 @@ grafia delle rispettive fonti.
    `gh’è poc pan` come grafia didattica e `Gh’è un mantell` come
    esempio costruito dal modello.
 
-Le quattro lezioni hanno 10 esercizi ciascuna. Nel percorso compaiono
+5. **Dire che non capisci con minga** confronta la carta 1658
+   (risposta 272516, `kaˈpis̠i ˈmĩˑŋɡɐ`) con la carta 1013
+   (risposta 205725, `ʊ ˈmiŋɡɐ manˈdʒaː`). Nella prima frase
+   *minga* segue il verbo, nella seconda si colloca tra ausiliare e
+   participio. La grafia *capissi* ha un riscontro storico nel verso 5
+   di *Sissignor! Saran fors anch*.
+   [Porta, revisione 3745661](https://it.wikisource.org/w/index.php?oldid=3745661)
+6. **Chiedere un motivo o un luogo** confronta la domanda sul motivo
+   della carta 1600 (risposta 73287, prima variante
+   `perˈkɛ te ˈtaz̠et`) con la domanda di destinazione della carta 821
+   (risposta 65672, `in ˈdue te veː`). *Perchè te taset?* è la grafia
+   didattica adottata per il primo esempio.
+
+Le sei lezioni hanno 10 esercizi ciascuna. Nel percorso compaiono
 sotto il titolo dell’unità. La prima si sblocca dopo il superamento del
 test della prima unità. Le attestazioni AIS sono risposte a stimoli di
 un questionario.
@@ -285,10 +312,10 @@ validata.
 | Contenuto | Incluso | Obiettivo richiesto |
 | --- | ---: | ---: |
 | Voci di riferimento storico | 50 (44 Cherubini, 2 formule da Porta e 4 espressioni da Tessa) | Non sostituiscono il lessico del corso |
-| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 20 | 1.000 |
+| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 23 | 1.000 |
 | Unità didattiche nel catalogo | 1 completa e 1 parziale | 12 |
-| Lezioni complete nei contenuti pilota | 14 | 120 |
-| Esercizi didattici e quesiti di verifica | 152 (140 di lezione e 12 del test) | 1.500 |
+| Lezioni complete nei contenuti pilota | 16 | 120 |
+| Esercizi didattici e quesiti di verifica | 172 (160 di lezione e 12 del test) | 1.500 |
 | Test di unità | 1 | 12 |
 | Schede grammaticali | 1 | 40 |
 | Modi di dire e proverbi | 0 | 100 |
@@ -348,7 +375,7 @@ in questi conteggi. Non copiarli nel catalogo o in produzione.
 Il catalogo è `resources/content/milanese/course.json`. Le 12 unità desiderate
 sono elencate nel piano editoriale nei metadati. Il catalogo contiene i
 record didattici delle dieci lezioni dell’unità 1, del relativo test finale e
-delle prime quattro lezioni dell’unità 2.
+delle prime sei lezioni dell’unità 2.
 Ogni record pubblicato deve avere fonte consultata e stato di verifica.
 Le lezioni includono teoria, obiettivo, pronuncia, esempi, vocaboli e
 10–15 esercizi. Il test usa la stessa correzione e ha un’introduzione con
@@ -430,8 +457,8 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 - In Chromium con viewport mobile e database SQLite isolato, verificati
   accesso, percorso, correzione della terza lezione dell’unità 2 e sblocco
   della quarta. Le schermate di prova usano un profilo sintetico.
-- PHPUnit passa con 53 test e 737 asserzioni. Il test delle lezioni pilota usa
-  l’API del corso, verifica lo sblocco sequenziale e completa quattordici lezioni e il test della prima unità, per 152 quesiti.
+- PHPUnit passa con 53 test e 789 asserzioni. Il test delle lezioni pilota usa
+  l’API del corso, verifica lo sblocco sequenziale e completa sedici lezioni e il test della prima unità, per 172 quesiti.
 - `milanese:verify-course` restituisce il codice 1 previsto per il corso
   incompleto. La prima unità supera il controllo di struttura. Alla seconda mancano
-  sei lezioni e il test finale. Nel corso restano 106 lezioni e 11 test finali.
+  quattro lezioni e il test finale. Nel corso restano 104 lezioni e 11 test finali.
