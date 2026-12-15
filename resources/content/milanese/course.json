@@ -5137,6 +5137,773 @@
           "con el milanes"
         ]
       }
+    },
+    {
+      "id": "unit.02",
+      "kind": "unit",
+      "position": 2,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Articoli, pronomi e frasi semplici",
+        "description": "Prime lezioni sugli articoli determinativi e sui pronomi soggetto."
+      }
+    },
+    {
+      "id": "word.diit",
+      "kind": "vocabulary",
+      "position": 62,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "diit",
+        "italian": "dito, dita",
+        "category": "sostantivo maschile",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[diːt]",
+        "source_locator": "Milano 261, carta 153, risposta 21556",
+        "usage_note": "La carta trascrive [el diːt] al singolare e [i diːt] al plurale. Diit è la grafia didattica adottata qui.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.man",
+      "kind": "vocabulary",
+      "position": 63,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "man",
+        "italian": "mano",
+        "category": "sostantivo femminile",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[mãːn]",
+        "source_locator": "Milano 261, carta 148, risposta 20761",
+        "usage_note": "La parola è estratta dalla risposta [la mãːn ˈdɛs̠trɐ], corrispondente a «la mano destra».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.mi-soggetto",
+      "kind": "vocabulary",
+      "position": 64,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "tessa-primavera-covini"
+        ],
+        "milanese": "mì",
+        "italian": "io",
+        "category": "pronome soggetto",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[mi]",
+        "source_locator": "Milano 261, tavola 1701_C, risposta 104819",
+        "usage_note": "Prima persona singolare nel gruppo [mi ˈvedi]. La grafia accentata è attestata anche in Primavera di Tessa.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ti-soggetto",
+      "kind": "vocabulary",
+      "position": 65,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "ti",
+        "italian": "tu",
+        "category": "pronome soggetto",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ti]",
+        "source_locator": "Milano 261, tavola 1701_C, risposta 104819",
+        "usage_note": "Seconda persona singolare nel gruppo [ti te ˈvedet].",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.lu-soggetto",
+      "kind": "vocabulary",
+      "position": 66,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "lü",
+        "italian": "lui",
+        "category": "pronome soggetto",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ly]",
+        "source_locator": "Milano 261, tavola 1701_C, risposta 104819",
+        "usage_note": "Terza persona singolare maschile nel gruppo [ly el veːt]. Qui lü è una grafia didattica.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "lesson.02.articoli-el-la-i",
+      "kind": "lesson",
+      "position": 12,
+      "published": true,
+      "parent_id": "unit.02",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "wikizionario-coeur"
+        ],
+        "title": "Scegliere el, la e i",
+        "objective": "Riconosci l’articolo determinativo e distingui il singolare dal plurale nei modelli studiati.",
+        "theory": "Nelle risposte raccolte a Milano, trovi el davanti a coeur, un maschile singolare, e la davanti a man, un femminile singolare. Con diit puoi confrontare direttamente i due numeri: el diit significa «il dito», i diit «le dita». In questa coppia l’articolo distingue i due numeri e il nome resta uguale. La forma i rende qui l’italiano «le» perché «dita» ha il plurale femminile in italiano.",
+        "examples": [
+          {
+            "milanese": "el coeur",
+            "italian": "il cuore"
+          },
+          {
+            "milanese": "la man",
+            "italian": "la mano (dalla risposta «la mano destra»)"
+          },
+          {
+            "milanese": "el diit · i diit",
+            "italian": "il dito · le dita"
+          }
+        ],
+        "pronunciation": "Nella carta del questionario per «il dito; le dita», [diːt] contiene una i lunga. In questa lezione la doppia i di diit rappresenta quella durata. L’articolo i è una parola separata.",
+        "summary": "Hai usato el e la nei modelli al singolare e riconosciuto i come articolo del plurale in i diit.",
+        "vocabulary_ids": [
+          "word.coeur",
+          "word.man",
+          "word.diit"
+        ],
+        "exercise_ids": [
+          "lesson.02.articoli-el-la-i.01",
+          "lesson.02.articoli-el-la-i.02",
+          "lesson.02.articoli-el-la-i.03",
+          "lesson.02.articoli-el-la-i.04",
+          "lesson.02.articoli-el-la-i.05",
+          "lesson.02.articoli-el-la-i.06",
+          "lesson.02.articoli-el-la-i.07",
+          "lesson.02.articoli-el-la-i.08",
+          "lesson.02.articoli-el-la-i.09",
+          "lesson.02.articoli-el-la-i.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.articoli-el-la-i.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.02.articoli-el-la-i",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "wikizionario-coeur"
+        ],
+        "type": "choice",
+        "prompt": "Quale articolo apre il gruppo «el coeur»?",
+        "answers": [
+          "el"
+        ],
+        "explanation": "El precede il nome maschile singolare coeur.",
+        "vocabulary_ids": [
+          "word.coeur"
+        ],
+        "options": [
+          "la",
+          "el",
+          "i"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.articoli-el-la-i.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.02.articoli-el-la-i",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa con l’articolo della lezione: «___ man» (la mano).",
+        "answers": [
+          "la"
+        ],
+        "explanation": "Man, in questo gruppo, è accompagnato da la.",
+        "vocabulary_ids": [
+          "word.man"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.articoli-el-la-i.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.02.articoli-el-la-i",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «el diit».",
+        "answers": [
+          "il dito",
+          "dito"
+        ],
+        "explanation": "El indica il singolare nel modello della carta 153.",
+        "vocabulary_ids": [
+          "word.diit"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.articoli-el-la-i.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.02.articoli-el-la-i",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «i diit».",
+        "answers": [
+          "le dita",
+          "dita"
+        ],
+        "explanation": "I indica il plurale nello stesso modello.",
+        "vocabulary_ids": [
+          "word.diit"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.articoli-el-la-i.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.02.articoli-el-la-i",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "error",
+        "prompt": "In «el diit» vuoi riferirti a più dita. Riscrivi il gruppo cambiando solo l’articolo.",
+        "answers": [
+          "i diit"
+        ],
+        "explanation": "Per questo nome il plurale cambia l’articolo da el a i.",
+        "vocabulary_ids": [
+          "word.diit"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.articoli-el-la-i.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.02.articoli-el-la-i",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale nome resta identico al singolare e al plurale negli esempi?",
+        "answers": [
+          "diit"
+        ],
+        "explanation": "Il nome è diit sia dopo el sia dopo i.",
+        "vocabulary_ids": [
+          "word.diit",
+          "word.coeur",
+          "word.man"
+        ],
+        "options": [
+          "coeur",
+          "man",
+          "diit"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.articoli-el-la-i.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.02.articoli-el-la-i",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "boolean",
+        "prompt": "In «i diit», la prima i è un articolo e si scrive staccata dal nome.",
+        "answers": [
+          "true"
+        ],
+        "explanation": "L’articolo i e il nome diit sono due parole.",
+        "vocabulary_ids": [
+          "word.diit"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.articoli-el-la-i.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.02.articoli-el-la-i",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "wikizionario-coeur"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina i gruppi al significato italiano.",
+        "answers": [
+          {
+            "el coeur": "il cuore",
+            "la man": "la mano",
+            "i diit": "le dita"
+          }
+        ],
+        "explanation": "Il numero e il genere dei modelli si riconoscono anche dall’articolo.",
+        "vocabulary_ids": [
+          "word.coeur",
+          "word.man",
+          "word.diit"
+        ],
+        "pairs": [
+          {
+            "left": "el coeur"
+          },
+          {
+            "left": "la man"
+          },
+          {
+            "left": "i diit"
+          }
+        ],
+        "right_options": [
+          "le dita",
+          "il cuore",
+          "la mano"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.articoli-el-la-i.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.02.articoli-el-la-i",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Che cosa rappresenta ii nella grafia didattica di diit?",
+        "answers": [
+          "Una sola vocale lunga."
+        ],
+        "explanation": "La trascrizione [diːt] indica una i lunga.",
+        "vocabulary_ids": [
+          "word.diit"
+        ],
+        "options": [
+          "Due sillabe distinte.",
+          "Una sola vocale lunga.",
+          "Una consonante doppia."
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.articoli-el-la-i.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.02.articoli-el-la-i",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "wikizionario-coeur"
+        ],
+        "type": "translate_mi",
+        "prompt": "Scrivi «il cuore» con l’articolo, nella grafia della lezione.",
+        "answers": [
+          "el coeur",
+          "el cœur"
+        ],
+        "explanation": "Nella lezione usiamo el coeur. La voce lessicografica attesta anche la grafia cœur.",
+        "vocabulary_ids": [
+          "word.coeur"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.pronomi-mi-ti-lu",
+      "kind": "lesson",
+      "position": 13,
+      "published": true,
+      "parent_id": "unit.02",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "tessa-primavera-covini"
+        ],
+        "title": "Distinguere mì, ti e lü",
+        "objective": "Riconosci chi parla, chi ascolta e una terza persona maschile in tre forme di «vedere».",
+        "theory": "Mì indica chi parla, ti indica chi ascolta, lü indica un’altra persona maschile. Nell’atlante, quando il soggetto è espresso con ti, nel modello compare anche te subito prima del verbo. Con lü, nello stesso modello, compare el. Questi elementi brevi fanno parte della frase milanese: nei tre esempi studia i gruppi insieme. Nell’esempio della lezione precedente el accompagnava un nome. In [ly el veːt] è invece davanti al verbo.",
+        "examples": [
+          {
+            "milanese": "mì · [mi ˈvedi]",
+            "italian": "io · io vedo"
+          },
+          {
+            "milanese": "ti · [ti te ˈvedet]",
+            "italian": "tu · tu vedi"
+          },
+          {
+            "milanese": "lü · [ly el veːt]",
+            "italian": "lui · lui vede"
+          }
+        ],
+        "pronunciation": "Nell’AFI della fonte, [y] in [ly] è una vocale come la i quanto a posizione della lingua, ma con le labbra arrotondate. La grafia didattica la rende qui con ü.",
+        "summary": "Hai distinto mì, ti e lü e riconosciuto te ed el nei gruppi che precedono il verbo.",
+        "vocabulary_ids": [
+          "word.mi-soggetto",
+          "word.ti-soggetto",
+          "word.lu-soggetto"
+        ],
+        "exercise_ids": [
+          "lesson.02.pronomi-mi-ti-lu.01",
+          "lesson.02.pronomi-mi-ti-lu.02",
+          "lesson.02.pronomi-mi-ti-lu.03",
+          "lesson.02.pronomi-mi-ti-lu.04",
+          "lesson.02.pronomi-mi-ti-lu.05",
+          "lesson.02.pronomi-mi-ti-lu.06",
+          "lesson.02.pronomi-mi-ti-lu.07",
+          "lesson.02.pronomi-mi-ti-lu.08",
+          "lesson.02.pronomi-mi-ti-lu.09",
+          "lesson.02.pronomi-mi-ti-lu.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.pronomi-mi-ti-lu.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.02.pronomi-mi-ti-lu",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "tessa-primavera-covini"
+        ],
+        "type": "choice",
+        "prompt": "Quale pronome designa chi dice «io vedo»?",
+        "answers": [
+          "mì"
+        ],
+        "explanation": "Mì è il pronome della prima persona singolare.",
+        "vocabulary_ids": [
+          "word.mi-soggetto"
+        ],
+        "options": [
+          "ti",
+          "lü",
+          "mì"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.pronomi-mi-ti-lu.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.02.pronomi-mi-ti-lu",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa [___ te ˈvedet] con il pronome di chi ascolta, come nella trascrizione.",
+        "answers": [
+          "ti"
+        ],
+        "explanation": "Il gruppo della seconda persona è [ti te ˈvedet].",
+        "vocabulary_ids": [
+          "word.ti-soggetto"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.pronomi-mi-ti-lu.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.02.pronomi-mi-ti-lu",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci il pronome «lü» in questa lezione.",
+        "answers": [
+          "lui",
+          "egli"
+        ],
+        "explanation": "Lü indica la terza persona singolare maschile.",
+        "vocabulary_ids": [
+          "word.lu-soggetto"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.pronomi-mi-ti-lu.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.02.pronomi-mi-ti-lu",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale parola breve viene subito dopo ti nel modello [ti te ˈvedet]?",
+        "answers": [
+          "te"
+        ],
+        "explanation": "Nel gruppo studiato il pronome breve te precede il verbo.",
+        "vocabulary_ids": [
+          "word.ti-soggetto"
+        ],
+        "options": [
+          "mi",
+          "te",
+          "el"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.pronomi-mi-ti-lu.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.02.pronomi-mi-ti-lu",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale elemento breve trovi fra [ly] e il verbo [veːt]?",
+        "answers": [
+          "el"
+        ],
+        "explanation": "La risposta trascritta è [ly el veːt].",
+        "vocabulary_ids": [
+          "word.lu-soggetto"
+        ],
+        "options": [
+          "el",
+          "la",
+          "te"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.pronomi-mi-ti-lu.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.02.pronomi-mi-ti-lu",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina le trascrizioni al significato italiano.",
+        "answers": [
+          {
+            "mi ˈvedi": "io vedo",
+            "ti te ˈvedet": "tu vedi",
+            "ly el veːt": "lui vede"
+          }
+        ],
+        "explanation": "Le tre trascrizioni corrispondono alle prime tre persone del singolare.",
+        "vocabulary_ids": [
+          "word.mi-soggetto",
+          "word.ti-soggetto",
+          "word.lu-soggetto"
+        ],
+        "pairs": [
+          {
+            "left": "mi ˈvedi"
+          },
+          {
+            "left": "ti te ˈvedet"
+          },
+          {
+            "left": "ly el veːt"
+          }
+        ],
+        "right_options": [
+          "lui vede",
+          "io vedo",
+          "tu vedi"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.pronomi-mi-ti-lu.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.02.pronomi-mi-ti-lu",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present",
+          "wikizionario-coeur"
+        ],
+        "type": "choice",
+        "prompt": "In quale esempio el accompagna un nome?",
+        "answers": [
+          "el coeur"
+        ],
+        "explanation": "Coeur è un nome. In [ly el veːt], el compare prima del verbo.",
+        "vocabulary_ids": [
+          "word.coeur",
+          "word.lu-soggetto"
+        ],
+        "options": [
+          "ly el veːt",
+          "el coeur",
+          "ti te ˈvedet"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.pronomi-mi-ti-lu.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.02.pronomi-mi-ti-lu",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "boolean",
+        "prompt": "Nel modello [mi ˈvedi], mì indica chi ascolta.",
+        "answers": [
+          "false"
+        ],
+        "explanation": "Mì indica chi parla. Nel secondo modello chi ascolta è ti.",
+        "vocabulary_ids": [
+          "word.mi-soggetto",
+          "word.ti-soggetto"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.pronomi-mi-ti-lu.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.02.pronomi-mi-ti-lu",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi «lui» con la ü, nella forma della scheda.",
+        "answers": [
+          "lü"
+        ],
+        "explanation": "La ü rappresenta il suono [y] della trascrizione [ly].",
+        "vocabulary_ids": [
+          "word.lu-soggetto"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.pronomi-mi-ti-lu.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.02.pronomi-mi-ti-lu",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Per avvicinarti a [y] in [ly], che cosa fai dopo aver impostato la lingua come per una i?",
+        "answers": [
+          "Arrotondo le labbra."
+        ],
+        "explanation": "Il suono [y] ha la lingua in una posizione simile alla i e le labbra arrotondate.",
+        "vocabulary_ids": [
+          "word.lu-soggetto"
+        ],
+        "options": [
+          "Arrotondo le labbra.",
+          "Aggiungo una seconda sillaba.",
+          "Passo alla posizione aperta della a."
+        ]
+      }
     }
   ]
 }

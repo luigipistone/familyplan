@@ -150,6 +150,20 @@ accessibile resta aperta.
 [Catalogo Internet Archive](https://archive.org/advancedsearch.php)
 · [Scheda del docufilm](https://www.filologico.it/evento/milano-il-linguaggio-degli-anni-60-il-docufilm/)
 
+Il modulo **KIPasti** del corpus KIParla offre una trascrizione
+accessibile di una conversazione libera durante un pasto registrato a
+Milano nel 2020, codice `KPN012`, durata 43 minuti e 43 secondi.
+Il catalogo la classifica come italiano e dialetto. I quattro parlanti
+risultano nati in Puglia e l’esame dei tratti dialettali marcati
+nella trascrizione non ha fornito un’attestazione di milanese cittadino.
+Il luogo della registrazione è quindi utile per la ricerca geografica,
+mentre l’attribuzione linguistica resta da verificare su altre
+conversazioni. È stata consultata la trascrizione, senza incorporare
+testo o audio nel corso.
+[Metadati della sessione](https://github.com/KIParla/KIPasti/blob/e0ba73ba01002c0d9de0b00426128741484a71c7/metadata/conversations.tsv)
+· [Metadati dei partecipanti](https://github.com/KIParla/KIPasti/blob/e0ba73ba01002c0d9de0b00426128741484a71c7/metadata/participants.tsv)
+· [Trascrizione arricchita KPN012](https://github.com/KIParla/KIPasti/blob/e0ba73ba01002c0d9de0b00426128741484a71c7/linear-enriched/KPN012.txt)
+
 ### Lezioni della prima unità
 
 1. **Leggere oeu e sci** introduce quattro parole e le relative indicazioni
@@ -193,6 +207,28 @@ classica attestata e si indicano le alternative documentate, ad esempio
 *coeur / cœur / cör* e *bon / bun*. Le lezioni dalla 3 alla 6 conservano la
 grafia delle rispettive fonti.
 
+### Seconda unità — Articoli, pronomi e frasi semplici
+
+1. **Scegliere el, la e i** confronta `el coeur`, `la man` e la coppia
+   `el diit / i diit`. Le attestazioni orali arrivano dalle carte 137
+   (risposta 18431), 148 (20761, «la mano destra») e 153 (21556) del
+   punto Milano 261 in *AIS, reloaded*. `La man` è il gruppo nominale
+   estratto dalla risposta più lunga. `Diit` è la grafia didattica per
+   `[diːt]`. La risposta della carta 148 contiene la trascrizione
+   `la mãːn ˈdɛs̠trɐ` e non ha un file audio associato nel CSV.
+2. **Distinguere mì, ti e lü** introduce i soggetti di prima, seconda
+   e terza persona maschile e i gruppi `ti te` e `lü el`. Gli esempi
+   riportano la trascrizione di *vedere* nella tavola 1701_C, risposta
+   104819 del punto Milano 261: `mi ˈvedi`, `ti te ˈvedet` e
+   `ly el veːt`. Il testo distingue la grafia didattica dei pronomi
+   dalla trascrizione del gruppo verbale.
+
+Le due lezioni hanno 10 esercizi ciascuna. Nel percorso compaiono sotto
+il titolo dell’unità. La prima si sblocca dopo il superamento del test
+della prima unità. Le attestazioni AIS sono risposte a stimoli di un
+questionario.
+[Dataset AIS, reloaded](https://github.com/liri-uzh/AIS-reloaded-dataset/tree/edcd27193dfb9b6d6ba7fcfe00e79b326b613c6f)
+
 ### Consultazione effettiva
 
 È stato consultato il progetto pubblico
@@ -226,10 +262,10 @@ validata.
 | Contenuto | Incluso | Obiettivo richiesto |
 | --- | ---: | ---: |
 | Voci di riferimento storico | 50 (44 Cherubini, 2 formule da Porta e 4 espressioni da Tessa) | Non sostituiscono il lessico del corso |
-| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 11 | 1.000 |
-| Unità didattiche nel catalogo | 1 completa | 12 |
-| Lezioni complete nei contenuti pilota | 10 | 120 |
-| Esercizi didattici e quesiti di verifica | 112 (100 di lezione e 12 del test) | 1.500 |
+| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 16 | 1.000 |
+| Unità didattiche nel catalogo | 1 completa e 1 parziale | 12 |
+| Lezioni complete nei contenuti pilota | 12 | 120 |
+| Esercizi didattici e quesiti di verifica | 132 (120 di lezione e 12 del test) | 1.500 |
 | Test di unità | 1 | 12 |
 | Schede grammaticali | 1 | 40 |
 | Modi di dire e proverbi | 0 | 100 |
@@ -288,7 +324,8 @@ in questi conteggi. Non copiarli nel catalogo o in produzione.
 
 Il catalogo è `resources/content/milanese/course.json`. Le 12 unità desiderate
 sono elencate nel piano editoriale nei metadati. Il catalogo contiene i
-record didattici delle dieci lezioni dell’unità 1 e del relativo test finale.
+record didattici delle dieci lezioni dell’unità 1, del relativo test finale e
+delle prime due lezioni dell’unità 2.
 Ogni record pubblicato deve avere fonte consultata e stato di verifica.
 Le lezioni includono teoria, obiettivo, pronuncia, esempi, vocaboli e
 10–15 esercizi. Il test usa la stessa correzione e ha un’introduzione con
@@ -366,8 +403,9 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 
 - `milanese:import --check` passa. Due importazioni consecutive in SQLite
   isolato restituiscono gli stessi conteggi.
-- `npm run build` passa con la schermata dedicata al risultato del test.
-- PHPUnit passa con 53 test e 628 asserzioni. Il test delle lezioni pilota usa
-  l’API del corso, verifica lo sblocco sequenziale e completa le dieci lezioni e il test finale, per 112 quesiti.
+- `npm run build` passa con la suddivisione del percorso per unità.
+- PHPUnit passa con 53 test e 685 asserzioni. Il test delle lezioni pilota usa
+  l’API del corso, verifica lo sblocco sequenziale e completa dodici lezioni e il test della prima unità, per 132 quesiti.
 - `milanese:verify-course` restituisce il codice 1 previsto per il corso
-  incompleto. La prima unità supera il controllo di struttura. Al corso restano da aggiungere 110 lezioni e 11 test finali.
+  incompleto. La prima unità supera il controllo di struttura. Alla seconda mancano
+  otto lezioni e il test finale. Nel corso restano 108 lezioni e 11 test finali.

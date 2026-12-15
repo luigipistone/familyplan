@@ -50,6 +50,8 @@ class LearningEngine
         $activity = DB::table('milanese_activity')->where('user_id', $userId)->orderByDesc('day')->limit(366)->get();
         $daily = $activity->firstWhere('day', $today);
         $lessons = $this->lessons($userId);
+        $unitTitles = DB::table('milanese_contents')->where('kind', 'unit')->where('published', true)
+            ->pluck('body', 'id')->map(fn ($body) => json_decode($body, true)['title'])->all();
         $completed = count(array_filter($lessons, fn ($l) => $l['completed']));
         $due = DB::table('milanese_progress')->join('milanese_contents', 'milanese_contents.id', '=', 'milanese_progress.content_id')->where('user_id', $userId)->where('milanese_contents.kind', 'exercise')->where('milanese_contents.published', true)->where('next_review_at', '<=', now())->count();
         $words = DB::table('milanese_progress')->join('milanese_contents', 'milanese_contents.id', '=', 'milanese_progress.content_id')->where('user_id', $userId)->where('kind', 'vocabulary')->where('mastery', '>', 0)->count();
@@ -67,7 +69,7 @@ class LearningEngine
         ];
 
         return ['profile' => ['xp' => $profile->xp, 'level' => 1 + intdiv($profile->xp, 250), 'streak' => $streak, 'longest_streak' => $profile->longest_streak, 'daily_goal' => $profile->daily_goal],
-            'lessons' => $lessons, 'due' => $due, 'badges' => $badges, 'activity' => $activity,
+            'lessons' => $lessons, 'unit_titles' => $unitTitles, 'due' => $due, 'badges' => $badges, 'activity' => $activity,
             'today' => ['seconds' => $daily->seconds ?? 0, 'correct' => $daily->correct ?? 0, 'challenge_target' => 5],
             'stats' => ['completion' => count($lessons) ? round($completed / count($lessons) * 100) : 0, 'completed' => $completed, 'words' => $words, 'consolidated' => $consolidated, 'accuracy' => $attempts ? round($totals->correct / $attempts * 100) : 0, 'seconds' => (int) $totals->seconds, 'week_seconds' => $activity->where('day', '>=', now(config('milanese.timezone'))->subDays(6)->toDateString())->sum('seconds'), 'month_seconds' => $activity->where('day', '>=', now(config('milanese.timezone'))->startOfMonth()->toDateString())->sum('seconds')], 'difficult' => $difficult,
             'active_session' => DB::table('milanese_sessions')->where('user_id', $userId)->whereNull('completed_at')->orderByDesc('started_at')->value('id')];

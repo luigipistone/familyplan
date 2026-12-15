@@ -40,6 +40,19 @@ let searchTimer = null,
   timer = null;
 const csrf = document.querySelector('meta[name="csrf-token"]')?.content;
 const current = computed(() => session.value?.exercise);
+const courseUnits = computed(() => {
+  const units = new Map();
+  for (const lesson of state.value?.lessons || []) {
+    if (!units.has(lesson.unit_id)) {
+      units.set(lesson.unit_id, {
+        title: state.value.unit_titles?.[lesson.unit_id],
+        lessons: [],
+      });
+    }
+    units.get(lesson.unit_id).lessons.push(lesson);
+  }
+  return units;
+});
 const hasOptions = computed(
   () => current.value?.options?.length || current.value?.type === "boolean",
 );
@@ -413,30 +426,33 @@ onBeforeUnmount(() => {
             Ripassa gli errori
           </button>
         </div>
-        <ol v-if="state.lessons.length" class="mi-path">
-          <li v-for="(lesson, i) in state.lessons" :key="lesson.id">
-            <span
-              class="mi-stop"
-              :class="{ done: lesson.completed, locked: !lesson.unlocked }"
-              >{{
-                lesson.completed ? "✓" : lesson.unlocked ? i + 1 : "🔒"
-              }}</span
-            >
-            <div>
-              <small>{{
-                lesson.unit_test ? "TEST DI UNITÀ" : "FERMATA " + (i + 1)
-              }}</small>
-              <h2>{{ lesson.title }}</h2>
-              <p>{{ lesson.objective }}</p>
-              <button
-                :disabled="!lesson.unlocked || busy"
-                @click="start(lesson.id)"
+        <section v-for="[id, unit] in courseUnits" :key="id">
+          <h2 v-if="unit.title">{{ unit.title }}</h2>
+          <ol class="mi-path">
+            <li v-for="(lesson, i) in unit.lessons" :key="lesson.id">
+              <span
+                class="mi-stop"
+                :class="{ done: lesson.completed, locked: !lesson.unlocked }"
+                >{{
+                  lesson.completed ? "✓" : lesson.unlocked ? i + 1 : "🔒"
+                }}</span
               >
-                {{ lesson.completed ? "Ripeti la lezione" : "Partiamo" }}
-              </button>
-            </div>
-          </li>
-        </ol>
+              <div>
+                <small>{{
+                  lesson.unit_test ? "TEST DI UNITÀ" : "FERMATA " + (i + 1)
+                }}</small>
+                <h3>{{ lesson.title }}</h3>
+                <p>{{ lesson.objective }}</p>
+                <button
+                  :disabled="!lesson.unlocked || busy"
+                  @click="start(lesson.id)"
+                >
+                  {{ lesson.completed ? "Ripeti la lezione" : "Partiamo" }}
+                </button>
+              </div>
+            </li>
+          </ol>
+        </section>
         <section class="mi-panel">
           <h2>La sfida di oggi</h2>
           <p>
@@ -1049,7 +1065,7 @@ onBeforeUnmount(() => {
   background: var(--line);
   border-color: var(--line);
 }
-.mi-path h2 {
+.mi-path h3 {
   margin: 6px 0;
   font-size: 23px;
 }
@@ -1384,7 +1400,7 @@ onBeforeUnmount(() => {
     left: 28px;
     top: 75px;
   }
-  .mi-path h2 {
+  .mi-path h3 {
     font-size: 21px;
   }
   .mi-lesson-header {
