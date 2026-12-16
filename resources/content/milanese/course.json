@@ -14191,13 +14191,13 @@
           "ais-reloaded-milano-present"
         ],
         "milanese": "fioeu",
-        "italian": "figlio",
+        "italian": "figlio, ragazzo",
         "category": "parentela",
         "register": "risposta orale a questionario",
         "scope": "curriculum",
-        "pronunciation": "[fjø]",
-        "source_locator": "Milano 261, carta 9, risposta 246479.",
-        "usage_note": "Grafia didattica. In el mè fioeu, «mio figlio».",
+        "pronunciation": "[fjø] / [fjøː]",
+        "source_locator": "Milano 261, carta 9, risposta 246479 e carta 45, risposta 245806.",
+        "usage_note": "Grafia didattica. El mè fioeu indica «mio figlio» nella carta 9. El fioeu indica «il ragazzo» nella carta 45.",
         "variants": [],
         "examples": [],
         "audio": null
@@ -17388,6 +17388,1145 @@
           "word.socera",
           "word.gener",
           "word.noeura"
+        ]
+      }
+    },
+    {
+      "id": "word.tusa",
+      "kind": "vocabulary",
+      "position": 149,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "tusa",
+        "italian": "ragazza",
+        "category": "persone",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈtuz̠ɐ]",
+        "source_locator": "Milano 261, carta 45, risposta 245806.",
+        "usage_note": "Grafia didattica. In la tusa, «la ragazza».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.tusetta",
+      "kind": "vocabulary",
+      "position": 150,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "tusetta",
+        "italian": "bambina piccola",
+        "category": "persone",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[tuˈz̠ɛtˑɐ]",
+        "source_locator": "Milano 261, carta 40, risposta 244980.",
+        "usage_note": "Grafia didattica. In la vostra tusetta, «la vostra piccola bambina».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.fiulit",
+      "kind": "vocabulary",
+      "position": 151,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "fiulit",
+        "italian": "bambini",
+        "category": "persone",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[fjuˈlit]",
+        "source_locator": "Milano 261, carta 43, risposta 244822.",
+        "usage_note": "Grafia didattica. In i fiulit, «i bambini».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ann",
+      "kind": "vocabulary",
+      "position": 152,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "ann",
+        "italian": "anno, anni",
+        "category": "età",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[an]",
+        "source_locator": "Milano 261, carta 309, risposta 257692.",
+        "usage_note": "Grafia didattica. Il nome resta uguale in l’ann e i ann.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.quanti-ann",
+      "kind": "vocabulary",
+      "position": 153,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Quanti ann te ghé?",
+        "italian": "Quanti anni hai?",
+        "category": "età",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈkwanti an te ɡeː]",
+        "source_locator": "Milano 261, carta 50, risposta 247482.",
+        "usage_note": "Grafia didattica. Domanda rivolta a una persona per sapere la sua età.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "lesson.04.bambini-e-ragazzi",
+      "kind": "lesson",
+      "position": 42,
+      "published": true,
+      "parent_id": "unit.04",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Bambini e ragazzi",
+        "objective": "Distingui una descrizione dall’indicazione di un legame familiare.",
+        "theory": "Nell’album di famiglia hai incontrato el mè fioeu, «mio figlio». La carta 45 di Milano affianca el fioeu, «il ragazzo», a la tusa, «la ragazza». Il contesto aiuta a scegliere il significato di fioeu. Per una bambina piccola trovi anche tusetta. Per indicare un gruppo di bambini usa i fiulit. Le grafie sono didattiche.",
+        "examples": [
+          {
+            "milanese": "el fioeu",
+            "italian": "il ragazzo"
+          },
+          {
+            "milanese": "la tusa",
+            "italian": "la ragazza"
+          },
+          {
+            "milanese": "la vostra tusetta",
+            "italian": "la vostra bambina piccola"
+          },
+          {
+            "milanese": "i fiulit",
+            "italian": "i bambini"
+          }
+        ],
+        "pronunciation": "In tusa [ˈtuz̠ɐ] l’accento cade sulla u. In tusetta [tuˈz̠ɛtˑɐ] si sposta sulla e aperta. In fiulit [fjuˈlit] è accentata la sillaba finale.",
+        "summary": "Fioeu può indicare il ragazzo o il figlio. La tusa indica la ragazza, la vostra tusetta la vostra bambina piccola e i fiulit i bambini.",
+        "vocabulary_ids": [
+          "word.fioeu",
+          "word.tusa",
+          "word.tusetta",
+          "word.fiulit"
+        ],
+        "exercise_ids": [
+          "lesson.04.bambini-e-ragazzi.01",
+          "lesson.04.bambini-e-ragazzi.02",
+          "lesson.04.bambini-e-ragazzi.03",
+          "lesson.04.bambini-e-ragazzi.04",
+          "lesson.04.bambini-e-ragazzi.05",
+          "lesson.04.bambini-e-ragazzi.06",
+          "lesson.04.bambini-e-ragazzi.07",
+          "lesson.04.bambini-e-ragazzi.08",
+          "lesson.04.bambini-e-ragazzi.09",
+          "lesson.04.bambini-e-ragazzi.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.bambini-e-ragazzi.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.04.bambini-e-ragazzi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale gruppo indica una ragazza nella carta 45?",
+        "answers": [
+          "la tusa"
+        ],
+        "explanation": "La carta accosta la tusa a el fioeu.",
+        "vocabulary_ids": [
+          "word.fioeu",
+          "word.tusa",
+          "word.tusetta",
+          "word.fiulit"
+        ],
+        "options": [
+          "i fiulit",
+          "la tusa",
+          "el fioeu"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.bambini-e-ragazzi.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.04.bambini-e-ragazzi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina le espressioni alle descrizioni delle carte milanesi.",
+        "answers": [
+          {
+            "el fioeu": "il ragazzo",
+            "la vostra tusetta": "la vostra bambina piccola",
+            "i fiulit": "i bambini"
+          }
+        ],
+        "explanation": "La carta 45 descrive un ragazzo, la 40 una bambina e la 43 più bambini.",
+        "vocabulary_ids": [
+          "word.fioeu",
+          "word.tusa",
+          "word.tusetta",
+          "word.fiulit"
+        ],
+        "pairs": [
+          {
+            "left": "el fioeu"
+          },
+          {
+            "left": "la vostra tusetta"
+          },
+          {
+            "left": "i fiulit"
+          }
+        ],
+        "right_options": [
+          "i bambini",
+          "la vostra bambina piccola",
+          "il ragazzo"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.bambini-e-ragazzi.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.04.bambini-e-ragazzi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale parola aggiunge il significato di «mio» in el mè fioeu?",
+        "answers": [
+          "mè"
+        ],
+        "explanation": "Mè è il possessivo riferito a chi parla.",
+        "vocabulary_ids": [
+          "word.fioeu",
+          "word.tusa",
+          "word.tusetta",
+          "word.fiulit"
+        ],
+        "options": [
+          "el",
+          "fioeu",
+          "mè"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.bambini-e-ragazzi.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.04.bambini-e-ragazzi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «i fiulit».",
+        "answers": [
+          "i bambini",
+          "bambini",
+          "i bimbi",
+          "bimbi"
+        ],
+        "explanation": "La carta 43 corrisponde a «i bambini».",
+        "vocabulary_ids": [
+          "word.fioeu",
+          "word.tusa",
+          "word.tusetta",
+          "word.fiulit"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.bambini-e-ragazzi.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.04.bambini-e-ragazzi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «la vostra ___» per indicare una bambina piccola secondo la carta 40.",
+        "answers": [
+          "tusetta"
+        ],
+        "explanation": "Tusetta è la forma usata per la piccola bambina.",
+        "vocabulary_ids": [
+          "word.fioeu",
+          "word.tusa",
+          "word.tusetta",
+          "word.fiulit"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.bambini-e-ragazzi.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.04.bambini-e-ragazzi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "In quale parola l’accento cade sulla e aperta?",
+        "answers": [
+          "tusetta"
+        ],
+        "explanation": "La vocale accentata è [ɛ] in tusetta.",
+        "vocabulary_ids": [
+          "word.fioeu",
+          "word.tusa",
+          "word.tusetta",
+          "word.fiulit"
+        ],
+        "options": [
+          "tusa",
+          "tusetta",
+          "fiulit"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.bambini-e-ragazzi.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.04.bambini-e-ragazzi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi «la vostra bambina piccola».",
+        "answers": [
+          "la vostra tusetta"
+        ],
+        "explanation": "Vostra precede il nome tusetta.",
+        "vocabulary_ids": [
+          "word.fioeu",
+          "word.tusa",
+          "word.tusetta",
+          "word.fiulit"
+        ],
+        "tokens": [
+          "tusetta",
+          "la",
+          "vostra"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.bambini-e-ragazzi.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.04.bambini-e-ragazzi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «el fioeu» nel contesto della carta 45, accanto a «la ragazza».",
+        "answers": [
+          "il ragazzo",
+          "ragazzo"
+        ],
+        "explanation": "In questa coppia si descrivono un ragazzo e una ragazza.",
+        "vocabulary_ids": [
+          "word.fioeu",
+          "word.tusa",
+          "word.tusetta",
+          "word.fiulit"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.bambini-e-ragazzi.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.04.bambini-e-ragazzi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi «la ragazza» in due parole.",
+        "answers": [
+          "la tusa",
+          "la tosa"
+        ],
+        "explanation": "La lezione usa tusa. Tosa è la grafia classica.",
+        "vocabulary_ids": [
+          "word.fioeu",
+          "word.tusa",
+          "word.tusetta",
+          "word.fiulit"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.bambini-e-ragazzi.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.04.bambini-e-ragazzi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi «i bambini» usando il nome della carta 43 e il suo articolo.",
+        "answers": [
+          "i fiulit"
+        ],
+        "explanation": "I introduce il gruppo plurale.",
+        "vocabulary_ids": [
+          "word.fioeu",
+          "word.tusa",
+          "word.tusetta",
+          "word.fiulit"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.chiedere-eta",
+      "kind": "lesson",
+      "position": 43,
+      "published": true,
+      "parent_id": "unit.04",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Chiedere l’età",
+        "objective": "Chiedi a una persona quanti anni ha e riconosci il plurale di ann.",
+        "theory": "La domanda della carta 50 di Milano è «Quanti ann te ghé?». Quanti ann indica ciò che vuoi sapere. Te ghé si rivolge alla persona con cui parli. Per ricordare ann confronta l’ann e i ann. Nella carta 309 il nome resta uguale e cambia l’articolo. Usiamo grafie didattiche.",
+        "examples": [
+          {
+            "milanese": "Quanti ann te ghé?",
+            "italian": "Quanti anni hai?"
+          },
+          {
+            "milanese": "l’ann",
+            "italian": "l’anno"
+          },
+          {
+            "milanese": "i ann",
+            "italian": "gli anni"
+          }
+        ],
+        "pronunciation": "La trascrizione [ˈkwanti an te ɡeː] termina con una g come in «gatto» e una e chiusa lunga. In ghé la h mantiene la g dura davanti a e. Ann si pronuncia [an].",
+        "summary": "Quanti ann te ghé? chiede l’età. In l’ann e i ann è l’articolo a distinguere singolare e plurale.",
+        "vocabulary_ids": [
+          "word.ann",
+          "word.quanti-ann"
+        ],
+        "exercise_ids": [
+          "lesson.04.chiedere-eta.01",
+          "lesson.04.chiedere-eta.02",
+          "lesson.04.chiedere-eta.03",
+          "lesson.04.chiedere-eta.04",
+          "lesson.04.chiedere-eta.05",
+          "lesson.04.chiedere-eta.06",
+          "lesson.04.chiedere-eta.07",
+          "lesson.04.chiedere-eta.08",
+          "lesson.04.chiedere-eta.09",
+          "lesson.04.chiedere-eta.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.chiedere-eta.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.04.chiedere-eta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale informazione chiede «Quanti ann te ghé?»?",
+        "answers": [
+          "L’età."
+        ],
+        "explanation": "Quanti ann chiede il numero degli anni.",
+        "vocabulary_ids": [
+          "word.ann",
+          "word.quanti-ann"
+        ],
+        "options": [
+          "Il nome.",
+          "La parentela.",
+          "L’età."
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.chiedere-eta.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.04.chiedere-eta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «Quanti ann te ghé?».",
+        "answers": [
+          "quanti anni hai",
+          "tu quanti anni hai",
+          "quanti anni hai tu",
+          "che età hai"
+        ],
+        "explanation": "La domanda è rivolta a chi ascolta.",
+        "vocabulary_ids": [
+          "word.ann",
+          "word.quanti-ann"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.chiedere-eta.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.04.chiedere-eta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «Quanti ___ te ghé?» con il nome mancante.",
+        "answers": [
+          "ann"
+        ],
+        "explanation": "Ann significa anni nella domanda.",
+        "vocabulary_ids": [
+          "word.ann",
+          "word.quanti-ann"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.chiedere-eta.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.04.chiedere-eta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi la domanda per sapere l’età.",
+        "answers": [
+          "quanti ann te ghé"
+        ],
+        "explanation": "Quanti ann precede te ghé.",
+        "vocabulary_ids": [
+          "word.ann",
+          "word.quanti-ann"
+        ],
+        "tokens": [
+          "ghé?",
+          "te",
+          "Quanti",
+          "ann"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.chiedere-eta.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.04.chiedere-eta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina ogni forma al significato italiano.",
+        "answers": [
+          {
+            "l’ann": "l’anno",
+            "i ann": "gli anni"
+          }
+        ],
+        "explanation": "Il nome ann rimane uguale.",
+        "vocabulary_ids": [
+          "word.ann",
+          "word.quanti-ann"
+        ],
+        "pairs": [
+          {
+            "left": "l’ann"
+          },
+          {
+            "left": "i ann"
+          }
+        ],
+        "right_options": [
+          "gli anni",
+          "l’anno"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.chiedere-eta.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.04.chiedere-eta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale suono apre ghé?",
+        "answers": [
+          "La g di gatto."
+        ],
+        "explanation": "La h conserva il suono [ɡ] davanti alla e.",
+        "vocabulary_ids": [
+          "word.ann",
+          "word.quanti-ann"
+        ],
+        "options": [
+          "La g di gelato.",
+          "La g di gatto.",
+          "La c di cena."
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.chiedere-eta.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.04.chiedere-eta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi il plurale di «l’ann» con l’articolo.",
+        "answers": [
+          "i ann"
+        ],
+        "explanation": "I sostituisce l’articolo singolare.",
+        "vocabulary_ids": [
+          "word.ann",
+          "word.quanti-ann"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.chiedere-eta.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.04.chiedere-eta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale parola viene subito prima di ghé nella domanda?",
+        "answers": [
+          "te"
+        ],
+        "explanation": "Te indica la persona a cui si rivolge la domanda.",
+        "vocabulary_ids": [
+          "word.ann",
+          "word.quanti-ann"
+        ],
+        "options": [
+          "quanti",
+          "te",
+          "ann"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.chiedere-eta.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.04.chiedere-eta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale gruppo indica un solo anno?",
+        "answers": [
+          "l’ann"
+        ],
+        "explanation": "L’articolo eliso segnala il singolare.",
+        "vocabulary_ids": [
+          "word.ann",
+          "word.quanti-ann"
+        ],
+        "options": [
+          "i ann",
+          "quanti ann",
+          "l’ann"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.chiedere-eta.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.04.chiedere-eta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi in milanese «Quanti anni hai?» secondo il modello.",
+        "answers": [
+          "quanti ann te ghé",
+          "quanti ann te ghe"
+        ],
+        "explanation": "La domanda completa termina con te ghé.",
+        "vocabulary_ids": [
+          "word.ann",
+          "word.quanti-ann"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.test-finale",
+      "kind": "lesson",
+      "position": 44,
+      "published": true,
+      "parent_id": "unit.04",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Test finale · Persone, famiglia e relazioni",
+        "objective": "Verifica se riconosci i legami familiari e sai chiedere l’età.",
+        "theory": "Rispondi a 12 quesiti. Per superare il test servono almeno 10 risposte corrette al primo tentativo.",
+        "summary": "Hai concluso la verifica della quarta unità.",
+        "vocabulary_ids": [
+          "word.mader",
+          "word.fradell",
+          "word.noster",
+          "word.nonno",
+          "word.cusin",
+          "word.ziu",
+          "word.spusalisi",
+          "word.mari",
+          "word.cugnad",
+          "word.gener",
+          "word.tusa",
+          "word.fiulit",
+          "word.ann",
+          "word.quanti-ann"
+        ],
+        "exercise_ids": [
+          "lesson.04.test-finale.01",
+          "lesson.04.test-finale.02",
+          "lesson.04.test-finale.03",
+          "lesson.04.test-finale.04",
+          "lesson.04.test-finale.05",
+          "lesson.04.test-finale.06",
+          "lesson.04.test-finale.07",
+          "lesson.04.test-finale.08",
+          "lesson.04.test-finale.09",
+          "lesson.04.test-finale.10",
+          "lesson.04.test-finale.11",
+          "lesson.04.test-finale.12"
+        ],
+        "unit_test": true
+      }
+    },
+    {
+      "id": "lesson.04.test-finale.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.04.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «a sua ___» per dire «a sua madre».",
+        "answers": [
+          "mader"
+        ],
+        "explanation": "Mader indica la madre.",
+        "vocabulary_ids": [
+          "word.mader"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.test-finale.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.04.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «tò fradell».",
+        "answers": [
+          "tuo fratello",
+          "il tuo fratello"
+        ],
+        "explanation": "Tò fradell è singolare.",
+        "vocabulary_ids": [
+          "word.fradell"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.test-finale.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.04.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi «il nostro nonno».",
+        "answers": [
+          "el noster nonno"
+        ],
+        "explanation": "Noster sta fra el e nonno.",
+        "vocabulary_ids": [
+          "word.noster",
+          "word.nonno"
+        ],
+        "tokens": [
+          "nonno",
+          "el",
+          "noster"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.test-finale.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.04.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Due sorelle sono figlie di mia zia. Come le indico insieme?",
+        "answers": [
+          "i mè cüsin"
+        ],
+        "explanation": "Nella carta 26 questo gruppo indica le mie cugine.",
+        "vocabulary_ids": [
+          "word.cusin"
+        ],
+        "options": [
+          "mia cüsina",
+          "i mè cüsin",
+          "mè cüsin"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.test-finale.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.04.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Due fratelli mostrano una foto del fratello del padre. Chi è per loro?",
+        "answers": [
+          "el sò ziu"
+        ],
+        "explanation": "Il fratello del padre è lo zio.",
+        "vocabulary_ids": [
+          "word.ziu"
+        ],
+        "options": [
+          "el sò ziu",
+          "la sua zia",
+          "i sò zii"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.test-finale.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.04.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «el spusalisi».",
+        "answers": [
+          "le nozze",
+          "nozze",
+          "il matrimonio",
+          "matrimonio",
+          "lo sposalizio",
+          "sposalizio"
+        ],
+        "explanation": "La carta 71 indica le nozze.",
+        "vocabulary_ids": [
+          "word.spusalisi"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.test-finale.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.04.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «el mè ___» per dire «mio marito».",
+        "answers": [
+          "marì",
+          "mari"
+        ],
+        "explanation": "Il nome richiesto è marì.",
+        "vocabulary_ids": [
+          "word.mari"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.test-finale.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.04.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Parli delle due sorelle della moglie di Paolo. Chi sono per lui?",
+        "answers": [
+          "i sò cugnad"
+        ],
+        "explanation": "Per Paolo sono le sue cognate.",
+        "vocabulary_ids": [
+          "word.cugnad"
+        ],
+        "options": [
+          "i sò cügnà",
+          "la sua cügnada",
+          "i sò cugnad"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.test-finale.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.04.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Anna presenta il marito di sua figlia. Scegli la parentela dal punto di vista di Anna.",
+        "answers": [
+          "el gèner"
+        ],
+        "explanation": "Il marito della figlia è il genero.",
+        "vocabulary_ids": [
+          "word.gener"
+        ],
+        "options": [
+          "el sòcero",
+          "el gèner",
+          "la noeura"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.test-finale.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.04.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «la tusa».",
+        "answers": [
+          "la ragazza",
+          "ragazza"
+        ],
+        "explanation": "La carta 45 distingue la ragazza dal ragazzo.",
+        "vocabulary_ids": [
+          "word.tusa"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.test-finale.11",
+      "kind": "exercise",
+      "position": 11,
+      "published": true,
+      "parent_id": "lesson.04.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi il nome che segue i per indicare i bambini.",
+        "answers": [
+          "fiulit"
+        ],
+        "explanation": "Il gruppo completo è i fiulit.",
+        "vocabulary_ids": [
+          "word.fiulit"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.test-finale.12",
+      "kind": "exercise",
+      "position": 12,
+      "published": true,
+      "parent_id": "lesson.04.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Metti in ordine i gruppi per chiedere l’età a chi ascolta.",
+        "answers": [
+          "quanti ann te ghé"
+        ],
+        "explanation": "La domanda inizia con Quanti ann.",
+        "vocabulary_ids": [
+          "word.ann",
+          "word.quanti-ann"
+        ],
+        "tokens": [
+          "te",
+          "ghé?",
+          "Quanti ann"
         ]
       }
     }

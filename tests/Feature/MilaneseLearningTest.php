@@ -220,13 +220,10 @@ class MilaneseLearningTest extends TestCase
         $this->assertCount(44, array_filter($historical, fn ($record) => str_starts_with($record['id'], 'historical.cherubini.')));
         $this->assertSame($counts['vocabulary'] - count($historical), $report['curriculum_counts']['vocabulary']);
         $this->assertFalse($report['ready']);
-        $this->assertSame(41, $counts['lesson']);
-        $this->assertSame(38, $report['curriculum_counts']['lesson']);
-        $this->assertSame(3, $report['curriculum_counts']['unit_test']);
-        $this->assertSame([
-            'L’unità unit.04 deve contenere 10 lezioni complete.',
-            'L’unità unit.04 deve terminare con un solo test finale.',
-        ], $report['integrity']);
+        $this->assertSame(44, $counts['lesson']);
+        $this->assertSame(40, $report['curriculum_counts']['lesson']);
+        $this->assertSame(4, $report['curriculum_counts']['unit_test']);
+        $this->assertSame([], $report['integrity']);
         foreach ($historical as $record) {
             $this->assertNotEmpty($record['body']['source_locator']);
             $this->assertNull($record['body']['audio'] ?? null);
@@ -431,6 +428,18 @@ class MilaneseLearningTest extends TestCase
                 ['la sòcera' => 'La madre di sua moglie', 'el sòcero' => 'Il padre di sua moglie', 'la noeura' => 'La moglie di suo figlio'],
                 'la nuora', 'el', 'noeura', 'la sòcera', 'la noeura', 'il genero', 'noeura',
             ],
+            'lesson.04.bambini-e-ragazzi' => [
+                'la tusa', ['el fioeu' => 'il ragazzo', 'la vostra tusetta' => 'la vostra bambina piccola', 'i fiulit' => 'i bambini'],
+                'mè', 'i bambini', 'tusetta', 'tusetta', ['la', 'vostra', 'tusetta'], 'il ragazzo', 'la tosa', 'i fiulit',
+            ],
+            'lesson.04.chiedere-eta' => [
+                'L’età.', 'quanti anni hai', 'ann', ['Quanti', 'ann', 'te', 'ghé?'],
+                ['l’ann' => 'l’anno', 'i ann' => 'gli anni'], 'La g di gatto.', 'i ann', 'te', 'l’ann', 'Quanti ann te ghé?',
+            ],
+            'lesson.04.test-finale' => [
+                'mader', 'tuo fratello', ['el', 'noster', 'nonno'], 'i mè cüsin', 'el sò ziu',
+                'le nozze', 'marì', 'i sò cugnad', 'el gèner', 'la ragazza', 'fiulit', ['Quanti ann', 'te', 'ghé?'],
+            ],
         ];
         $this->getJson(route('milanese.data'))
             ->assertOk()
@@ -452,6 +461,10 @@ class MilaneseLearningTest extends TestCase
             }
             if ($lessonId === 'lesson.03.test-finale') {
                 $this->postJson(route('milanese.start'), ['lesson_id' => 'lesson.04.genitori-e-figli'])
+                    ->assertForbidden();
+            }
+            if ($lessonId === 'lesson.04.chiedere-eta') {
+                $this->postJson(route('milanese.start'), ['lesson_id' => 'lesson.04.test-finale'])
                     ->assertForbidden();
             }
             if ($lessonId === 'lesson.03.prima-fino-dopo') {

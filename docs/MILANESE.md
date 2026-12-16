@@ -257,6 +257,11 @@ di Nanni Svampa, Roberto Brivio, Enzo Jannacci e Franca Valeri ha restituito
 La scheda menziona Jannacci in un profilo biografico che elenca libri e
 interviste. Non identifica uno scambio spontaneo in milanese.
 
+La ricerca fra audio e video di Internet Archive con «dialetto» o
+«dialetti» e almeno uno fra Bovisa, Lambrate, Niguarda, Baggio,
+Giambellino e «Milano città» non ha restituito risultati. Il dato riguarda
+i metadati indicizzati. La ricerca di conversazioni spontanee resta aperta.
+
 ### Lezioni della prima unità
 
 1. **Leggere oeu e sci** introduce quattro parole e le relative indicazioni
@@ -456,7 +461,7 @@ dalla trascrizione AIS e resta da confrontare con una fonte scritta indipendente
 
 ### Quarta unità — Persone, famiglia e relazioni
 
-La prima lezione si sblocca dopo il test della terza unità. Le otto lezioni
+La prima lezione si sblocca dopo il test della terza unità. Le dieci lezioni
 hanno dieci esercizi ciascuna. Le grafie didattiche si basano sul punto
 Milano 261 di *AIS, reloaded*. La foto di famiglia è una situazione
 immaginata per gli esercizi.
@@ -498,6 +503,23 @@ immaginata per gli esercizi.
    (33, 268134, `el ˈdʒɛnɛr`) e *la noeura* (34, 268301, `la ˈnøːra`).
    Gli esercizi riprendono Giulia e Carlo dalla lezione 6 per descrivere
    lo stesso legame da due punti di vista.
+9. **Bambini e ragazzi** confronta *el mè fioeu* «mio figlio» della
+   carta 9 con *el fioeu* «il ragazzo» della carta 45 (245806,
+   `el fjøː , la ˈtuz̠ɐ`). La stessa risposta documenta *la tusa*.
+   Completano la lezione *la vostra tusetta* (40, 244980,
+   `la ˈvɔs̠trɐ tuˈz̠ɛtˑɐ`) e *i fiulit* (43, 244822, `i fjuˈlit`).
+   La voce [tusa](https://it.wiktionary.org/w/index.php?oldid=3149219)
+   distingue la grafia moderna *tusa* dalla classica *tosa*. L’esercizio
+   di scrittura accetta entrambe.
+10. **Chiedere l’età** introduce *Quanti ann te ghé?* (carta 50, 247482,
+    `ˈkwanti an te ɡeː`) e confronta *l’ann* con *i ann* (309, 257692,
+    `l an , i an`). La voce [ann](https://it.wiktionary.org/w/index.php?oldid=3841649)
+    conferma la grafia e il nome invariabile. La domanda è una resa
+    didattica della risposta al questionario.
+
+Il **test finale** si sblocca dopo la decima lezione. I 12 quesiti
+riprendono tutte le lezioni dell’unità. Per superarlo occorrono almeno
+10 risposte corrette al primo tentativo.
 
 Le grafie didattiche delle lezioni 5–8 restano da confrontare con una
 fonte scritta indipendente.
@@ -543,11 +565,11 @@ validata.
 | Contenuto | Incluso | Obiettivo richiesto |
 | --- | ---: | ---: |
 | Voci di riferimento storico | 50 (44 Cherubini, 2 formule da Porta e 4 espressioni da Tessa) | Non sostituiscono il lessico del corso |
-| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 98 | 1.000 |
-| Unità didattiche nel catalogo | 3 complete e 1 parziale | 12 |
-| Lezioni complete nei contenuti pilota | 38 | 120 |
-| Esercizi didattici e quesiti di verifica | 416 (380 di lezione e 36 dei test) | 1.500 |
-| Test di unità | 3 | 12 |
+| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 103 | 1.000 |
+| Unità didattiche nel catalogo | 4 complete | 12 |
+| Lezioni complete nei contenuti pilota | 40 | 120 |
+| Esercizi didattici e quesiti di verifica | 448 (400 di lezione e 48 dei test) | 1.500 |
+| Test di unità | 4 | 12 |
 | Schede grammaticali | 1 | 40 |
 | Modi di dire e proverbi | 0 | 100 |
 | Dialoghi | 1 | 50 |
@@ -605,8 +627,7 @@ in questi conteggi. Non copiarli nel catalogo o in produzione.
 
 Il catalogo è `resources/content/milanese/course.json`. Le 12 unità desiderate
 sono elencate nel piano editoriale nei metadati. Il catalogo contiene i
-record delle prime tre unità, ciascuna con dieci lezioni e un test finale,
-e le prime otto lezioni della quarta unità.
+record delle prime quattro unità, ciascuna con dieci lezioni e un test finale.
 Ogni record pubblicato deve avere fonte consultata e stato di verifica.
 Le lezioni includono teoria, obiettivo, pronuncia, esempi, vocaboli e
 10–15 esercizi. Il test usa la stessa correzione e ha un’introduzione con
@@ -688,9 +709,8 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 - In Chromium con viewport mobile e database SQLite isolato, verificati
   accesso, percorso, correzione della terza lezione dell’unità 2 e sblocco
   della quarta. Le schermate di prova usano un profilo sintetico.
-- PHPUnit passa con 53 test e 1.431 asserzioni. Il test delle lezioni pilota usa
-  l’API del corso, verifica lo sblocco sequenziale e completa 38 lezioni e i tre test finali, per 416 quesiti.
+- PHPUnit passa con 53 test e 1.516 asserzioni. Il test delle lezioni pilota usa
+  l’API del corso, verifica lo sblocco sequenziale e completa 40 lezioni e i quattro test finali, per 448 quesiti.
 - `milanese:verify-course` restituisce il codice 1 previsto per il corso
-  incompleto. Le prime tre unità superano il controllo di struttura.
-  Alla quarta mancano due lezioni e il test finale.
-  Nel corso restano 82 lezioni e 9 test finali.
+  incompleto. Le prime quattro unità superano il controllo di struttura.
+  Nel corso restano 80 lezioni e 8 test finali.
