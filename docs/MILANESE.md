@@ -267,6 +267,11 @@ o «dialetti» e almeno un termine tra «memorie», «racconti»,
 «testimonianze» e «anziani». La ricerca nei metadati non ha restituito
 risultati. Resta da verificare un esempio di parlato spontaneo milanese.
 
+Una ricerca tra audio e video di Internet Archive con «Milano», uno
+fra «dialetto» e «dialetti» e almeno uno fra «cortile», «case di
+ringhiera», «osteria» e «botteghe» non ha restituito risultati nei
+metadati. Resta aperta la ricerca di una conversazione spontanea.
+
 ### Lezioni della prima unità
 
 1. **Leggere oeu e sci** introduce quattro parole e le relative indicazioni
@@ -539,10 +544,9 @@ non permette di stabilire quale plurale prevalga oggi nella conversazione.
 
 ### Quinta unità — Casa, oggetti e abbigliamento
 
-La prima lezione si sblocca dopo il test della quarta unità. Le due
+La prima lezione si sblocca dopo il test della quarta unità. Le quattro
 lezioni hanno dieci esercizi ciascuna. Le grafie didattiche derivano
-dalle risposte al questionario di *AIS, reloaded* per Milano 261 e
-restano da confrontare con una fonte scritta indipendente.
+dalle risposte al questionario di *AIS, reloaded* per Milano 261.
 
 1. **La casa e le stanze** usa *sü la nostra cà* (carta 395, risposta
    156467, `s̠y la ˈnɔs̠trɐ ka`), *la nostra cüsina* (942, 190582,
@@ -556,6 +560,24 @@ restano da confrontare con una fonte scritta indipendente.
    distingue *Dèrva la porta!* (186366, `ˈdɛrvɐ la ˈpɔrtɐ`) da
    *Dervì la porta!* (186568, `derˈviˑ la ˈpɔrtɐ`). Gli esercizi
    indicano a quante persone è rivolta la richiesta.
+3. **Le chiavi e il lucchetto** confronta *la ciaf* e *i ciaf* (carta
+   889, risposta 179816, `la tʃaːf , i tʃaːf`). Il nome ricorre in
+   *sara sü a ciaf* «chiudere a chiave» (890, 180032, `ˈs̠arɐ s̠y a tʃaːf`).
+   La carta 891 documenta *el lüchètt* (180249, `el lyˈkɛt`).
+4. **La tavola, la sedia e il cassetto** riunisce *la taula* (894,
+   186789, `la ˈtaˑu̯lɐ`), *una cadrega* (897, 187205, `ˈunɐ kaˈdreɡɐ`)
+   ed *el cassètt* (895, 188669, `el kaˈs̠ɛt`). Il contesto della cena
+   è un esercizio originale. Lo stimolo della carta 895 specifica
+   «il tiretto».
+
+Le voci lombarde [taula](https://it.wiktionary.org/w/index.php?oldid=3502606)
+e [cadrega](https://it.wiktionary.org/w/index.php?oldid=4021304) confermano
+grafie e significati. Per la pronuncia si segue il punto milanese.
+In *taula* la trascrizione AIS indica una u non sillabica, mentre il
+Wikizionario separa le vocali nella sillabazione. Per *cadrega* il
+Wikizionario indica una e lunga e l’AIS non ne marca la durata.
+Le altre grafie dell’unità restano da confrontare con fonti scritte
+indipendenti.
 
 ### Consultazione effettiva
 
@@ -590,10 +612,10 @@ validata.
 | Contenuto | Incluso | Obiettivo richiesto |
 | --- | ---: | ---: |
 | Voci di riferimento storico | 50 (44 Cherubini, 2 formule da Porta e 4 espressioni da Tessa) | Non sostituiscono il lessico del corso |
-| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 110 | 1.000 |
+| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 116 | 1.000 |
 | Unità didattiche nel catalogo | 4 complete e 1 parziale | 12 |
-| Lezioni complete nei contenuti pilota | 42 | 120 |
-| Esercizi didattici e quesiti di verifica | 468 (420 di lezione e 48 dei test) | 1.500 |
+| Lezioni complete nei contenuti pilota | 44 | 120 |
+| Esercizi didattici e quesiti di verifica | 488 (440 di lezione e 48 dei test) | 1.500 |
 | Test di unità | 4 | 12 |
 | Schede grammaticali | 1 | 40 |
 | Modi di dire e proverbi | 0 | 100 |
@@ -653,7 +675,7 @@ in questi conteggi. Non copiarli nel catalogo o in produzione.
 Il catalogo è `resources/content/milanese/course.json`. Le 12 unità desiderate
 sono elencate nel piano editoriale nei metadati. Il catalogo contiene i
 record delle prime quattro unità, ciascuna con dieci lezioni e un test finale,
-e le prime due lezioni della quinta unità.
+e le prime quattro lezioni della quinta unità.
 Ogni record pubblicato deve avere fonte consultata e stato di verifica.
 Le lezioni includono teoria, obiettivo, pronuncia, esempi, vocaboli e
 10–15 esercizi. Il test usa la stessa correzione e ha un’introduzione con
@@ -735,9 +757,9 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 - In Chromium con viewport mobile e database SQLite isolato, verificati
   accesso, percorso, correzione della terza lezione dell’unità 2 e sblocco
   della quarta. Le schermate di prova usano un profilo sintetico.
-- PHPUnit passa con 53 test e 1.570 asserzioni. Il test delle lezioni pilota usa
-  l’API del corso, verifica lo sblocco sequenziale e completa 42 lezioni e i quattro test finali, per 468 quesiti.
+- PHPUnit passa con 53 test e 1.622 asserzioni. Il test delle lezioni pilota usa
+  l’API del corso, verifica lo sblocco sequenziale e completa 44 lezioni e i quattro test finali, per 488 quesiti.
 - `milanese:verify-course` restituisce il codice 1 previsto per il corso
   incompleto. Le prime quattro unità superano il controllo di struttura.
-  Alla quinta mancano otto lezioni e il test finale.
-  Nel corso restano 78 lezioni e 8 test finali.
+  Alla quinta mancano sei lezioni e il test finale.
+  Nel corso restano 76 lezioni e 8 test finali.

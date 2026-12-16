@@ -19392,6 +19392,819 @@
           "word.dervi"
         ]
       }
+    },
+    {
+      "id": "word.ciaf",
+      "kind": "vocabulary",
+      "position": 161,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "ciaf",
+        "italian": "chiave, chiavi",
+        "category": "casa",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[tʃaːf]",
+        "source_locator": "Milano 261, carta 889, risposta 179816.",
+        "usage_note": "Grafia didattica. In la ciaf e i ciaf cambia solo l’articolo.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.sara-su-a-ciaf",
+      "kind": "vocabulary",
+      "position": 162,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "sara sü a ciaf",
+        "italian": "chiudere a chiave",
+        "category": "casa",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈs̠arɐ s̠y a tʃaːf]",
+        "source_locator": "Milano 261, carta 890, risposta 180032.",
+        "usage_note": "Grafia didattica. L’espressione indica l’azione di chiudere a chiave.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.luchett",
+      "kind": "vocabulary",
+      "position": 163,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "lüchètt",
+        "italian": "lucchetto",
+        "category": "casa",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[lyˈkɛt]",
+        "source_locator": "Milano 261, carta 891, risposta 180249.",
+        "usage_note": "Grafia didattica. In el lüchètt, «il lucchetto».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.taula",
+      "kind": "vocabulary",
+      "position": 164,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "taula",
+        "italian": "tavola",
+        "category": "casa",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈtaˑu̯lɐ]",
+        "source_locator": "Milano 261, carta 894, risposta 186789.",
+        "usage_note": "Grafia didattica. In la taula, «la tavola».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.cadrega",
+      "kind": "vocabulary",
+      "position": 165,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "cadrega",
+        "italian": "sedia, seggiola",
+        "category": "casa",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[kaˈdreɡɐ]",
+        "source_locator": "Milano 261, carta 897, risposta 187205.",
+        "usage_note": "Grafia didattica. In una cadrega, «una seggiola».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.cassett",
+      "kind": "vocabulary",
+      "position": 166,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "cassètt",
+        "italian": "cassetto, tiretto",
+        "category": "casa",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[kaˈs̠ɛt]",
+        "source_locator": "Milano 261, carta 895, risposta 188669.",
+        "usage_note": "Grafia didattica. In el cassètt, «il cassetto».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "lesson.05.chiavi-e-lucchetto",
+      "kind": "lesson",
+      "position": 47,
+      "published": true,
+      "parent_id": "unit.05",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Le chiavi e il lucchetto",
+        "objective": "Distingui una chiave da più chiavi e riconosci l’espressione per chiudere a chiave.",
+        "theory": "Prima di uscire controlli le chiavi. Se ne hai una sola dici la ciaf. Con un mazzo di chiavi usi i ciaf. Nelle due risposte della carta 889 di Milano il nome resta uguale. Lo ritrovi alla fine di sara sü a ciaf, «chiudere a chiave». El lüchètt è il lucchetto. Le grafie sono didattiche.",
+        "examples": [
+          {
+            "milanese": "la ciaf",
+            "italian": "la chiave"
+          },
+          {
+            "milanese": "i ciaf",
+            "italian": "le chiavi"
+          },
+          {
+            "milanese": "sara sü a ciaf",
+            "italian": "chiudere a chiave"
+          },
+          {
+            "milanese": "el lüchètt",
+            "italian": "il lucchetto"
+          }
+        ],
+        "pronunciation": "Ciaf [tʃaːf] comincia come «ciao» e finisce con una f dopo una a lunga. In sara [ˈs̠arɐ] è accentata la prima sillaba. In lüchètt [lyˈkɛt] l’accento cade sulla e aperta.",
+        "summary": "Per contare le chiavi guarda l’articolo. La ciaf è una sola, i ciaf sono più di una.",
+        "vocabulary_ids": [
+          "word.ciaf",
+          "word.sara-su-a-ciaf",
+          "word.luchett"
+        ],
+        "exercise_ids": [
+          "lesson.05.chiavi-e-lucchetto.01",
+          "lesson.05.chiavi-e-lucchetto.02",
+          "lesson.05.chiavi-e-lucchetto.03",
+          "lesson.05.chiavi-e-lucchetto.04",
+          "lesson.05.chiavi-e-lucchetto.05",
+          "lesson.05.chiavi-e-lucchetto.06",
+          "lesson.05.chiavi-e-lucchetto.07",
+          "lesson.05.chiavi-e-lucchetto.08",
+          "lesson.05.chiavi-e-lucchetto.09",
+          "lesson.05.chiavi-e-lucchetto.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.chiavi-e-lucchetto.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.05.chiavi-e-lucchetto",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Trovi una sola chiave nella tasca. Quale gruppo la indica?",
+        "answers": [
+          "la ciaf"
+        ],
+        "explanation": "La segnala il singolare.",
+        "vocabulary_ids": [
+          "word.ciaf",
+          "word.sara-su-a-ciaf",
+          "word.luchett"
+        ],
+        "options": [
+          "el lüchètt",
+          "la ciaf",
+          "i ciaf"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.chiavi-e-lucchetto.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.05.chiavi-e-lucchetto",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina gli oggetti alle etichette italiane.",
+        "answers": [
+          {
+            "i ciaf": "le chiavi",
+            "el lüchètt": "il lucchetto",
+            "la ciaf": "la chiave"
+          }
+        ],
+        "explanation": "La e i distinguono il numero di chiavi. Il lucchetto ha un altro nome.",
+        "vocabulary_ids": [
+          "word.ciaf",
+          "word.sara-su-a-ciaf",
+          "word.luchett"
+        ],
+        "pairs": [
+          {
+            "left": "i ciaf"
+          },
+          {
+            "left": "el lüchètt"
+          },
+          {
+            "left": "la ciaf"
+          }
+        ],
+        "right_options": [
+          "la chiave",
+          "il lucchetto",
+          "le chiavi"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.chiavi-e-lucchetto.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.05.chiavi-e-lucchetto",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «sara sü a ciaf».",
+        "answers": [
+          "chiudere a chiave",
+          "chiudere a chiave la porta",
+          "chiudere la porta a chiave"
+        ],
+        "explanation": "La carta 890 corrisponde a «chiudere a chiave».",
+        "vocabulary_ids": [
+          "word.ciaf",
+          "word.sara-su-a-ciaf",
+          "word.luchett"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.chiavi-e-lucchetto.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.05.chiavi-e-lucchetto",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «___ ciaf» per indicare più chiavi.",
+        "answers": [
+          "i"
+        ],
+        "explanation": "Al plurale si usa i davanti a ciaf.",
+        "vocabulary_ids": [
+          "word.ciaf",
+          "word.sara-su-a-ciaf",
+          "word.luchett"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.chiavi-e-lucchetto.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.05.chiavi-e-lucchetto",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale suono chiude la parola ciaf secondo la carta 889?",
+        "answers": [
+          "[f]"
+        ],
+        "explanation": "La trascrizione [tʃaːf] termina in [f].",
+        "vocabulary_ids": [
+          "word.ciaf",
+          "word.sara-su-a-ciaf",
+          "word.luchett"
+        ],
+        "options": [
+          "[t]",
+          "[k]",
+          "[f]"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.chiavi-e-lucchetto.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.05.chiavi-e-lucchetto",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi «chiudere a chiave» secondo la lezione.",
+        "answers": [
+          "sara sü a ciaf"
+        ],
+        "explanation": "Sara sü precede a ciaf.",
+        "vocabulary_ids": [
+          "word.ciaf",
+          "word.sara-su-a-ciaf",
+          "word.luchett"
+        ],
+        "tokens": [
+          "ciaf",
+          "sü",
+          "sara",
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.chiavi-e-lucchetto.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.05.chiavi-e-lucchetto",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale espressione indica un’azione?",
+        "answers": [
+          "sara sü a ciaf"
+        ],
+        "explanation": "Le altre due espressioni indicano oggetti.",
+        "vocabulary_ids": [
+          "word.ciaf",
+          "word.sara-su-a-ciaf",
+          "word.luchett"
+        ],
+        "options": [
+          "sara sü a ciaf",
+          "el lüchètt",
+          "i ciaf"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.chiavi-e-lucchetto.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.05.chiavi-e-lucchetto",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi «il lucchetto» con l’articolo nella grafia della lezione.",
+        "answers": [
+          "el lüchètt",
+          "el lüchett"
+        ],
+        "explanation": "El precede lüchètt.",
+        "vocabulary_ids": [
+          "word.ciaf",
+          "word.sara-su-a-ciaf",
+          "word.luchett"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.chiavi-e-lucchetto.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.05.chiavi-e-lucchetto",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Dove cade l’accento di lüchètt?",
+        "answers": [
+          "Sulla e aperta."
+        ],
+        "explanation": "La sillaba finale contiene [ɛ].",
+        "vocabulary_ids": [
+          "word.ciaf",
+          "word.sara-su-a-ciaf",
+          "word.luchett"
+        ],
+        "options": [
+          "Sulla ü.",
+          "Sulla e aperta."
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.chiavi-e-lucchetto.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.05.chiavi-e-lucchetto",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Da un mazzo di chiavi ne prendi una. Riscrivi «i ciaf» al singolare.",
+        "answers": [
+          "la ciaf"
+        ],
+        "explanation": "Cambia l’articolo e il nome resta ciaf.",
+        "vocabulary_ids": [
+          "word.ciaf",
+          "word.sara-su-a-ciaf",
+          "word.luchett"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.tavola-sedia-cassetto",
+      "kind": "lesson",
+      "position": 48,
+      "published": true,
+      "parent_id": "unit.05",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "La tavola, la sedia e il cassetto",
+        "objective": "Riconosci tre oggetti di casa e scegli l’articolo degli esempi.",
+        "theory": "Per preparare la cena apparecchi la taula. Ti manca un posto a sedere e porti una cadrega. Per prendere le posate apri el cassètt. Nelle risposte milanesi la e el indicano oggetti determinati, mentre una introduce una seggiola. La scena è un esercizio costruito con le carte 894, 897 e 895.",
+        "examples": [
+          {
+            "milanese": "la taula",
+            "italian": "la tavola"
+          },
+          {
+            "milanese": "una cadrega",
+            "italian": "una sedia"
+          },
+          {
+            "milanese": "el cassètt",
+            "italian": "il cassetto"
+          }
+        ],
+        "pronunciation": "In taula [ˈtaˑu̯lɐ] passa dalla a alla u senza pausa. In cadrega [kaˈdreɡɐ] la e accentata è chiusa. Confrontala con la e aperta di cassètt [kaˈs̠ɛt].",
+        "summary": "La taula è ciò che apparecchi, una cadrega è un posto a sedere ed el cassètt è il tiretto.",
+        "vocabulary_ids": [
+          "word.taula",
+          "word.cadrega",
+          "word.cassett"
+        ],
+        "exercise_ids": [
+          "lesson.05.tavola-sedia-cassetto.01",
+          "lesson.05.tavola-sedia-cassetto.02",
+          "lesson.05.tavola-sedia-cassetto.03",
+          "lesson.05.tavola-sedia-cassetto.04",
+          "lesson.05.tavola-sedia-cassetto.05",
+          "lesson.05.tavola-sedia-cassetto.06",
+          "lesson.05.tavola-sedia-cassetto.07",
+          "lesson.05.tavola-sedia-cassetto.08",
+          "lesson.05.tavola-sedia-cassetto.09",
+          "lesson.05.tavola-sedia-cassetto.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.tavola-sedia-cassetto.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.05.tavola-sedia-cassetto",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Arriva un ospite e manca un posto a sedere. Cosa porti?",
+        "answers": [
+          "una cadrega"
+        ],
+        "explanation": "Cadrega significa sedia.",
+        "vocabulary_ids": [
+          "word.taula",
+          "word.cadrega",
+          "word.cassett"
+        ],
+        "options": [
+          "la taula",
+          "el cassètt",
+          "una cadrega"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.tavola-sedia-cassetto.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.05.tavola-sedia-cassetto",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «la taula» nel contesto della cena.",
+        "answers": [
+          "la tavola",
+          "il tavolo",
+          "tavola",
+          "tavolo"
+        ],
+        "explanation": "La carta 894 indica la tavola.",
+        "vocabulary_ids": [
+          "word.taula",
+          "word.cadrega",
+          "word.cassett"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.tavola-sedia-cassetto.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.05.tavola-sedia-cassetto",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina gli oggetti al loro uso nella scena della cena.",
+        "answers": [
+          {
+            "la taula": "La apparecchi",
+            "una cadrega": "Ti ci siedi",
+            "el cassètt": "Lo apri per prendere le posate"
+          }
+        ],
+        "explanation": "La scena collega ogni parola a un gesto diverso.",
+        "vocabulary_ids": [
+          "word.taula",
+          "word.cadrega",
+          "word.cassett"
+        ],
+        "pairs": [
+          {
+            "left": "la taula"
+          },
+          {
+            "left": "una cadrega"
+          },
+          {
+            "left": "el cassètt"
+          }
+        ],
+        "right_options": [
+          "Lo apri per prendere le posate",
+          "Ti ci siedi",
+          "La apparecchi"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.tavola-sedia-cassetto.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.05.tavola-sedia-cassetto",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «___ cadrega» per dire «una seggiola».",
+        "answers": [
+          "una"
+        ],
+        "explanation": "La carta 897 presenta il nome con una.",
+        "vocabulary_ids": [
+          "word.taula",
+          "word.cadrega",
+          "word.cassett"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.tavola-sedia-cassetto.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.05.tavola-sedia-cassetto",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "In quale parola la e accentata è chiusa?",
+        "answers": [
+          "cadrega"
+        ],
+        "explanation": "In cadrega la vocale di dre è [e]. In cassètt è [ɛ].",
+        "vocabulary_ids": [
+          "word.taula",
+          "word.cadrega",
+          "word.cassett"
+        ],
+        "options": [
+          "cassètt",
+          "cadrega",
+          "lüchètt"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.tavola-sedia-cassetto.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.05.tavola-sedia-cassetto",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi «il cassetto» con l’articolo nella grafia della lezione.",
+        "answers": [
+          "el cassètt",
+          "el cassett"
+        ],
+        "explanation": "Al nome cassètt si antepone el.",
+        "vocabulary_ids": [
+          "word.taula",
+          "word.cadrega",
+          "word.cassett"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.tavola-sedia-cassetto.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.05.tavola-sedia-cassetto",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale gruppo contiene un articolo indeterminativo?",
+        "answers": [
+          "una cadrega"
+        ],
+        "explanation": "Una introduce una sedia senza specificare quale.",
+        "vocabulary_ids": [
+          "word.taula",
+          "word.cadrega",
+          "word.cassett"
+        ],
+        "options": [
+          "una cadrega",
+          "la taula",
+          "el cassètt"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.tavola-sedia-cassetto.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.05.tavola-sedia-cassetto",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «una cadrega» in italiano.",
+        "answers": [
+          "una seggiola",
+          "una sedia"
+        ],
+        "explanation": "Sedia e seggiola sono entrambe traduzioni valide.",
+        "vocabulary_ids": [
+          "word.taula",
+          "word.cadrega",
+          "word.cassett"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.tavola-sedia-cassetto.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.05.tavola-sedia-cassetto",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Le chiavi sono nel tiretto. Quale oggetto apri per recuperarle?",
+        "answers": [
+          "el cassètt"
+        ],
+        "explanation": "Il tiretto è il cassetto.",
+        "vocabulary_ids": [
+          "word.taula",
+          "word.cadrega",
+          "word.cassett"
+        ],
+        "options": [
+          "la taula",
+          "una cadrega",
+          "el cassètt"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.tavola-sedia-cassetto.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.05.tavola-sedia-cassetto",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi «la tavola» in due parole nella grafia della lezione.",
+        "answers": [
+          "la taula"
+        ],
+        "explanation": "La carta 894 riporta [la ˈtaˑu̯lɐ].",
+        "vocabulary_ids": [
+          "word.taula",
+          "word.cadrega",
+          "word.cassett"
+        ]
+      }
     }
   ]
 }

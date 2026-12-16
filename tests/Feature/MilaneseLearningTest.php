@@ -220,8 +220,8 @@ class MilaneseLearningTest extends TestCase
         $this->assertCount(44, array_filter($historical, fn ($record) => str_starts_with($record['id'], 'historical.cherubini.')));
         $this->assertSame($counts['vocabulary'] - count($historical), $report['curriculum_counts']['vocabulary']);
         $this->assertFalse($report['ready']);
-        $this->assertSame(46, $counts['lesson']);
-        $this->assertSame(42, $report['curriculum_counts']['lesson']);
+        $this->assertSame(48, $counts['lesson']);
+        $this->assertSame(44, $report['curriculum_counts']['lesson']);
         $this->assertSame(4, $report['curriculum_counts']['unit_test']);
         $this->assertSame([
             'L’unità unit.05 deve contenere 10 lezioni complete.',
@@ -452,6 +452,16 @@ class MilaneseLearningTest extends TestCase
                 'Dèrva la porta!', 'aprite la porta',
                 ['Dèrva la porta!' => 'Solo ad Anna', 'Dervì la porta!' => 'Ad Anna e Luca insieme'],
                 'porta', 'finestra', ['Dervì', 'la', 'porta!'], 'la finestra', 'la porta', 'dervì', 'Dèrva la porta!',
+            ],
+            'lesson.05.chiavi-e-lucchetto' => [
+                'la ciaf', ['i ciaf' => 'le chiavi', 'el lüchètt' => 'il lucchetto', 'la ciaf' => 'la chiave'],
+                'chiudere a chiave', 'i', '[f]', ['sara', 'sü', 'a', 'ciaf'],
+                'sara sü a ciaf', 'el lüchètt', 'Sulla e aperta.', 'la ciaf',
+            ],
+            'lesson.05.tavola-sedia-cassetto' => [
+                'una cadrega', 'la tavola',
+                ['la taula' => 'La apparecchi', 'una cadrega' => 'Ti ci siedi', 'el cassètt' => 'Lo apri per prendere le posate'],
+                'una', 'cadrega', 'el cassett', 'una cadrega', 'una seggiola', 'el cassètt', 'la taula',
             ],
         ];
         $this->getJson(route('milanese.data'))
