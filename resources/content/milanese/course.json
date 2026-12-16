@@ -8044,6 +8044,1087 @@
           "word.vostra"
         ]
       }
+    },
+    {
+      "id": "word.dormi",
+      "kind": "vocabulary",
+      "position": 78,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "dòrmi",
+        "italian": "dormo",
+        "category": "verbo",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈdɔrmi]",
+        "source_locator": "Milano 261, carta 1687_C2, risposta 236699.",
+        "usage_note": "Grafia didattica. Prima persona in mì dòrmi.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.dorma",
+      "kind": "vocabulary",
+      "position": 79,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "dòrma",
+        "italian": "dorme",
+        "category": "verbo",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈdɔrmɐ]",
+        "source_locator": "Milano 261, carta 1687_C2, risposta 236699.",
+        "usage_note": "Grafia didattica. Terza persona in lü el dòrma.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.mai",
+      "kind": "vocabulary",
+      "position": 80,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "mai",
+        "italian": "mai",
+        "category": "avverbio",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[mai̯]",
+        "source_locator": "Milano 261, carta 651, risposta 237366.",
+        "usage_note": "Grafia didattica. Dopo il verbo in lü el dòrma mai, «lui non dorme mai».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "lesson.02.mi-dormi-lu-el-dorma",
+      "kind": "lesson",
+      "position": 20,
+      "published": true,
+      "parent_id": "unit.02",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Dire chi dorme",
+        "objective": "Passa dalla prima alla terza persona del presente.",
+        "theory": "Se parli di te, dì «mì dòrmi». Anche se la forma ricorda l’italiano «tu dormi», qui significa «io dormo». Per parlare di lui, cambia sia il soggetto sia la finale del verbo. In «lü el dòrma» ritrovi el tra lü e il verbo. Le grafie didattiche seguono due forme della carta 1687_C2 di Milano.",
+        "examples": [
+          {
+            "milanese": "Mì dòrmi.",
+            "italian": "Io dormo."
+          },
+          {
+            "milanese": "Lü el dòrma.",
+            "italian": "Lui dorme."
+          }
+        ],
+        "pronunciation": "In [mi ˈdɔrmi] e [ly el ˈdɔrmɐ] la ò indica una o aperta accentata. Confronta la i finale di dòrmi con la vocale finale di dòrma.",
+        "summary": "Mì va con dòrmi. Lü è seguito da el e dòrma.",
+        "vocabulary_ids": [
+          "word.mi-soggetto",
+          "word.lu-soggetto",
+          "word.dormi",
+          "word.dorma"
+        ],
+        "exercise_ids": [
+          "lesson.02.mi-dormi-lu-el-dorma.01",
+          "lesson.02.mi-dormi-lu-el-dorma.02",
+          "lesson.02.mi-dormi-lu-el-dorma.03",
+          "lesson.02.mi-dormi-lu-el-dorma.04",
+          "lesson.02.mi-dormi-lu-el-dorma.05",
+          "lesson.02.mi-dormi-lu-el-dorma.06",
+          "lesson.02.mi-dormi-lu-el-dorma.07",
+          "lesson.02.mi-dormi-lu-el-dorma.08",
+          "lesson.02.mi-dormi-lu-el-dorma.09",
+          "lesson.02.mi-dormi-lu-el-dorma.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.mi-dormi-lu-el-dorma.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.02.mi-dormi-lu-el-dorma",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Chi dorme in «Mì dòrmi»?",
+        "answers": [
+          "Chi parla."
+        ],
+        "explanation": "Mì significa «io».",
+        "vocabulary_ids": [
+          "word.mi-soggetto",
+          "word.lu-soggetto",
+          "word.dormi",
+          "word.dorma"
+        ],
+        "options": [
+          "Chi ascolta.",
+          "Chi parla.",
+          "Un gruppo."
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.mi-dormi-lu-el-dorma.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.02.mi-dormi-lu-el-dorma",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «Lü el dòrma».",
+        "answers": [
+          "lui dorme",
+          "egli dorme",
+          "dorme"
+        ],
+        "explanation": "Lü indica la persona di cui si parla.",
+        "vocabulary_ids": [
+          "word.mi-soggetto",
+          "word.lu-soggetto",
+          "word.dormi",
+          "word.dorma"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.mi-dormi-lu-el-dorma.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.02.mi-dormi-lu-el-dorma",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «Lü ___ dòrma».",
+        "answers": [
+          "el"
+        ],
+        "explanation": "El si colloca prima del verbo.",
+        "vocabulary_ids": [
+          "word.mi-soggetto",
+          "word.lu-soggetto",
+          "word.dormi",
+          "word.dorma"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.mi-dormi-lu-el-dorma.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.02.mi-dormi-lu-el-dorma",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi «Lui dorme».",
+        "answers": [
+          "lü el dòrma"
+        ],
+        "explanation": "Prima lü, poi el e il verbo.",
+        "vocabulary_ids": [
+          "word.mi-soggetto",
+          "word.lu-soggetto",
+          "word.dormi",
+          "word.dorma"
+        ],
+        "tokens": [
+          "dòrma",
+          "el",
+          "lü"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.mi-dormi-lu-el-dorma.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.02.mi-dormi-lu-el-dorma",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale forma segue mì per dire «io dormo»?",
+        "answers": [
+          "dòrmi"
+        ],
+        "explanation": "La finale i distingue la prima persona in questa coppia.",
+        "vocabulary_ids": [
+          "word.mi-soggetto",
+          "word.lu-soggetto",
+          "word.dormi",
+          "word.dorma"
+        ],
+        "options": [
+          "dòrma",
+          "dòrmi",
+          "taset"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.mi-dormi-lu-el-dorma.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.02.mi-dormi-lu-el-dorma",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «Mì dòrmi».",
+        "answers": [
+          "io dormo",
+          "dormo"
+        ],
+        "explanation": "Qui dòrmi è una prima persona.",
+        "vocabulary_ids": [
+          "word.mi-soggetto",
+          "word.lu-soggetto",
+          "word.dormi",
+          "word.dorma"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.mi-dormi-lu-el-dorma.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.02.mi-dormi-lu-el-dorma",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale suono è comune alle sillabe accentate dei due verbi?",
+        "answers": [
+          "[ɔ]"
+        ],
+        "explanation": "La ò indica una o aperta.",
+        "vocabulary_ids": [
+          "word.mi-soggetto",
+          "word.lu-soggetto",
+          "word.dormi",
+          "word.dorma"
+        ],
+        "options": [
+          "[i]",
+          "[ɛ]",
+          "[ɔ]"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.mi-dormi-lu-el-dorma.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.02.mi-dormi-lu-el-dorma",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi il verbo mancante in «Lü el ___» per dire che dorme.",
+        "answers": [
+          "dòrma",
+          "dorma"
+        ],
+        "explanation": "La forma di terza persona termina in a.",
+        "vocabulary_ids": [
+          "word.mi-soggetto",
+          "word.lu-soggetto",
+          "word.dormi",
+          "word.dorma"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.mi-dormi-lu-el-dorma.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.02.mi-dormi-lu-el-dorma",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "In quale gruppo el precede un verbo?",
+        "answers": [
+          "el dòrma"
+        ],
+        "explanation": "Dòrma esprime un’azione. Neud e coeur sono nomi.",
+        "vocabulary_ids": [
+          "word.mi-soggetto",
+          "word.lu-soggetto",
+          "word.dormi",
+          "word.dorma"
+        ],
+        "options": [
+          "el neud",
+          "el dòrma",
+          "el coeur"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.mi-dormi-lu-el-dorma.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.02.mi-dormi-lu-el-dorma",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Ora parla di te. Riscrivi «Lü el dòrma» iniziando con mì.",
+        "answers": [
+          "mì dòrmi",
+          "mì dormi",
+          "mi dormi",
+          "mi dòrmi"
+        ],
+        "explanation": "Con mì basta la forma dòrmi.",
+        "vocabulary_ids": [
+          "word.mi-soggetto",
+          "word.lu-soggetto",
+          "word.dormi",
+          "word.dorma"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.negare-con-mai",
+      "kind": "lesson",
+      "position": 21,
+      "published": true,
+      "parent_id": "unit.02",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Dire che qualcosa non accade mai",
+        "objective": "Distingui una semplice negazione da una che esclude ogni occasione.",
+        "theory": "«Capissi minga» significa «non capisco». Se vuoi dire che non dormi mai, nella prima risposta della carta 650 trovi «Dòrmi mai». Mai segue il verbo ed esprime da solo il senso di «non … mai». La carta 651 mostra lo stesso ordine quando si parla di lui. Le grafie sono didattiche.",
+        "examples": [
+          {
+            "milanese": "Dòrmi mai.",
+            "italian": "Non dormo mai."
+          },
+          {
+            "milanese": "Lü el dòrma mai.",
+            "italian": "Lui non dorme mai."
+          }
+        ],
+        "pronunciation": "Confronta [ˈdɔrmi mai̯] e [ly el ˈdɔrmɐ mai̯]. Pronuncia mai in una sola sillaba, passando dalla a alla i senza pausa.",
+        "summary": "Per dire «mai» nei due esempi aggiungi mai dopo il verbo.",
+        "vocabulary_ids": [
+          "word.dormi",
+          "word.dorma",
+          "word.mai",
+          "word.minga"
+        ],
+        "exercise_ids": [
+          "lesson.02.negare-con-mai.01",
+          "lesson.02.negare-con-mai.02",
+          "lesson.02.negare-con-mai.03",
+          "lesson.02.negare-con-mai.04",
+          "lesson.02.negare-con-mai.05",
+          "lesson.02.negare-con-mai.06",
+          "lesson.02.negare-con-mai.07",
+          "lesson.02.negare-con-mai.08",
+          "lesson.02.negare-con-mai.09",
+          "lesson.02.negare-con-mai.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.negare-con-mai.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.02.negare-con-mai",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale frase esclude che chi parla dorma in qualsiasi occasione?",
+        "answers": [
+          "Dòrmi mai."
+        ],
+        "explanation": "Mai esclude ogni occasione.",
+        "vocabulary_ids": [
+          "word.dormi",
+          "word.dorma",
+          "word.mai",
+          "word.minga"
+        ],
+        "options": [
+          "Mì dòrmi.",
+          "Dòrmi mai.",
+          "Lü el dòrma."
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.negare-con-mai.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.02.negare-con-mai",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «Dòrmi mai».",
+        "answers": [
+          "non dormo mai",
+          "io non dormo mai"
+        ],
+        "explanation": "Dòrmi si riferisce a chi parla.",
+        "vocabulary_ids": [
+          "word.dormi",
+          "word.dorma",
+          "word.mai",
+          "word.minga"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.negare-con-mai.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.02.negare-con-mai",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Lui non dorme mai. Completa «Lü el dòrma ___».",
+        "answers": [
+          "mai"
+        ],
+        "explanation": "Mai chiude la frase.",
+        "vocabulary_ids": [
+          "word.dormi",
+          "word.dorma",
+          "word.mai",
+          "word.minga"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.negare-con-mai.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.02.negare-con-mai",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi «Lui non dorme mai».",
+        "answers": [
+          "lü el dòrma mai"
+        ],
+        "explanation": "Mai segue dòrma.",
+        "vocabulary_ids": [
+          "word.dormi",
+          "word.dorma",
+          "word.mai",
+          "word.minga"
+        ],
+        "tokens": [
+          "mai",
+          "el",
+          "lü",
+          "dòrma"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.negare-con-mai.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.02.negare-con-mai",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale parola rende «non … mai» nella carta 650?",
+        "answers": [
+          "mai"
+        ],
+        "explanation": "Nella prima risposta compare solo mai dopo dòrmi.",
+        "vocabulary_ids": [
+          "word.dormi",
+          "word.dorma",
+          "word.mai",
+          "word.minga"
+        ],
+        "options": [
+          "minga",
+          "el",
+          "mai"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.negare-con-mai.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.02.negare-con-mai",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «Lü el dòrma mai».",
+        "answers": [
+          "lui non dorme mai",
+          "egli non dorme mai",
+          "non dorme mai"
+        ],
+        "explanation": "Il verbo è alla terza persona.",
+        "vocabulary_ids": [
+          "word.dormi",
+          "word.dorma",
+          "word.mai",
+          "word.minga"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.negare-con-mai.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.02.negare-con-mai",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quante sillabe ha [mai̯]?",
+        "answers": [
+          "Una."
+        ],
+        "explanation": "La i finale non forma una sillaba autonoma.",
+        "vocabulary_ids": [
+          "word.dormi",
+          "word.dorma",
+          "word.mai",
+          "word.minga"
+        ],
+        "options": [
+          "Due.",
+          "Una.",
+          "Tre."
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.negare-con-mai.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.02.negare-con-mai",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «Capissi ___» per dire semplicemente «non capisco».",
+        "answers": [
+          "minga"
+        ],
+        "explanation": "Minga esprime la negazione già studiata.",
+        "vocabulary_ids": [
+          "word.dormi",
+          "word.dorma",
+          "word.mai",
+          "word.minga"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.negare-con-mai.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.02.negare-con-mai",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale frase ottieni togliendo mai da «Lü el dòrma mai»?",
+        "answers": [
+          "Lui dorme."
+        ],
+        "explanation": "Eliminando mai la frase torna affermativa.",
+        "vocabulary_ids": [
+          "word.dormi",
+          "word.dorma",
+          "word.mai",
+          "word.minga"
+        ],
+        "options": [
+          "Io dormo.",
+          "Lui dorme.",
+          "Lui non dorme mai."
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.negare-con-mai.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.02.negare-con-mai",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi «Non dormo mai» in due parole.",
+        "answers": [
+          "dòrmi mai",
+          "dormi mai"
+        ],
+        "explanation": "La carta 650 presenta il verbo seguito da mai.",
+        "vocabulary_ids": [
+          "word.dormi",
+          "word.dorma",
+          "word.mai",
+          "word.minga"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.test-finale",
+      "kind": "lesson",
+      "position": 22,
+      "published": true,
+      "parent_id": "unit.02",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Test finale · Articoli, pronomi e frasi semplici",
+        "objective": "Verifica come usi articoli, pronomi, possessivi, domande e negazioni.",
+        "theory": "Rispondi a 12 quesiti. Per superare il test servono almeno 10 risposte corrette al primo tentativo.",
+        "summary": "Hai concluso la verifica della seconda unità.",
+        "vocabulary_ids": [
+          "word.diit",
+          "word.ti-soggetto",
+          "word.mantell",
+          "word.gh-e",
+          "word.pan",
+          "word.capissi",
+          "word.minga",
+          "word.perche-motivo",
+          "word.taset",
+          "word.nostra",
+          "word.vostra",
+          "word.voster",
+          "word.neud",
+          "word.mi-soggetto",
+          "word.dormi",
+          "word.lu-soggetto",
+          "word.dorma",
+          "word.mai",
+          "word.in-due-te-ve"
+        ],
+        "exercise_ids": [
+          "lesson.02.test-finale.01",
+          "lesson.02.test-finale.02",
+          "lesson.02.test-finale.03",
+          "lesson.02.test-finale.04",
+          "lesson.02.test-finale.05",
+          "lesson.02.test-finale.06",
+          "lesson.02.test-finale.07",
+          "lesson.02.test-finale.08",
+          "lesson.02.test-finale.09",
+          "lesson.02.test-finale.10",
+          "lesson.02.test-finale.11",
+          "lesson.02.test-finale.12"
+        ],
+        "unit_test": true
+      }
+    },
+    {
+      "id": "lesson.02.test-finale.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.02.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «___ diit» per indicare più dita.",
+        "answers": [
+          "i"
+        ],
+        "explanation": "I segnala il plurale.",
+        "vocabulary_ids": [
+          "word.diit"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.test-finale.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.02.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Quale parola manca in «ti ___ vedet»?",
+        "answers": [
+          "te"
+        ],
+        "explanation": "Te precede il verbo di seconda persona.",
+        "vocabulary_ids": [
+          "word.ti-soggetto"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.test-finale.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.02.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Scegli il gruppo che significa «un mantello».",
+        "answers": [
+          "un mantell"
+        ],
+        "explanation": "Un introduce mantell.",
+        "vocabulary_ids": [
+          "word.mantell"
+        ],
+        "options": [
+          "el mantell",
+          "un mantell",
+          "un dent"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.test-finale.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.02.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi «C’è poco pane».",
+        "answers": [
+          "gh’è poc pan"
+        ],
+        "explanation": "Gh’è introduce la quantità di pane.",
+        "vocabulary_ids": [
+          "word.gh-e",
+          "word.pan"
+        ],
+        "tokens": [
+          "pan",
+          "poc",
+          "gh’è"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.test-finale.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.02.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «Capissi minga».",
+        "answers": [
+          "non capisco",
+          "io non capisco",
+          "non comprendo"
+        ],
+        "explanation": "Minga nega capissi.",
+        "vocabulary_ids": [
+          "word.capissi",
+          "word.minga"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.test-finale.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.02.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale informazione chiede «Perchè te taset?»?",
+        "answers": [
+          "Il motivo del silenzio."
+        ],
+        "explanation": "Perchè chiede una ragione.",
+        "vocabulary_ids": [
+          "word.perche-motivo",
+          "word.taset"
+        ],
+        "options": [
+          "La destinazione.",
+          "Il motivo del silenzio.",
+          "Il numero di persone."
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.test-finale.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.02.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Tu e tuo fratello presentate insieme la nonna a un amico. Completa «la ___ nonna».",
+        "answers": [
+          "nostra"
+        ],
+        "explanation": "Il gruppo comprende chi parla.",
+        "vocabulary_ids": [
+          "word.nostra",
+          "word.vostra"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.test-finale.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.02.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «i voster neud».",
+        "answers": [
+          "i vostri nipoti",
+          "vostri nipoti"
+        ],
+        "explanation": "I indica più nipoti.",
+        "vocabulary_ids": [
+          "word.voster",
+          "word.neud"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.test-finale.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.02.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale frase significa «Io dormo»?",
+        "answers": [
+          "Mì dòrmi."
+        ],
+        "explanation": "Dòrmi è la prima persona.",
+        "vocabulary_ids": [
+          "word.mi-soggetto",
+          "word.dormi"
+        ],
+        "options": [
+          "Lü el dòrma.",
+          "Dòrmi mai.",
+          "Mì dòrmi."
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.test-finale.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.02.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi la frase affermativa «Lui dorme».",
+        "answers": [
+          "lü el dòrma"
+        ],
+        "explanation": "El precede il verbo.",
+        "vocabulary_ids": [
+          "word.lu-soggetto",
+          "word.dorma"
+        ],
+        "tokens": [
+          "el",
+          "dòrma",
+          "lü"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.test-finale.11",
+      "kind": "exercise",
+      "position": 11,
+      "published": true,
+      "parent_id": "lesson.02.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi in due parole «Non dormo mai».",
+        "answers": [
+          "dòrmi mai",
+          "dormi mai"
+        ],
+        "explanation": "Mai segue dòrmi.",
+        "vocabulary_ids": [
+          "word.mai"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.test-finale.12",
+      "kind": "exercise",
+      "position": 12,
+      "published": true,
+      "parent_id": "lesson.02.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale domanda useresti per sapere dove va qualcuno?",
+        "answers": [
+          "[in ˈdue te veː]"
+        ],
+        "explanation": "La carta 821 corrisponde a «Dove vai?».",
+        "vocabulary_ids": [
+          "word.in-due-te-ve"
+        ],
+        "options": [
+          "Perchè te taset?",
+          "[in ˈdue te veː]",
+          "Lü el dòrma?"
+        ]
+      }
     }
   ]
 }

@@ -197,6 +197,12 @@ la sequenza compare in «sit-in milanese». L’altro risultato è un
 [titolo sportivo in olandese](https://archive.org/details/2322407-de-vrij-pakt-ibrahimovic-hoofdrol-af-in-milanese-derby).
 I metadati non documentano uno scambio in dialetto. La ricerca resta aperta.
 
+Estendendo la ricerca audio e video a «meneghino», «dialett milanes»,
+«lingua milanese» e «parlà milanes» è emersa una
+[lettura di Porta interpretata da Annibale Covini Gerolamo](https://archive.org/details/2024-03-15-carlo-porta-fra-condut-el-viag-acg-voce-pulito-001).
+La descrizione identifica l’opera e l’interprete. La lettura di un testo
+letterario non permette di verificare l’uso in conversazione spontanea.
+
 ### Lezioni della prima unità
 
 1. **Leggere oeu e sci** introduce quattro parole e le relative indicazioni
@@ -288,7 +294,20 @@ grafia delle rispettive fonti.
    solo l’articolo segnala il numero. *El voster neud* e *i voster neud*
    sono grafie didattiche, come *la vostra neuda* nella lezione precedente.
 
-Le otto lezioni hanno 10 esercizi ciascuna. Nel percorso compaiono
+9. **Dire chi dorme** confronta due forme della carta 1687_C2 (risposta
+   236699 del punto Milano 261), `mi ˈdɔrmi` e `ly el ˈdɔrmɐ`. Le grafie
+   didattiche *mì dòrmi* e *lü el dòrma* evidenziano la vocale aperta.
+   *Dòrmi* corrisponde qui alla prima persona italiana «dormo».
+10. **Dire che qualcosa non accade mai** riprende la prima variante della
+    carta 650 (236861, `ˈdɔrmi mai̯`) e la carta 651 (237366,
+    `ly el ˈdɔrmɐ mai̯`). In entrambe *mai* segue il verbo ed esprime
+    la negazione senza *minga*.
+
+Il **test finale** riprende tutte e dieci le lezioni in 12 quesiti. Si
+sblocca dopo la decima e richiede almeno 10 risposte corrette al primo
+tentativo. Il conteggio delle lezioni esclude il test.
+
+Le dieci lezioni hanno 10 esercizi ciascuna. Nel percorso compaiono
 sotto il titolo dell’unità. La prima si sblocca dopo il superamento del
 test della prima unità. Le attestazioni AIS sono risposte a stimoli di
 un questionario.
@@ -327,11 +346,11 @@ validata.
 | Contenuto | Incluso | Obiettivo richiesto |
 | --- | ---: | ---: |
 | Voci di riferimento storico | 50 (44 Cherubini, 2 formule da Porta e 4 espressioni da Tessa) | Non sostituiscono il lessico del corso |
-| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 27 | 1.000 |
-| Unità didattiche nel catalogo | 1 completa e 1 parziale | 12 |
-| Lezioni complete nei contenuti pilota | 18 | 120 |
-| Esercizi didattici e quesiti di verifica | 192 (180 di lezione e 12 del test) | 1.500 |
-| Test di unità | 1 | 12 |
+| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 30 | 1.000 |
+| Unità didattiche nel catalogo | 2 complete | 12 |
+| Lezioni complete nei contenuti pilota | 20 | 120 |
+| Esercizi didattici e quesiti di verifica | 224 (200 di lezione e 24 dei test) | 1.500 |
+| Test di unità | 2 | 12 |
 | Schede grammaticali | 1 | 40 |
 | Modi di dire e proverbi | 0 | 100 |
 | Dialoghi | 1 | 50 |
@@ -389,8 +408,7 @@ in questi conteggi. Non copiarli nel catalogo o in produzione.
 
 Il catalogo è `resources/content/milanese/course.json`. Le 12 unità desiderate
 sono elencate nel piano editoriale nei metadati. Il catalogo contiene i
-record didattici delle dieci lezioni dell’unità 1, del relativo test finale e
-delle prime otto lezioni dell’unità 2.
+record delle prime due unità, ciascuna con dieci lezioni e un test finale.
 Ogni record pubblicato deve avere fonte consultata e stato di verifica.
 Le lezioni includono teoria, obiettivo, pronuncia, esempi, vocaboli e
 10–15 esercizi. Il test usa la stessa correzione e ha un’introduzione con
@@ -472,8 +490,8 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 - In Chromium con viewport mobile e database SQLite isolato, verificati
   accesso, percorso, correzione della terza lezione dell’unità 2 e sblocco
   della quarta. Le schermate di prova usano un profilo sintetico.
-- PHPUnit passa con 53 test e 841 asserzioni. Il test delle lezioni pilota usa
-  l’API del corso, verifica lo sblocco sequenziale e completa diciotto lezioni e il test della prima unità, per 192 quesiti.
+- PHPUnit passa con 53 test e 926 asserzioni. Il test delle lezioni pilota usa
+  l’API del corso, verifica lo sblocco sequenziale e completa 20 lezioni e i due test finali, per 224 quesiti.
 - `milanese:verify-course` restituisce il codice 1 previsto per il corso
-  incompleto. La prima unità supera il controllo di struttura. Alla seconda mancano
-  due lezioni e il test finale. Nel corso restano 102 lezioni e 11 test finali.
+  incompleto. Entrambe le unità superano il controllo di struttura.
+  Nel corso restano 100 lezioni e 10 test finali.

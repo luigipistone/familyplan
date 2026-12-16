@@ -220,13 +220,10 @@ class MilaneseLearningTest extends TestCase
         $this->assertCount(44, array_filter($historical, fn ($record) => str_starts_with($record['id'], 'historical.cherubini.')));
         $this->assertSame($counts['vocabulary'] - count($historical), $report['curriculum_counts']['vocabulary']);
         $this->assertFalse($report['ready']);
-        $this->assertSame(19, $counts['lesson']);
-        $this->assertSame(18, $report['curriculum_counts']['lesson']);
-        $this->assertSame(1, $report['curriculum_counts']['unit_test']);
-        $this->assertSame([
-            'L’unità unit.02 deve contenere 10 lezioni complete.',
-            'L’unità unit.02 deve terminare con un solo test finale.',
-        ], $report['integrity']);
+        $this->assertSame(22, $counts['lesson']);
+        $this->assertSame(20, $report['curriculum_counts']['lesson']);
+        $this->assertSame(2, $report['curriculum_counts']['unit_test']);
+        $this->assertSame([], $report['integrity']);
         foreach ($historical as $record) {
             $this->assertNotEmpty($record['body']['source_locator']);
             $this->assertNull($record['body']['audio'] ?? null);
@@ -325,6 +322,19 @@ class MilaneseLearningTest extends TestCase
                 'voster neud', 'i voster neud', 'No, serve l’articolo.', 'voster',
                 'la vostra neuda', 'el voster neud',
             ],
+            'lesson.02.mi-dormi-lu-el-dorma' => [
+                'Chi parla.', 'lui dorme', 'el', ['lü', 'el', 'dòrma'], 'dòrmi',
+                'io dormo', '[ɔ]', 'dorma', 'el dòrma', 'mì dòrmi',
+            ],
+            'lesson.02.negare-con-mai' => [
+                'Dòrmi mai.', 'non dormo mai', 'mai', ['lü', 'el', 'dòrma', 'mai'],
+                'mai', 'lui non dorme mai', 'Una.', 'minga', 'Lui dorme.', 'dormi mai',
+            ],
+            'lesson.02.test-finale' => [
+                'i', 'te', 'un mantell', ['gh’è', 'poc', 'pan'], 'non capisco',
+                'Il motivo del silenzio.', 'nostra', 'i vostri nipoti', 'Mì dòrmi.',
+                ['lü', 'el', 'dòrma'], 'dòrmi mai', '[in ˈdue te veː]',
+            ],
         ];
         $this->getJson(route('milanese.data'))
             ->assertOk()
@@ -337,8 +347,14 @@ class MilaneseLearningTest extends TestCase
         foreach ($lessons as $lessonId => $answers) {
             $session = $this->postJson(route('milanese.start'), ['lesson_id' => $lessonId])
                 ->assertOk()->assertJsonPath('total', count($answers))->assertJsonMissingPath('exercise.answers');
-            if ($lessonId === 'lesson.01.test-finale') {
+            if (str_ends_with($lessonId, '.test-finale')) {
                 $session->assertJsonPath('lesson.unit_test', true)->assertJsonMissingPath('lesson.vocabulary');
+            }
+            if ($lessonId === 'lesson.02.negare-con-mai') {
+                $this->postJson(route('milanese.start'), ['lesson_id' => 'lesson.02.test-finale'])
+                    ->assertForbidden();
+            }
+            if ($lessonId === 'lesson.01.test-finale') {
                 $this->postJson(route('milanese.start'), ['lesson_id' => 'lesson.02.articoli-el-la-i'])
                     ->assertForbidden();
             }
