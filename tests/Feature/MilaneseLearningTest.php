@@ -220,10 +220,13 @@ class MilaneseLearningTest extends TestCase
         $this->assertCount(44, array_filter($historical, fn ($record) => str_starts_with($record['id'], 'historical.cherubini.')));
         $this->assertSame($counts['vocabulary'] - count($historical), $report['curriculum_counts']['vocabulary']);
         $this->assertFalse($report['ready']);
-        $this->assertSame(33, $counts['lesson']);
-        $this->assertSame(30, $report['curriculum_counts']['lesson']);
+        $this->assertSame(35, $counts['lesson']);
+        $this->assertSame(32, $report['curriculum_counts']['lesson']);
         $this->assertSame(3, $report['curriculum_counts']['unit_test']);
-        $this->assertSame([], $report['integrity']);
+        $this->assertSame([
+            'L’unità unit.04 deve contenere 10 lezioni complete.',
+            'L’unità unit.04 deve terminare con un solo test finale.',
+        ], $report['integrity']);
         foreach ($historical as $record) {
             $this->assertNotEmpty($record['body']['source_locator']);
             $this->assertNull($record['body']['audio'] ?? null);
@@ -389,10 +392,20 @@ class MilaneseLearningTest extends TestCase
                 'febrar', ['nuember', 'dicember', 'genar'], 'el dòpu mezdì',
                 'prima delle undici', '00:00', '1 gennaio alle 00:01',
             ],
+            'lesson.04.genitori-e-figli' => [
+                ['pader' => 'padre', 'fioeu' => 'figlio', 'mader' => 'madre'],
+                'el pader', 'a sua madre', 'mè', ['el', 'mè', 'fioeu'],
+                'Una.', 'mader', 'Luca.', 'mio figlio', 'el pader',
+            ],
+            'lesson.04.fratelli-e-sorelle' => [
+                'tò fradell', ['fradell' => 'fradei', 'surela' => 'surei'], 'tua sorella',
+                'i', ['i', 'tò', 'surei'], 'Tua diventa tò.', 'i tò fradei', 'surei',
+                'i tuoi fratelli', 'tua surela',
+            ],
         ];
         $this->getJson(route('milanese.data'))
             ->assertOk()
-            ->assertJsonStructure(['unit_titles' => ['unit.01', 'unit.02', 'unit.03']]);
+            ->assertJsonStructure(['unit_titles' => ['unit.01', 'unit.02', 'unit.03', 'unit.04']]);
 
         foreach (array_slice(array_keys($lessons), 1) as $lockedLesson) {
             $this->postJson(route('milanese.start'), ['lesson_id' => $lockedLesson])->assertForbidden();
@@ -406,6 +419,10 @@ class MilaneseLearningTest extends TestCase
             }
             if ($lessonId === 'lesson.02.test-finale') {
                 $this->postJson(route('milanese.start'), ['lesson_id' => 'lesson.03.uno-e-due'])
+                    ->assertForbidden();
+            }
+            if ($lessonId === 'lesson.03.test-finale') {
+                $this->postJson(route('milanese.start'), ['lesson_id' => 'lesson.04.genitori-e-figli'])
                     ->assertForbidden();
             }
             if ($lessonId === 'lesson.03.prima-fino-dopo') {

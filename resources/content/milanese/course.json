@@ -14119,6 +14119,857 @@
           "1 gennaio alle 00:02"
         ]
       }
+    },
+    {
+      "id": "unit.04",
+      "kind": "unit",
+      "position": 4,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Persone, famiglia e relazioni",
+        "description": "Riconosci le persone di famiglia e descrivi i legami di parentela."
+      }
+    },
+    {
+      "id": "word.pader",
+      "kind": "vocabulary",
+      "position": 124,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "pader",
+        "italian": "padre",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈpaˑder]",
+        "source_locator": "Milano 261, carta 5, risposta 264466.",
+        "usage_note": "Grafia didattica. In el pader, «il padre».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.mader",
+      "kind": "vocabulary",
+      "position": 125,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "mader",
+        "italian": "madre",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈmadɛ̝r]",
+        "source_locator": "Milano 261, carta 8, risposta 246315.",
+        "usage_note": "Grafia didattica. In a sua mader, «a sua madre».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.fioeu",
+      "kind": "vocabulary",
+      "position": 126,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "fioeu",
+        "italian": "figlio",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[fjø]",
+        "source_locator": "Milano 261, carta 9, risposta 246479.",
+        "usage_note": "Grafia didattica. In el mè fioeu, «mio figlio».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.fradell",
+      "kind": "vocabulary",
+      "position": 127,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "fradell",
+        "italian": "fratello",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[fraˈdɛl]",
+        "source_locator": "Milano 261, carta 13, risposta 264644.",
+        "usage_note": "Grafia didattica. In tò fradell, «tuo fratello».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.fradei",
+      "kind": "vocabulary",
+      "position": 128,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "fradei",
+        "italian": "fratelli",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[fraˈdɛi̯]",
+        "source_locator": "Milano 261, carta 13, risposta 264644.",
+        "usage_note": "Grafia didattica. In i tò fradei, «i tuoi fratelli».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.surela",
+      "kind": "vocabulary",
+      "position": 129,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "surela",
+        "italian": "sorella",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[s̠uˈrɛˑlɐ]",
+        "source_locator": "Milano 261, carta 14, risposta 264829.",
+        "usage_note": "Grafia didattica. In tua surela, «tua sorella».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.surei",
+      "kind": "vocabulary",
+      "position": 130,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "surei",
+        "italian": "sorelle",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[s̠uˈrɛˑi̯]",
+        "source_locator": "Milano 261, carta 14, risposta 264829.",
+        "usage_note": "Grafia didattica. In i tò surei, «le tue sorelle».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "lesson.04.genitori-e-figli",
+      "kind": "lesson",
+      "position": 34,
+      "published": true,
+      "parent_id": "unit.04",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Padre, madre e figlio",
+        "objective": "Riconosci i ruoli in una foto di famiglia e indica tuo figlio.",
+        "theory": "In una foto ci sono Marco e suo figlio Luca. Marco è el pader. Se Marco indica Luca, può dire «el mè fioeu». Mè significa «mio». Nella carta 8 di Milano trovi anche a sua mader, parte di una frase su una somiglianza. I gruppi di parole sono in grafia didattica.",
+        "examples": [
+          {
+            "milanese": "el pader",
+            "italian": "il padre"
+          },
+          {
+            "milanese": "a sua mader",
+            "italian": "a sua madre"
+          },
+          {
+            "milanese": "el mè fioeu",
+            "italian": "mio figlio"
+          }
+        ],
+        "pronunciation": "Pader [ˈpaˑder] e mader [ˈmadɛ̝r] hanno l’accento sulla prima sillaba. In fioeu [fjø] il gruppo oeu rappresenta una sola vocale. Pronuncia la parola in una sillaba.",
+        "summary": "Pader e mader indicano i genitori. Con el mè fioeu chi parla indica il proprio figlio.",
+        "vocabulary_ids": [
+          "word.pader",
+          "word.mader",
+          "word.fioeu"
+        ],
+        "exercise_ids": [
+          "lesson.04.genitori-e-figli.01",
+          "lesson.04.genitori-e-figli.02",
+          "lesson.04.genitori-e-figli.03",
+          "lesson.04.genitori-e-figli.04",
+          "lesson.04.genitori-e-figli.05",
+          "lesson.04.genitori-e-figli.06",
+          "lesson.04.genitori-e-figli.07",
+          "lesson.04.genitori-e-figli.08",
+          "lesson.04.genitori-e-figli.09",
+          "lesson.04.genitori-e-figli.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.genitori-e-figli.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.04.genitori-e-figli",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina ciascuna parola al rapporto di parentela.",
+        "answers": [
+          {
+            "pader": "padre",
+            "fioeu": "figlio",
+            "mader": "madre"
+          }
+        ],
+        "explanation": "Pader e mader sono i genitori, fioeu è il figlio.",
+        "vocabulary_ids": [
+          "word.pader",
+          "word.mader",
+          "word.fioeu"
+        ],
+        "pairs": [
+          {
+            "left": "pader"
+          },
+          {
+            "left": "fioeu"
+          },
+          {
+            "left": "mader"
+          }
+        ],
+        "right_options": [
+          "madre",
+          "figlio",
+          "padre"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.genitori-e-figli.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.04.genitori-e-figli",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Nella foto Marco è il papà di Luca. Quale etichetta descrive Marco rispetto a Luca?",
+        "answers": [
+          "el pader"
+        ],
+        "explanation": "Pader significa padre.",
+        "vocabulary_ids": [
+          "word.pader",
+          "word.mader",
+          "word.fioeu"
+        ],
+        "options": [
+          "el mè fioeu",
+          "el pader",
+          "la nostra nonna"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.genitori-e-figli.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.04.genitori-e-figli",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «a sua mader».",
+        "answers": [
+          "a sua madre",
+          "alla sua madre",
+          "a sua mamma",
+          "alla sua mamma"
+        ],
+        "explanation": "La a iniziale fa parte del frammento della carta 8.",
+        "vocabulary_ids": [
+          "word.pader",
+          "word.mader",
+          "word.fioeu"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.genitori-e-figli.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.04.genitori-e-figli",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «el ___ fioeu» per dire «mio figlio».",
+        "answers": [
+          "mè",
+          "me"
+        ],
+        "explanation": "Mè è il possessivo che si riferisce a chi parla.",
+        "vocabulary_ids": [
+          "word.pader",
+          "word.mader",
+          "word.fioeu"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.genitori-e-figli.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.04.genitori-e-figli",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi le parole con cui Marco indica suo figlio.",
+        "answers": [
+          "el mè fioeu"
+        ],
+        "explanation": "L’articolo el precede mè e il nome fioeu.",
+        "vocabulary_ids": [
+          "word.pader",
+          "word.mader",
+          "word.fioeu"
+        ],
+        "tokens": [
+          "fioeu",
+          "el",
+          "mè"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.genitori-e-figli.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.04.genitori-e-figli",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quante sillabe ha fioeu nella risposta milanese?",
+        "answers": [
+          "Una."
+        ],
+        "explanation": "La trascrizione [fjø] ha un solo nucleo vocalico.",
+        "vocabulary_ids": [
+          "word.pader",
+          "word.mader",
+          "word.fioeu"
+        ],
+        "options": [
+          "Una.",
+          "Due.",
+          "Tre."
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.genitori-e-figli.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.04.genitori-e-figli",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi la parola per «madre» senza articolo o possessivo.",
+        "answers": [
+          "mader"
+        ],
+        "explanation": "Mader comincia con m, come madre.",
+        "vocabulary_ids": [
+          "word.pader",
+          "word.mader",
+          "word.fioeu"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.genitori-e-figli.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.04.genitori-e-figli",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Se Marco indica Luca e dice «el mè fioeu», chi è il figlio?",
+        "answers": [
+          "Luca."
+        ],
+        "explanation": "Mè si riferisce a Marco, che sta parlando di Luca.",
+        "vocabulary_ids": [
+          "word.pader",
+          "word.mader",
+          "word.fioeu"
+        ],
+        "options": [
+          "Marco.",
+          "Luca."
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.genitori-e-figli.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.04.genitori-e-figli",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «el mè fioeu».",
+        "answers": [
+          "mio figlio",
+          "il mio figlio"
+        ],
+        "explanation": "In italiano il gruppo si rende normalmente con «mio figlio».",
+        "vocabulary_ids": [
+          "word.pader",
+          "word.mader",
+          "word.fioeu"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.genitori-e-figli.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.04.genitori-e-figli",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi «il padre» in milanese con l’articolo.",
+        "answers": [
+          "el pader"
+        ],
+        "explanation": "La carta 5 riporta [el ˈpaˑder].",
+        "vocabulary_ids": [
+          "word.pader",
+          "word.mader",
+          "word.fioeu"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.fratelli-e-sorelle",
+      "kind": "lesson",
+      "position": 35,
+      "published": true,
+      "parent_id": "unit.04",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Fratelli e sorelle",
+        "objective": "Passa dal singolare al plurale quando parli della famiglia di chi ti ascolta.",
+        "theory": "Per dire «tuo fratello» usa tò fradell. Se ne indichi più di uno, aggiungi i e cambia la fine del nome in fradei. Con «tua sorella» cambia anche il possessivo. Tua surela diventa i tò surei. Seguiamo le risposte milanesi delle carte 13 e 14 in grafia didattica.",
+        "examples": [
+          {
+            "milanese": "tò fradell",
+            "italian": "tuo fratello"
+          },
+          {
+            "milanese": "i tò fradei",
+            "italian": "i tuoi fratelli"
+          },
+          {
+            "milanese": "tua surela",
+            "italian": "tua sorella"
+          },
+          {
+            "milanese": "i tò surei",
+            "italian": "le tue sorelle"
+          }
+        ],
+        "pronunciation": "In fradell [fraˈdɛl] e surela [s̠uˈrɛˑlɐ] la e è aperta. Al plurale, in fradei e surei, passa dalla e aperta alla i senza separarle in due sillabe.",
+        "summary": "I due plurali cominciano con i tò. Il nome distingue fradei da surei.",
+        "vocabulary_ids": [
+          "word.fradell",
+          "word.fradei",
+          "word.surela",
+          "word.surei"
+        ],
+        "exercise_ids": [
+          "lesson.04.fratelli-e-sorelle.01",
+          "lesson.04.fratelli-e-sorelle.02",
+          "lesson.04.fratelli-e-sorelle.03",
+          "lesson.04.fratelli-e-sorelle.04",
+          "lesson.04.fratelli-e-sorelle.05",
+          "lesson.04.fratelli-e-sorelle.06",
+          "lesson.04.fratelli-e-sorelle.07",
+          "lesson.04.fratelli-e-sorelle.08",
+          "lesson.04.fratelli-e-sorelle.09",
+          "lesson.04.fratelli-e-sorelle.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.fratelli-e-sorelle.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.04.fratelli-e-sorelle",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Incontri il fratello di un’amica. Come dici «tuo fratello» rivolgendoti a lei?",
+        "answers": [
+          "tò fradell"
+        ],
+        "explanation": "Fradell indica un solo fratello.",
+        "vocabulary_ids": [
+          "word.fradell",
+          "word.fradei",
+          "word.surela",
+          "word.surei"
+        ],
+        "options": [
+          "i tò fradei",
+          "tua surela",
+          "tò fradell"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.fratelli-e-sorelle.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.04.fratelli-e-sorelle",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina le forme singolari ai plurali della lezione.",
+        "answers": [
+          {
+            "fradell": "fradei",
+            "surela": "surei"
+          }
+        ],
+        "explanation": "In entrambe le coppie il plurale termina in ei.",
+        "vocabulary_ids": [
+          "word.fradell",
+          "word.fradei",
+          "word.surela",
+          "word.surei"
+        ],
+        "pairs": [
+          {
+            "left": "fradell"
+          },
+          {
+            "left": "surela"
+          }
+        ],
+        "right_options": [
+          "surei",
+          "fradei"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.fratelli-e-sorelle.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.04.fratelli-e-sorelle",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «tua surela».",
+        "answers": [
+          "tua sorella",
+          "la tua sorella"
+        ],
+        "explanation": "Il possessivo tua accompagna il nome singolare.",
+        "vocabulary_ids": [
+          "word.fradell",
+          "word.fradei",
+          "word.surela",
+          "word.surei"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.fratelli-e-sorelle.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.04.fratelli-e-sorelle",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «___ tò fradei» con l’articolo plurale.",
+        "answers": [
+          "i"
+        ],
+        "explanation": "I precede il possessivo al plurale.",
+        "vocabulary_ids": [
+          "word.fradell",
+          "word.fradei",
+          "word.surela",
+          "word.surei"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.fratelli-e-sorelle.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.04.fratelli-e-sorelle",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi «le tue sorelle» secondo la carta 14.",
+        "answers": [
+          "i tò surei"
+        ],
+        "explanation": "Anche il plurale femminile comincia con i tò.",
+        "vocabulary_ids": [
+          "word.fradell",
+          "word.fradei",
+          "word.surela",
+          "word.surei"
+        ],
+        "tokens": [
+          "surei",
+          "i",
+          "tò"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.fratelli-e-sorelle.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.04.fratelli-e-sorelle",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale possessivo cambia passando da «tua surela» a «i tò surei»?",
+        "answers": [
+          "Tua diventa tò."
+        ],
+        "explanation": "Nella risposta milanese al plurale compare tò.",
+        "vocabulary_ids": [
+          "word.fradell",
+          "word.fradei",
+          "word.surela",
+          "word.surei"
+        ],
+        "options": [
+          "Tò diventa tua.",
+          "Tua diventa tò.",
+          "Tua rimane tua."
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.fratelli-e-sorelle.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.04.fratelli-e-sorelle",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Volgi «tò fradell» al plurale.",
+        "answers": [
+          "i tò fradei",
+          "i to fradei"
+        ],
+        "explanation": "Aggiungi i e sostituisci fradell con fradei.",
+        "vocabulary_ids": [
+          "word.fradell",
+          "word.fradei",
+          "word.surela",
+          "word.surei"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.fratelli-e-sorelle.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.04.fratelli-e-sorelle",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "In «i tò surei», quale parola ti dice che si parla di sorelle?",
+        "answers": [
+          "surei"
+        ],
+        "explanation": "I tò compare anche davanti a fradei.",
+        "vocabulary_ids": [
+          "word.fradell",
+          "word.fradei",
+          "word.surela",
+          "word.surei"
+        ],
+        "options": [
+          "i",
+          "surei",
+          "tò"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.fratelli-e-sorelle.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.04.fratelli-e-sorelle",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «i tò fradei».",
+        "answers": [
+          "i tuoi fratelli",
+          "tuoi fratelli"
+        ],
+        "explanation": "Il nome fradei è plurale.",
+        "vocabulary_ids": [
+          "word.fradell",
+          "word.fradei",
+          "word.surela",
+          "word.surei"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.fratelli-e-sorelle.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.04.fratelli-e-sorelle",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Ora indichi una sola sorella. Riscrivi «i tò surei» al singolare secondo la lezione.",
+        "answers": [
+          "tua surela",
+          "tua sorella"
+        ],
+        "explanation": "Al singolare la carta 14 riporta [tuɐ s̠uˈrɛˑlɐ].",
+        "vocabulary_ids": [
+          "word.fradell",
+          "word.fradei",
+          "word.surela",
+          "word.surei"
+        ]
+      }
     }
   ]
 }

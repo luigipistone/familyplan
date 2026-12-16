@@ -234,6 +234,11 @@ milanés», «in dialetto meneghino», «Milanese language» e «parlata
 milanese» è riemersa solo la lettura di Porta già citata. La ricerca
 di un dialogo spontaneo verificabile resta aperta.
 
+La ricerca fra audio e video di Internet Archive per «dialetto» o
+«dialettale» associati a Radio Meneghina, Radio MilanInter, Circolo
+Filologico Milanese o Famiglia Meneghina ha restituito zero risultati.
+Questa verifica riguarda soltanto i metadati indicizzati dall’archivio.
+
 ### Lezioni della prima unità
 
 1. **Leggere oeu e sci** introduce quattro parole e le relative indicazioni
@@ -431,6 +436,29 @@ offrono un riscontro scritto. Per le ultime quattro parole si riportano
 gli accenti della sillabazione. Per *noeuf* la grafia didattica deriva
 dalla trascrizione AIS e resta da confrontare con una fonte scritta indipendente.
 
+### Quarta unità — Persone, famiglia e relazioni
+
+La prima lezione si sblocca dopo il test della terza unità. Le due lezioni
+hanno dieci esercizi ciascuna. Le grafie didattiche si basano sul punto
+Milano 261 di *AIS, reloaded*. La foto di famiglia è una situazione
+immaginata per gli esercizi.
+
+1. **Padre, madre e figlio** presenta *el pader* (carta 5, risposta
+   264466, `el ˈpaˑder`) e *a sua mader* (8, 246315, `a s̠ua ˈmadɛ̝r`),
+   frammento di una frase sulla somiglianza. *El mè fioeu* è il gruppo
+   `el mɛ fjø` comune alle due varianti della carta 9 (246479).
+2. **Fratelli e sorelle** confronta *tò fradell* e *i tò fradei* (carta
+   13, 264644, `tɔ fraˈdɛl , i tɔ fraˈdɛi̯`) con *tua surela* e *i tò
+   surei* (14, 264829, `tuɐ s̠uˈrɛˑlɐ , i tɔ s̠uˈrɛˑi̯`).
+
+La voce lombarda [fradell](https://it.wiktionary.org/w/index.php?oldid=2365488)
+conferma il plurale *fradei*. La voce
+[sorella](https://it.wiktionary.org/w/index.php?oldid=4068286) riporta
+la grafia classica *sorella*, la moderna *surela* e il plurale *sorell*.
+La risposta scritta al singolare accetta entrambe le grafie. Per il
+plurale la lezione segue la risposta milanese *surei*. Il questionario
+non permette di stabilire quale plurale prevalga oggi nella conversazione.
+
 ### Consultazione effettiva
 
 È stato consultato il progetto pubblico
@@ -464,10 +492,10 @@ validata.
 | Contenuto | Incluso | Obiettivo richiesto |
 | --- | ---: | ---: |
 | Voci di riferimento storico | 50 (44 Cherubini, 2 formule da Porta e 4 espressioni da Tessa) | Non sostituiscono il lessico del corso |
-| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 73 | 1.000 |
-| Unità didattiche nel catalogo | 3 complete | 12 |
-| Lezioni complete nei contenuti pilota | 30 | 120 |
-| Esercizi didattici e quesiti di verifica | 336 (300 di lezione e 36 dei test) | 1.500 |
+| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 80 | 1.000 |
+| Unità didattiche nel catalogo | 3 complete e 1 parziale | 12 |
+| Lezioni complete nei contenuti pilota | 32 | 120 |
+| Esercizi didattici e quesiti di verifica | 356 (320 di lezione e 36 dei test) | 1.500 |
 | Test di unità | 3 | 12 |
 | Schede grammaticali | 1 | 40 |
 | Modi di dire e proverbi | 0 | 100 |
@@ -526,7 +554,8 @@ in questi conteggi. Non copiarli nel catalogo o in produzione.
 
 Il catalogo è `resources/content/milanese/course.json`. Le 12 unità desiderate
 sono elencate nel piano editoriale nei metadati. Il catalogo contiene i
-record delle prime tre unità, ciascuna con dieci lezioni e un test finale.
+record delle prime tre unità, ciascuna con dieci lezioni e un test finale,
+e le prime due lezioni della quarta unità.
 Ogni record pubblicato deve avere fonte consultata e stato di verifica.
 Le lezioni includono teoria, obiettivo, pronuncia, esempi, vocaboli e
 10–15 esercizi. Il test usa la stessa correzione e ha un’introduzione con
@@ -608,8 +637,9 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 - In Chromium con viewport mobile e database SQLite isolato, verificati
   accesso, percorso, correzione della terza lezione dell’unità 2 e sblocco
   della quarta. Le schermate di prova usano un profilo sintetico.
-- PHPUnit passa con 53 test e 1.221 asserzioni. Il test delle lezioni pilota usa
-  l’API del corso, verifica lo sblocco sequenziale e completa 30 lezioni e i tre test finali, per 336 quesiti.
+- PHPUnit passa con 53 test e 1.275 asserzioni. Il test delle lezioni pilota usa
+  l’API del corso, verifica lo sblocco sequenziale e completa 32 lezioni e i tre test finali, per 356 quesiti.
 - `milanese:verify-course` restituisce il codice 1 previsto per il corso
   incompleto. Le prime tre unità superano il controllo di struttura.
-  Nel corso restano 90 lezioni e 9 test finali.
+  Alla quarta mancano otto lezioni e il test finale.
+  Nel corso restano 88 lezioni e 9 test finali.
