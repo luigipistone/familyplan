@@ -18529,6 +18529,869 @@
           "Quanti ann"
         ]
       }
+    },
+    {
+      "id": "unit.05",
+      "kind": "unit",
+      "position": 5,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Casa, oggetti e abbigliamento",
+        "description": "Riconosci gli ambienti della casa e gli oggetti di uso quotidiano."
+      }
+    },
+    {
+      "id": "word.ca",
+      "kind": "vocabulary",
+      "position": 154,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "cà",
+        "italian": "casa",
+        "category": "casa",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ka]",
+        "source_locator": "Milano 261, carta 395, risposta 156467.",
+        "usage_note": "Grafia didattica. In sü la nostra cà, «sulla nostra casa».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.nostra-cusina",
+      "kind": "vocabulary",
+      "position": 155,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "la nostra cüsina",
+        "italian": "la nostra cucina",
+        "category": "casa",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[la ˈnɔs̠trɐ kyˈz̠inɐ]",
+        "source_locator": "Milano 261, carta 942, risposta 190582.",
+        "usage_note": "Grafia didattica. Qui si parla della stanza in cui si cucina.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.camera-da-lett",
+      "kind": "vocabulary",
+      "position": 156,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "la camera da lètt",
+        "italian": "la camera da letto",
+        "category": "casa",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[la ˈkamerɐ dɐ lɛt]",
+        "source_locator": "Milano 261, carta 874, risposta 181091.",
+        "usage_note": "Grafia didattica. Lètt indica il letto.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.porta",
+      "kind": "vocabulary",
+      "position": 157,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "porta",
+        "italian": "porta",
+        "category": "casa",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈpɔrtɐ]",
+        "source_locator": "Milano 261, carta 880, risposta 178344.",
+        "usage_note": "Grafia didattica. La porta è la prima variante della risposta.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.finestra",
+      "kind": "vocabulary",
+      "position": 158,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "finestra",
+        "italian": "finestra",
+        "category": "casa",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[fiˈnɛs̠trɐ]",
+        "source_locator": "Milano 261, carta 892, risposta 182166.",
+        "usage_note": "Grafia didattica. In la finestra la e è aperta.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.derva",
+      "kind": "vocabulary",
+      "position": 159,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "dèrva",
+        "italian": "apri",
+        "category": "verbo, imperativo",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈdɛrvɐ]",
+        "source_locator": "Milano 261, carta 1626, risposta 186366.",
+        "usage_note": "Grafia didattica. Dèrva la porta si rivolge a una persona.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.dervi",
+      "kind": "vocabulary",
+      "position": 160,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "dervì",
+        "italian": "aprite",
+        "category": "verbo, imperativo",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[derˈviˑ]",
+        "source_locator": "Milano 261, carta 1626, risposta 186568.",
+        "usage_note": "Grafia didattica. In dervì la porta ci si rivolge a più persone.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "lesson.05.casa-e-stanze",
+      "kind": "lesson",
+      "position": 45,
+      "published": true,
+      "parent_id": "unit.05",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "La casa e le stanze",
+        "objective": "Riconosci la casa, la cucina e la camera da letto.",
+        "theory": "Immagina di mostrare la pianta di casa. La nostra cà indica tutta la casa. Per la stanza in cui preparate il pranzo usa la nostra cüsina. La stanza in cui dormi è la camera da lètt. Ricordi mia cüsina, «mia cugina»? Nella grafia didattica le due parole si scrivono allo stesso modo. È la situazione a chiarire se si parla di una persona o di una stanza.",
+        "examples": [
+          {
+            "milanese": "sü la nostra cà",
+            "italian": "sulla nostra casa"
+          },
+          {
+            "milanese": "la nostra cüsina",
+            "italian": "la nostra cucina"
+          },
+          {
+            "milanese": "la camera da lètt",
+            "italian": "la camera da letto"
+          }
+        ],
+        "pronunciation": "Cà [ka] ha una sola sillaba. Per «cucina» la carta 942 riporta [kyˈz̠inɐ], per «cugina» la carta 25 riporta [kyˈz̠ɪnɐ]. In entrambi i casi l’accento cade sulla seconda sillaba. In lètt la e è aperta.",
+        "summary": "Cà indica la casa. Per distinguere la cucina dalla camera da letto cerca cüsina e lètt.",
+        "vocabulary_ids": [
+          "word.ca",
+          "word.nostra-cusina",
+          "word.camera-da-lett",
+          "word.cusina"
+        ],
+        "exercise_ids": [
+          "lesson.05.casa-e-stanze.01",
+          "lesson.05.casa-e-stanze.02",
+          "lesson.05.casa-e-stanze.03",
+          "lesson.05.casa-e-stanze.04",
+          "lesson.05.casa-e-stanze.05",
+          "lesson.05.casa-e-stanze.06",
+          "lesson.05.casa-e-stanze.07",
+          "lesson.05.casa-e-stanze.08",
+          "lesson.05.casa-e-stanze.09",
+          "lesson.05.casa-e-stanze.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.casa-e-stanze.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.05.casa-e-stanze",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale parola indica la casa nel suo insieme?",
+        "answers": [
+          "cà"
+        ],
+        "explanation": "Cà compare nella risposta «sulla nostra casa».",
+        "vocabulary_ids": [
+          "word.ca",
+          "word.nostra-cusina",
+          "word.camera-da-lett",
+          "word.cusina"
+        ],
+        "options": [
+          "lètt",
+          "cà",
+          "camera"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.casa-e-stanze.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.05.casa-e-stanze",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina le espressioni a ciò che indicano sulla pianta di casa.",
+        "answers": [
+          {
+            "la nostra cà": "Tutta la casa",
+            "la nostra cüsina": "La stanza dove cuciniamo",
+            "la camera da lètt": "La stanza dove dormiamo"
+          }
+        ],
+        "explanation": "Cà comprende entrambe le stanze.",
+        "vocabulary_ids": [
+          "word.ca",
+          "word.nostra-cusina",
+          "word.camera-da-lett",
+          "word.cusina"
+        ],
+        "pairs": [
+          {
+            "left": "la nostra cà"
+          },
+          {
+            "left": "la nostra cüsina"
+          },
+          {
+            "left": "la camera da lètt"
+          }
+        ],
+        "right_options": [
+          "La stanza dove dormiamo",
+          "La stanza dove cuciniamo",
+          "Tutta la casa"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.casa-e-stanze.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.05.casa-e-stanze",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «la nostra cüsina» mentre mostri dove preparate il pranzo.",
+        "answers": [
+          "la nostra cucina",
+          "nostra cucina"
+        ],
+        "explanation": "La preparazione del pranzo indica che si parla della stanza.",
+        "vocabulary_ids": [
+          "word.ca",
+          "word.nostra-cusina",
+          "word.camera-da-lett",
+          "word.cusina"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.casa-e-stanze.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.05.casa-e-stanze",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «la camera da ___» con la parola che significa letto.",
+        "answers": [
+          "lètt",
+          "lett"
+        ],
+        "explanation": "Lètt indica il letto.",
+        "vocabulary_ids": [
+          "word.ca",
+          "word.nostra-cusina",
+          "word.camera-da-lett",
+          "word.cusina"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.casa-e-stanze.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.05.casa-e-stanze",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Sfogli l’album di famiglia e dici «mia cüsina». Chi stai indicando?",
+        "answers": [
+          "Mia cugina."
+        ],
+        "explanation": "La carta 25 documenta la parola nel contesto della parentela.",
+        "vocabulary_ids": [
+          "word.ca",
+          "word.nostra-cusina",
+          "word.camera-da-lett",
+          "word.cusina"
+        ],
+        "options": [
+          "Mia sorella.",
+          "Mia zia.",
+          "Mia cugina."
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.casa-e-stanze.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.05.casa-e-stanze",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi «la camera da letto».",
+        "answers": [
+          "la camera da lètt"
+        ],
+        "explanation": "Da collega camera e lètt.",
+        "vocabulary_ids": [
+          "word.ca",
+          "word.nostra-cusina",
+          "word.camera-da-lett",
+          "word.cusina"
+        ],
+        "tokens": [
+          "lètt",
+          "da",
+          "la",
+          "camera"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.casa-e-stanze.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.05.casa-e-stanze",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quante sillabe ha cà?",
+        "answers": [
+          "Una."
+        ],
+        "explanation": "[ka] contiene una sola vocale.",
+        "vocabulary_ids": [
+          "word.ca",
+          "word.nostra-cusina",
+          "word.camera-da-lett",
+          "word.cusina"
+        ],
+        "options": [
+          "Una.",
+          "Due.",
+          "Tre."
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.casa-e-stanze.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.05.casa-e-stanze",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «sü la nostra cà».",
+        "answers": [
+          "sulla nostra casa",
+          "sopra la nostra casa",
+          "sopra casa nostra"
+        ],
+        "explanation": "Sü la corrisponde qui a «sulla».",
+        "vocabulary_ids": [
+          "word.ca",
+          "word.nostra-cusina",
+          "word.camera-da-lett",
+          "word.cusina"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.casa-e-stanze.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.05.casa-e-stanze",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "In quale sillaba di cüsina cade l’accento quando indica la cucina?",
+        "answers": [
+          "Nella seconda."
+        ],
+        "explanation": "La trascrizione [kyˈz̠inɐ] indica l’accento su si.",
+        "vocabulary_ids": [
+          "word.ca",
+          "word.nostra-cusina",
+          "word.camera-da-lett",
+          "word.cusina"
+        ],
+        "options": [
+          "Nella prima.",
+          "Nella seconda.",
+          "Nella terza."
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.casa-e-stanze.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.05.casa-e-stanze",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi «la nostra cucina» in tre parole secondo la lezione.",
+        "answers": [
+          "la nostra cüsina"
+        ],
+        "explanation": "Il possessivo nostra precede il nome della stanza.",
+        "vocabulary_ids": [
+          "word.ca",
+          "word.nostra-cusina",
+          "word.camera-da-lett",
+          "word.cusina"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.apri-la-porta",
+      "kind": "lesson",
+      "position": 46,
+      "published": true,
+      "parent_id": "unit.05",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Apri la porta",
+        "objective": "Distingui la porta dalla finestra e chiedi a una o più persone di aprire la porta.",
+        "theory": "Se chiedi a una persona di aprire la porta, dì «Dèrva la porta!». Se ti rivolgi a più persone, dì «Dervì la porta!». Cambia il verbo e resta uguale ciò che si deve aprire. La finestra è un altro elemento della stanza. Le due richieste sono rese in grafia didattica dalla carta 1626 di Milano.",
+        "examples": [
+          {
+            "milanese": "la finestra",
+            "italian": "la finestra"
+          },
+          {
+            "milanese": "Dèrva la porta!",
+            "italian": "Apri la porta!"
+          },
+          {
+            "milanese": "Dervì la porta!",
+            "italian": "Aprite la porta!"
+          }
+        ],
+        "pronunciation": "In dèrva [ˈdɛrvɐ] la e aperta è accentata. In dervì [derˈviˑ] l’accento si sposta sulla i finale. Porta [ˈpɔrtɐ] ha una o aperta e finestra [fiˈnɛs̠trɐ] una e aperta.",
+        "summary": "Dèrva si rivolge a una persona, dervì a più persone. La porta e la finestra sono i due nomi della lezione.",
+        "vocabulary_ids": [
+          "word.porta",
+          "word.finestra",
+          "word.derva",
+          "word.dervi"
+        ],
+        "exercise_ids": [
+          "lesson.05.apri-la-porta.01",
+          "lesson.05.apri-la-porta.02",
+          "lesson.05.apri-la-porta.03",
+          "lesson.05.apri-la-porta.04",
+          "lesson.05.apri-la-porta.05",
+          "lesson.05.apri-la-porta.06",
+          "lesson.05.apri-la-porta.07",
+          "lesson.05.apri-la-porta.08",
+          "lesson.05.apri-la-porta.09",
+          "lesson.05.apri-la-porta.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.apri-la-porta.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.05.apri-la-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Chiedi solo a Luca di aprire la porta. Cosa dici?",
+        "answers": [
+          "Dèrva la porta!"
+        ],
+        "explanation": "Dèrva corrisponde ad apri.",
+        "vocabulary_ids": [
+          "word.porta",
+          "word.finestra",
+          "word.derva",
+          "word.dervi"
+        ],
+        "options": [
+          "Dervì la porta!",
+          "Dèrva la porta!",
+          "La finestra."
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.apri-la-porta.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.05.apri-la-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «Dervì la porta!».",
+        "answers": [
+          "aprite la porta",
+          "voi aprite la porta"
+        ],
+        "explanation": "La richiesta è rivolta a più persone.",
+        "vocabulary_ids": [
+          "word.porta",
+          "word.finestra",
+          "word.derva",
+          "word.dervi"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.apri-la-porta.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.05.apri-la-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina ogni richiesta alle persone a cui ti rivolgi.",
+        "answers": [
+          {
+            "Dèrva la porta!": "Solo ad Anna",
+            "Dervì la porta!": "Ad Anna e Luca insieme"
+          }
+        ],
+        "explanation": "La forma del verbo distingue un destinatario da più destinatari.",
+        "vocabulary_ids": [
+          "word.porta",
+          "word.finestra",
+          "word.derva",
+          "word.dervi"
+        ],
+        "pairs": [
+          {
+            "left": "Dèrva la porta!"
+          },
+          {
+            "left": "Dervì la porta!"
+          }
+        ],
+        "right_options": [
+          "Ad Anna e Luca insieme",
+          "Solo ad Anna"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.apri-la-porta.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.05.apri-la-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «Dèrva la ___!» per chiedere di aprire la porta.",
+        "answers": [
+          "porta"
+        ],
+        "explanation": "Il nome porta segue la.",
+        "vocabulary_ids": [
+          "word.porta",
+          "word.finestra",
+          "word.derva",
+          "word.dervi"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.apri-la-porta.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.05.apri-la-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale parola ha una e aperta accentata nella seconda sillaba?",
+        "answers": [
+          "finestra"
+        ],
+        "explanation": "La carta 892 riporta [fiˈnɛs̠trɐ].",
+        "vocabulary_ids": [
+          "word.porta",
+          "word.finestra",
+          "word.derva",
+          "word.dervi"
+        ],
+        "options": [
+          "porta",
+          "dervì",
+          "finestra"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.apri-la-porta.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.05.apri-la-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi «Aprite la porta!».",
+        "answers": [
+          "dervì la porta"
+        ],
+        "explanation": "Dervì apre la richiesta rivolta al gruppo.",
+        "vocabulary_ids": [
+          "word.porta",
+          "word.finestra",
+          "word.derva",
+          "word.dervi"
+        ],
+        "tokens": [
+          "porta!",
+          "Dervì",
+          "la"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.apri-la-porta.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.05.apri-la-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi il nome della finestra con il suo articolo nella grafia della lezione.",
+        "answers": [
+          "la finestra"
+        ],
+        "explanation": "La carta 892 presenta articolo e nome.",
+        "vocabulary_ids": [
+          "word.porta",
+          "word.finestra",
+          "word.derva",
+          "word.dervi"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.apri-la-porta.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.05.apri-la-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale parte resta uguale passando da «Apri la porta!» ad «Aprite la porta!»?",
+        "answers": [
+          "la porta"
+        ],
+        "explanation": "Cambia solo la forma del verbo.",
+        "vocabulary_ids": [
+          "word.porta",
+          "word.finestra",
+          "word.derva",
+          "word.dervi"
+        ],
+        "options": [
+          "dèrva",
+          "la porta",
+          "dervì"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.apri-la-porta.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.05.apri-la-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Ora parli a due persone. Completa «___ la porta!».",
+        "answers": [
+          "dervì",
+          "dervi"
+        ],
+        "explanation": "La forma plurale ha l’accento finale.",
+        "vocabulary_ids": [
+          "word.porta",
+          "word.finestra",
+          "word.derva",
+          "word.dervi"
+        ]
+      }
+    },
+    {
+      "id": "lesson.05.apri-la-porta.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.05.apri-la-porta",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi «Apri la porta!» rivolgendoti a una sola persona.",
+        "answers": [
+          "dèrva la porta",
+          "derva la porta"
+        ],
+        "explanation": "La forma singolare è dèrva.",
+        "vocabulary_ids": [
+          "word.porta",
+          "word.finestra",
+          "word.derva",
+          "word.dervi"
+        ]
+      }
     }
   ]
 }

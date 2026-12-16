@@ -262,6 +262,11 @@ La ricerca fra audio e video di Internet Archive con «dialetto» o
 Giambellino e «Milano città» non ha restituito risultati. Il dato riguarda
 i metadati indicizzati. La ricerca di conversazioni spontanee resta aperta.
 
+Su Internet Archive ho cercato audio e video con «Milano», «dialetto»
+o «dialetti» e almeno un termine tra «memorie», «racconti»,
+«testimonianze» e «anziani». La ricerca nei metadati non ha restituito
+risultati. Resta da verificare un esempio di parlato spontaneo milanese.
+
 ### Lezioni della prima unità
 
 1. **Leggere oeu e sci** introduce quattro parole e le relative indicazioni
@@ -532,6 +537,26 @@ La risposta scritta al singolare accetta entrambe le grafie. Per il
 plurale la lezione segue la risposta milanese *surei*. Il questionario
 non permette di stabilire quale plurale prevalga oggi nella conversazione.
 
+### Quinta unità — Casa, oggetti e abbigliamento
+
+La prima lezione si sblocca dopo il test della quarta unità. Le due
+lezioni hanno dieci esercizi ciascuna. Le grafie didattiche derivano
+dalle risposte al questionario di *AIS, reloaded* per Milano 261 e
+restano da confrontare con una fonte scritta indipendente.
+
+1. **La casa e le stanze** usa *sü la nostra cà* (carta 395, risposta
+   156467, `s̠y la ˈnɔs̠trɐ ka`), *la nostra cüsina* (942, 190582,
+   `la ˈnɔs̠trɐ kyˈz̠inɐ`) e *la camera da lètt* (874, 181091,
+   `la ˈkamerɐ dɐ lɛt`). Per «cucina» e «cugina» la grafia didattica
+   coincide, ma le trascrizioni differiscono nella vocale accentata
+   (`i` nella carta 942 e `ɪ` nella 25). Gli esercizi precisano se si
+   parla della casa o della famiglia.
+2. **Apri la porta** riprende la prima variante della carta 880 (178344,
+   `la ˈpɔrtɐ`) e la carta 892 (182166, `la fiˈnɛs̠trɐ`). La carta 1626
+   distingue *Dèrva la porta!* (186366, `ˈdɛrvɐ la ˈpɔrtɐ`) da
+   *Dervì la porta!* (186568, `derˈviˑ la ˈpɔrtɐ`). Gli esercizi
+   indicano a quante persone è rivolta la richiesta.
+
 ### Consultazione effettiva
 
 È stato consultato il progetto pubblico
@@ -565,10 +590,10 @@ validata.
 | Contenuto | Incluso | Obiettivo richiesto |
 | --- | ---: | ---: |
 | Voci di riferimento storico | 50 (44 Cherubini, 2 formule da Porta e 4 espressioni da Tessa) | Non sostituiscono il lessico del corso |
-| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 103 | 1.000 |
-| Unità didattiche nel catalogo | 4 complete | 12 |
-| Lezioni complete nei contenuti pilota | 40 | 120 |
-| Esercizi didattici e quesiti di verifica | 448 (400 di lezione e 48 dei test) | 1.500 |
+| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 110 | 1.000 |
+| Unità didattiche nel catalogo | 4 complete e 1 parziale | 12 |
+| Lezioni complete nei contenuti pilota | 42 | 120 |
+| Esercizi didattici e quesiti di verifica | 468 (420 di lezione e 48 dei test) | 1.500 |
 | Test di unità | 4 | 12 |
 | Schede grammaticali | 1 | 40 |
 | Modi di dire e proverbi | 0 | 100 |
@@ -627,7 +652,8 @@ in questi conteggi. Non copiarli nel catalogo o in produzione.
 
 Il catalogo è `resources/content/milanese/course.json`. Le 12 unità desiderate
 sono elencate nel piano editoriale nei metadati. Il catalogo contiene i
-record delle prime quattro unità, ciascuna con dieci lezioni e un test finale.
+record delle prime quattro unità, ciascuna con dieci lezioni e un test finale,
+e le prime due lezioni della quinta unità.
 Ogni record pubblicato deve avere fonte consultata e stato di verifica.
 Le lezioni includono teoria, obiettivo, pronuncia, esempi, vocaboli e
 10–15 esercizi. Il test usa la stessa correzione e ha un’introduzione con
@@ -709,8 +735,9 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 - In Chromium con viewport mobile e database SQLite isolato, verificati
   accesso, percorso, correzione della terza lezione dell’unità 2 e sblocco
   della quarta. Le schermate di prova usano un profilo sintetico.
-- PHPUnit passa con 53 test e 1.516 asserzioni. Il test delle lezioni pilota usa
-  l’API del corso, verifica lo sblocco sequenziale e completa 40 lezioni e i quattro test finali, per 448 quesiti.
+- PHPUnit passa con 53 test e 1.570 asserzioni. Il test delle lezioni pilota usa
+  l’API del corso, verifica lo sblocco sequenziale e completa 42 lezioni e i quattro test finali, per 468 quesiti.
 - `milanese:verify-course` restituisce il codice 1 previsto per il corso
   incompleto. Le prime quattro unità superano il controllo di struttura.
-  Nel corso restano 80 lezioni e 8 test finali.
+  Alla quinta mancano otto lezioni e il test finale.
+  Nel corso restano 78 lezioni e 8 test finali.
