@@ -42,6 +42,7 @@ fixture() {
     printf 'photo' > "$app/storage/app/public/photo.jpg"
     ln -s ../storage/app/public "$app/public/storage"
     printf 'stale' > "$app/app/Old.php"
+    touch "$release/config/milanese.php"
     printf 'new' > "$release/app/New.php"
     printf 'stale-asset' > "$app/public/build/old.js"
     tar -czf "$test_root/$1/release.tar.gz" -C "$release" .
@@ -81,6 +82,7 @@ test "$(cat "$app/.env")" == existing-key
 test "$(cat "$app/config.local.php")" == existing-config
 test "$(cat "$app/public/media/sound.mp3")" == audio
 test "$(cat "$app/storage/app/public/photo.jpg")" == photo
+grep -q 'artisan milanese:import' "$app/commands.log"
 grep -q 'artisan familyplan:prune-automatic-backups' "$app/commands.log"
 test ! -e "$HOME/familyplan-deploy-backups/20200101T000001Z-1"
 test ! -e "$HOME/familyplan-deploy-backups/20200101T000002Z-1"
@@ -97,6 +99,9 @@ rg_backup=$(find "$HOME/familyplan-deploy-backups" -name code-and-config.tar.gz 
 test -n "$rg_backup" && test "$(stat -c %a "$rg_backup")" == 600
 tar -tzf "$rg_backup" | grep -q '^./.env$'
 
+grep -q 'artisan milanese:verify-course' "$app/commands.log"
+grep -q 'artisan milanese:grant-owner' "$app/commands.log"
+
 fixture backup-failure
 if FAIL_BACKUP=1 bash "$script" "$app" "$test_root/bin/php" "$archive" deploy; then exit 1; fi
 test -f "$app/app/Old.php" && test ! -e "$app/app/New.php"
@@ -108,4 +113,9 @@ if FAIL_MIGRATION=1 bash "$script" "$app" "$test_root/bin/php" "$archive" deploy
 test -f "$app/storage/framework/down"
 ! grep -q 'artisan up' "$app/commands.log"
 test -f "$HOME/familyplan-deploy-backups/20200101T000003Z-1/data.zip"
+fixture existing-course
+touch "$app/config/milanese.php"
+bash "$script" "$app" "$test_root/bin/php" "$archive" deploy
+if grep -q 'artisan milanese:grant-owner' "$app/commands.log"; then exit 1; fi
+
 echo 'Deploy integration checks passed.'

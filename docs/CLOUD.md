@@ -27,6 +27,14 @@ educativi e attività da fare con un adulto. Scena same-origin isolata dagli sti
 dell’app, Three.js self-hosted e progressi locali per utente/browser. Nessuna
 migration, input libero o chiamata a un modello AI. Vedere [MILO.md](MILO.md).
 
+## Corso milanese
+
+Il percorso in `/impara-milanese` comprende 120 lezioni e 12 test.
+Al primo deploy su Plesk, dopo la riapertura del sito e la verifica
+del catalogo, il comando `milanese:grant-owner` abilita il solo profilo
+Luigi. I deploy successivi rispettano eventuali revoche.
+Per fonti, limiti linguistici e controlli consultare [MILANESE.md](MILANESE.md).
+
 ## Ambiente Codex Cloud
 
 1. Collegare luigipistone/familyplan nell'ambiente Codex Cloud.

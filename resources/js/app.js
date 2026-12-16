@@ -13,6 +13,7 @@ const ProfileFields = defineAsyncComponent(() => import('./components/ProfileFie
 const ReminderFields = defineAsyncComponent(() => import('./components/ReminderFields.vue'));
 const SettingsFields = defineAsyncComponent(() => import('./components/SettingsFields.vue'));
 const ShoppingBuilder = defineAsyncComponent(() => import('./components/ShoppingBuilder.vue'));
+const MilaneseCourse = defineAsyncComponent(() => import('./components/MilaneseCourse.vue'));
 const UserFields = defineAsyncComponent(() => import('./components/UserFields.vue'));
 const PrintCostManager = defineAsyncComponent(() => import('./components/PrintCostManager.vue'));
 
@@ -151,6 +152,10 @@ function mountVueComponent(element, component, props = {}) {
 }
 
 function mountVueApps() {
+  document.querySelectorAll('[data-vue-milanese]').forEach(element => {
+    if (element.dataset.vueMounted === '1') return;
+    mountVueComponent(element, MilaneseCourse, { baseUrl: element.dataset.baseUrl });
+  });
   document.querySelectorAll('[data-vue-dashboard-summary]').forEach((element) => {
     if (element.dataset.vueMounted === '1') return;
     const payload = {
