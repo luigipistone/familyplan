@@ -251,6 +251,12 @@ a «meneghino», «dialetto» o «dialetti». Ho cercato anche «dialetto» o
 Milano» o «Milano città». Nessuna delle due ricerche ha restituito
 risultati nei metadati indicizzati.
 
+Una ricerca di interviste o conversazioni su Internet Archive con i nomi
+di Nanni Svampa, Roberto Brivio, Enzo Jannacci e Franca Valeri ha restituito
+[Grateful Dead Psychedelic Experience](https://archive.org/details/grateful-dead-psychedelic-experience-07-02-2025).
+La scheda menziona Jannacci in un profilo biografico che elenca libri e
+interviste. Non identifica uno scambio spontaneo in milanese.
+
 ### Lezioni della prima unità
 
 1. **Leggere oeu e sci** introduce quattro parole e le relative indicazioni
@@ -450,7 +456,7 @@ dalla trascrizione AIS e resta da confrontare con una fonte scritta indipendente
 
 ### Quarta unità — Persone, famiglia e relazioni
 
-La prima lezione si sblocca dopo il test della terza unità. Le sei lezioni
+La prima lezione si sblocca dopo il test della terza unità. Le otto lezioni
 hanno dieci esercizi ciascuna. Le grafie didattiche si basano sul punto
 Milano 261 di *AIS, reloaded*. La foto di famiglia è una situazione
 immaginata per gli esercizi.
@@ -481,8 +487,20 @@ immaginata per gli esercizi.
    250326, `el s̠puz̠ɐˈlis̠i`), *el mè marì* «mio marito» (72, 243178,
    `el mɛ maˈri`) e *la sua mié* «sua moglie» (73, 243340,
    `la ˈs̠uɐ miˈe̞`). La situazione dell’album di nozze è inventata.
-   Le grafie delle lezioni 5 e 6 restano da confrontare con una fonte
-   scritta indipendente.
+7. **Cognati e cognate** confronta *el sò cügnà* (carta 27, risposta
+   267032, `el s̠ɔ kyˈɲaː`) con *i sò cügnà* (28, 267212, `i s̠ɔ kyˈɲaː`).
+   Le risposte per *la sua cügnada* (29, 267405, `la ˈs̠ua kyˈɲaˑdɐ`) e
+   *i sò cugnad* (30, 267586, `i s̠ɔ kuˈɲaːd`) differiscono anche nella
+   prima vocale del nome. La lezione conserva la differenza tra ü e u
+   senza generalizzarla ad altri plurali.
+8. **Suoceri, genero e nuora** usa *el sòcero* (carta 31, 267763,
+   `el ˈs̠ɔtʃero`), *la sòcera* (32, 267943, `la ˈs̠ɔtʃerɐ`), *el gèner*
+   (33, 268134, `el ˈdʒɛnɛr`) e *la noeura* (34, 268301, `la ˈnøːra`).
+   Gli esercizi riprendono Giulia e Carlo dalla lezione 6 per descrivere
+   lo stesso legame da due punti di vista.
+
+Le grafie didattiche delle lezioni 5–8 restano da confrontare con una
+fonte scritta indipendente.
 
 La voce lombarda [fradell](https://it.wiktionary.org/w/index.php?oldid=2365488)
 conferma il plurale *fradei*. La voce
@@ -525,10 +543,10 @@ validata.
 | Contenuto | Incluso | Obiettivo richiesto |
 | --- | ---: | ---: |
 | Voci di riferimento storico | 50 (44 Cherubini, 2 formule da Porta e 4 espressioni da Tessa) | Non sostituiscono il lessico del corso |
-| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 91 | 1.000 |
+| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 98 | 1.000 |
 | Unità didattiche nel catalogo | 3 complete e 1 parziale | 12 |
-| Lezioni complete nei contenuti pilota | 36 | 120 |
-| Esercizi didattici e quesiti di verifica | 396 (360 di lezione e 36 dei test) | 1.500 |
+| Lezioni complete nei contenuti pilota | 38 | 120 |
+| Esercizi didattici e quesiti di verifica | 416 (380 di lezione e 36 dei test) | 1.500 |
 | Test di unità | 3 | 12 |
 | Schede grammaticali | 1 | 40 |
 | Modi di dire e proverbi | 0 | 100 |
@@ -588,7 +606,7 @@ in questi conteggi. Non copiarli nel catalogo o in produzione.
 Il catalogo è `resources/content/milanese/course.json`. Le 12 unità desiderate
 sono elencate nel piano editoriale nei metadati. Il catalogo contiene i
 record delle prime tre unità, ciascuna con dieci lezioni e un test finale,
-e le prime sei lezioni della quarta unità.
+e le prime otto lezioni della quarta unità.
 Ogni record pubblicato deve avere fonte consultata e stato di verifica.
 Le lezioni includono teoria, obiettivo, pronuncia, esempi, vocaboli e
 10–15 esercizi. Il test usa la stessa correzione e ha un’introduzione con
@@ -670,9 +688,9 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 - In Chromium con viewport mobile e database SQLite isolato, verificati
   accesso, percorso, correzione della terza lezione dell’unità 2 e sblocco
   della quarta. Le schermate di prova usano un profilo sintetico.
-- PHPUnit passa con 53 test e 1.379 asserzioni. Il test delle lezioni pilota usa
-  l’API del corso, verifica lo sblocco sequenziale e completa 36 lezioni e i tre test finali, per 396 quesiti.
+- PHPUnit passa con 53 test e 1.431 asserzioni. Il test delle lezioni pilota usa
+  l’API del corso, verifica lo sblocco sequenziale e completa 38 lezioni e i tre test finali, per 416 quesiti.
 - `milanese:verify-course` restituisce il codice 1 previsto per il corso
   incompleto. Le prime tre unità superano il controllo di struttura.
-  Alla quarta mancano quattro lezioni e il test finale.
-  Nel corso restano 84 lezioni e 9 test finali.
+  Alla quarta mancano due lezioni e il test finale.
+  Nel corso restano 82 lezioni e 9 test finali.

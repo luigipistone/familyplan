@@ -16545,6 +16545,851 @@
           "word.mie"
         ]
       }
+    },
+    {
+      "id": "word.cugna",
+      "kind": "vocabulary",
+      "position": 142,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "cügnà",
+        "italian": "cognato, cognati",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[kyˈɲaː]",
+        "source_locator": "Milano 261, carta 27, risposta 267032 e carta 28, risposta 267212.",
+        "usage_note": "Grafia didattica. In el sò cügnà e i sò cügnà cambia solo l’articolo.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.cugnada",
+      "kind": "vocabulary",
+      "position": 143,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "cügnada",
+        "italian": "cognata",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[kyˈɲaˑdɐ]",
+        "source_locator": "Milano 261, carta 29, risposta 267405.",
+        "usage_note": "Grafia didattica. In la sua cügnada, «sua cognata».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.cugnad",
+      "kind": "vocabulary",
+      "position": 144,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "cugnad",
+        "italian": "cognate",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[kuˈɲaːd]",
+        "source_locator": "Milano 261, carta 30, risposta 267586.",
+        "usage_note": "Grafia didattica. In i sò cugnad, «le sue cognate». La prima vocale qui è u.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.socero",
+      "kind": "vocabulary",
+      "position": 145,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "sòcero",
+        "italian": "suocero",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈs̠ɔtʃero]",
+        "source_locator": "Milano 261, carta 31, risposta 267763.",
+        "usage_note": "Grafia didattica. Il padre del coniuge.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.socera",
+      "kind": "vocabulary",
+      "position": 146,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "sòcera",
+        "italian": "suocera",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈs̠ɔtʃerɐ]",
+        "source_locator": "Milano 261, carta 32, risposta 267943.",
+        "usage_note": "Grafia didattica. La madre del coniuge.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.gener",
+      "kind": "vocabulary",
+      "position": 147,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "gèner",
+        "italian": "genero",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈdʒɛnɛr]",
+        "source_locator": "Milano 261, carta 33, risposta 268134.",
+        "usage_note": "Grafia didattica. Nella scena della lezione è il marito della figlia.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.noeura",
+      "kind": "vocabulary",
+      "position": 148,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "noeura",
+        "italian": "nuora",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈnøːra]",
+        "source_locator": "Milano 261, carta 34, risposta 268301.",
+        "usage_note": "Grafia didattica. Nella scena della lezione è la moglie del figlio.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "lesson.04.cognati-e-cognate",
+      "kind": "lesson",
+      "position": 40,
+      "published": true,
+      "parent_id": "unit.04",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Cognati e cognate",
+        "objective": "Indica i fratelli e le sorelle del coniuge e distingui singolare e plurale.",
+        "theory": "Carlo è sposato con Giulia. Il fratello di Giulia è il cognato di Carlo. Per indicarlo puoi dire «el sò cügnà». Se i fratelli sono due, basta cambiare el in i. Con le sorelle di Giulia cambia anche il nome. Confronta la sua cügnada e i sò cugnad. Le grafie didattiche seguono le carte milanesi 27–30.",
+        "examples": [
+          {
+            "milanese": "el sò cügnà",
+            "italian": "il suo cognato"
+          },
+          {
+            "milanese": "i sò cügnà",
+            "italian": "i suoi cognati"
+          },
+          {
+            "milanese": "la sua cügnada",
+            "italian": "la sua cognata"
+          },
+          {
+            "milanese": "i sò cugnad",
+            "italian": "le sue cognate"
+          }
+        ],
+        "pronunciation": "In cügnà [kyˈɲaː] la a finale è lunga e accentata. La carta 29 ha [y] in cügnada, la carta 30 ha [u] in cugnad. Per passare dalla ü alla u mantieni le labbra arrotondate e sposta la lingua indietro.",
+        "summary": "El e i distinguono il numero in el sò cügnà e i sò cügnà. Nelle risposte al femminile riconosci cügnada e cugnad.",
+        "vocabulary_ids": [
+          "word.cugna",
+          "word.cugnada",
+          "word.cugnad"
+        ],
+        "exercise_ids": [
+          "lesson.04.cognati-e-cognate.01",
+          "lesson.04.cognati-e-cognate.02",
+          "lesson.04.cognati-e-cognate.03",
+          "lesson.04.cognati-e-cognate.04",
+          "lesson.04.cognati-e-cognate.05",
+          "lesson.04.cognati-e-cognate.06",
+          "lesson.04.cognati-e-cognate.07",
+          "lesson.04.cognati-e-cognate.08",
+          "lesson.04.cognati-e-cognate.09",
+          "lesson.04.cognati-e-cognate.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.cognati-e-cognate.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.04.cognati-e-cognate",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Carlo presenta il fratello di sua moglie. Come lo indichi parlando di Carlo?",
+        "answers": [
+          "el sò cügnà"
+        ],
+        "explanation": "Il fratello della moglie è il cognato.",
+        "vocabulary_ids": [
+          "word.cugna",
+          "word.cugnada",
+          "word.cugnad"
+        ],
+        "options": [
+          "la sua cügnada",
+          "el sò cügnà",
+          "i sò cügnà"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.cognati-e-cognate.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.04.cognati-e-cognate",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina il singolare al plurale delle carte milanesi.",
+        "answers": [
+          {
+            "el sò cügnà": "i sò cügnà",
+            "la sua cügnada": "i sò cugnad"
+          }
+        ],
+        "explanation": "Al maschile cambia solo l’articolo. Al femminile cambiano tutte e tre le parole.",
+        "vocabulary_ids": [
+          "word.cugna",
+          "word.cugnada",
+          "word.cugnad"
+        ],
+        "pairs": [
+          {
+            "left": "el sò cügnà"
+          },
+          {
+            "left": "la sua cügnada"
+          }
+        ],
+        "right_options": [
+          "i sò cugnad",
+          "i sò cügnà"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.cognati-e-cognate.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.04.cognati-e-cognate",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «la sua cügnada» riferendoti a Carlo.",
+        "answers": [
+          "sua cognata",
+          "la sua cognata"
+        ],
+        "explanation": "È la forma femminile singolare.",
+        "vocabulary_ids": [
+          "word.cugna",
+          "word.cugnada",
+          "word.cugnad"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.cognati-e-cognate.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.04.cognati-e-cognate",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «___ sò cügnà» per indicare più cognati.",
+        "answers": [
+          "i"
+        ],
+        "explanation": "Al plurale si usa i.",
+        "vocabulary_ids": [
+          "word.cugna",
+          "word.cugnada",
+          "word.cugnad"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.cognati-e-cognate.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.04.cognati-e-cognate",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale forma inizia con il suono [ku] nella carta 30?",
+        "answers": [
+          "cugnad"
+        ],
+        "explanation": "La trascrizione del plurale femminile comincia con [ku].",
+        "vocabulary_ids": [
+          "word.cugna",
+          "word.cugnada",
+          "word.cugnad"
+        ],
+        "options": [
+          "cügnada",
+          "cügnà",
+          "cugnad"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.cognati-e-cognate.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.04.cognati-e-cognate",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi «le sue cognate».",
+        "answers": [
+          "i sò cugnad"
+        ],
+        "explanation": "I precede sò e il nome cugnad.",
+        "vocabulary_ids": [
+          "word.cugna",
+          "word.cugnada",
+          "word.cugnad"
+        ],
+        "tokens": [
+          "cugnad",
+          "i",
+          "sò"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.cognati-e-cognate.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.04.cognati-e-cognate",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale parola distingue «el sò cügnà» da «i sò cügnà»?",
+        "answers": [
+          "L’articolo."
+        ],
+        "explanation": "Il nome e il possessivo rimangono identici.",
+        "vocabulary_ids": [
+          "word.cugna",
+          "word.cugnada",
+          "word.cugnad"
+        ],
+        "options": [
+          "L’articolo.",
+          "Il nome.",
+          "Il possessivo."
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.cognati-e-cognate.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.04.cognati-e-cognate",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi «i suoi cognati» usando il modello della lezione.",
+        "answers": [
+          "i sò cügnà",
+          "i so cügnà",
+          "i sò cügna",
+          "i so cügna"
+        ],
+        "explanation": "I segnala il plurale di cügnà.",
+        "vocabulary_ids": [
+          "word.cugna",
+          "word.cugnada",
+          "word.cugnad"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.cognati-e-cognate.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.04.cognati-e-cognate",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Giulia ha due sorelle. Chi sono per Carlo, suo marito?",
+        "answers": [
+          "i sò cugnad"
+        ],
+        "explanation": "Le sorelle di Giulia sono le cognate di Carlo.",
+        "vocabulary_ids": [
+          "word.cugna",
+          "word.cugnada",
+          "word.cugnad"
+        ],
+        "options": [
+          "i sò cügnà",
+          "i sò cugnad",
+          "la sua cügnada"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.cognati-e-cognate.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.04.cognati-e-cognate",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Riscrivi «i sò cugnad» al singolare femminile secondo la carta 29.",
+        "answers": [
+          "la sua cügnada"
+        ],
+        "explanation": "Al singolare tornano la, sua e la forma cügnada con ü.",
+        "vocabulary_ids": [
+          "word.cugna",
+          "word.cugnada",
+          "word.cugnad"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.suoceri-genero-nuora",
+      "kind": "lesson",
+      "position": 41,
+      "published": true,
+      "parent_id": "unit.04",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Suoceri, genero e nuora",
+        "objective": "Descrivi lo stesso legame dal punto di vista dei genitori e dei coniugi.",
+        "theory": "Giulia e Carlo sono sposati. Per Carlo il padre di Giulia è el sòcero e la madre di Giulia è la sòcera. Cambia punto di vista. Per i genitori di Giulia, Carlo è el gèner. Per i genitori di Carlo, Giulia è la noeura. Le quattro espressioni seguono in grafia didattica le carte milanesi 31–34.",
+        "examples": [
+          {
+            "milanese": "el sòcero",
+            "italian": "il suocero"
+          },
+          {
+            "milanese": "la sòcera",
+            "italian": "la suocera"
+          },
+          {
+            "milanese": "el gèner",
+            "italian": "il genero"
+          },
+          {
+            "milanese": "la noeura",
+            "italian": "la nuora"
+          }
+        ],
+        "pronunciation": "Sòcero e sòcera iniziano con una o aperta accentata. In gèner [ˈdʒɛnɛr] la g suona come in «gente». In noeura [ˈnøːra] oeu rappresenta una sola vocale lunga.",
+        "summary": "Per riconoscere il legame, chiediti chi parla. Il padre di Giulia è el sòcero per Carlo. Carlo è el gèner per lui.",
+        "vocabulary_ids": [
+          "word.socero",
+          "word.socera",
+          "word.gener",
+          "word.noeura"
+        ],
+        "exercise_ids": [
+          "lesson.04.suoceri-genero-nuora.01",
+          "lesson.04.suoceri-genero-nuora.02",
+          "lesson.04.suoceri-genero-nuora.03",
+          "lesson.04.suoceri-genero-nuora.04",
+          "lesson.04.suoceri-genero-nuora.05",
+          "lesson.04.suoceri-genero-nuora.06",
+          "lesson.04.suoceri-genero-nuora.07",
+          "lesson.04.suoceri-genero-nuora.08",
+          "lesson.04.suoceri-genero-nuora.09",
+          "lesson.04.suoceri-genero-nuora.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.suoceri-genero-nuora.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.04.suoceri-genero-nuora",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Carlo indica il padre di sua moglie Giulia. Quale gruppo lo descrive?",
+        "answers": [
+          "el sòcero"
+        ],
+        "explanation": "Il padre della moglie è il suocero.",
+        "vocabulary_ids": [
+          "word.socero",
+          "word.socera",
+          "word.gener",
+          "word.noeura"
+        ],
+        "options": [
+          "el gèner",
+          "el sòcero",
+          "la sòcera"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.suoceri-genero-nuora.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.04.suoceri-genero-nuora",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Il padre di Giulia indica Carlo, il marito di sua figlia. Chi è Carlo per lui?",
+        "answers": [
+          "el gèner"
+        ],
+        "explanation": "Cambiando punto di vista si passa dal suocero al genero.",
+        "vocabulary_ids": [
+          "word.socero",
+          "word.socera",
+          "word.gener",
+          "word.noeura"
+        ],
+        "options": [
+          "el gèner",
+          "el sòcero",
+          "la noeura"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.suoceri-genero-nuora.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.04.suoceri-genero-nuora",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina i termini alle persone nella famiglia di Carlo.",
+        "answers": [
+          {
+            "la sòcera": "La madre di sua moglie",
+            "el sòcero": "Il padre di sua moglie",
+            "la noeura": "La moglie di suo figlio"
+          }
+        ],
+        "explanation": "I primi due termini indicano i genitori della moglie. La nuora è la moglie del figlio.",
+        "vocabulary_ids": [
+          "word.socero",
+          "word.socera",
+          "word.gener",
+          "word.noeura"
+        ],
+        "pairs": [
+          {
+            "left": "la sòcera"
+          },
+          {
+            "left": "el sòcero"
+          },
+          {
+            "left": "la noeura"
+          }
+        ],
+        "right_options": [
+          "La moglie di suo figlio",
+          "Il padre di sua moglie",
+          "La madre di sua moglie"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.suoceri-genero-nuora.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.04.suoceri-genero-nuora",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «la noeura».",
+        "answers": [
+          "la nuora",
+          "nuora"
+        ],
+        "explanation": "La carta 34 corrisponde a «la nuora».",
+        "vocabulary_ids": [
+          "word.socero",
+          "word.socera",
+          "word.gener",
+          "word.noeura"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.suoceri-genero-nuora.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.04.suoceri-genero-nuora",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «___ gèner» con l’articolo della carta 33.",
+        "answers": [
+          "el"
+        ],
+        "explanation": "Il gruppo completo è el gèner.",
+        "vocabulary_ids": [
+          "word.socero",
+          "word.socera",
+          "word.gener",
+          "word.noeura"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.suoceri-genero-nuora.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.04.suoceri-genero-nuora",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale parola contiene una vocale lunga scritta con tre lettere?",
+        "answers": [
+          "noeura"
+        ],
+        "explanation": "Oeu corrisponde a [øː] in questa parola.",
+        "vocabulary_ids": [
+          "word.socero",
+          "word.socera",
+          "word.gener",
+          "word.noeura"
+        ],
+        "options": [
+          "sòcera",
+          "noeura",
+          "gèner"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.suoceri-genero-nuora.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.04.suoceri-genero-nuora",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi «la suocera» nella grafia della lezione.",
+        "answers": [
+          "la sòcera",
+          "la socera"
+        ],
+        "explanation": "La forma femminile termina in a.",
+        "vocabulary_ids": [
+          "word.socero",
+          "word.socera",
+          "word.gener",
+          "word.noeura"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.suoceri-genero-nuora.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.04.suoceri-genero-nuora",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Per la madre di Carlo, chi è Giulia, la moglie di Carlo?",
+        "answers": [
+          "la noeura"
+        ],
+        "explanation": "Giulia è la moglie di suo figlio.",
+        "vocabulary_ids": [
+          "word.socero",
+          "word.socera",
+          "word.gener",
+          "word.noeura"
+        ],
+        "options": [
+          "la sòcera",
+          "el gèner",
+          "la noeura"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.suoceri-genero-nuora.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.04.suoceri-genero-nuora",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «el gèner».",
+        "answers": [
+          "il genero",
+          "genero"
+        ],
+        "explanation": "È il rapporto fra Carlo e i genitori di Giulia visto dai genitori.",
+        "vocabulary_ids": [
+          "word.socero",
+          "word.socera",
+          "word.gener",
+          "word.noeura"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.suoceri-genero-nuora.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.04.suoceri-genero-nuora",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi il nome milanese della nuora senza articolo.",
+        "answers": [
+          "noeura"
+        ],
+        "explanation": "La grafia didattica usa oeu tra n e r.",
+        "vocabulary_ids": [
+          "word.socero",
+          "word.socera",
+          "word.gener",
+          "word.noeura"
+        ]
+      }
     }
   ]
 }
