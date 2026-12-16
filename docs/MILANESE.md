@@ -217,6 +217,11 @@ e [La Non-Scuola](https://archive.org/details/20080201incontrolanonscuola_202002
 Le due schede DamsLab riportano lo stesso brano descrittivo sul dialetto.
 Nessuna delle due identifica un passaggio di conversazione spontanea in milanese.
 
+Una ricerca tra audio e video di Internet Archive per «Milano» insieme ad
+almeno una delle espressioni «storia orale», «memoria orale» o «intervista
+in dialetto» ha restituito zero risultati. La ricerca di conversazioni
+spontanee resta aperta.
+
 ### Lezioni della prima unità
 
 1. **Leggere oeu e sci** introduce quattro parole e le relative indicazioni
@@ -329,7 +334,7 @@ un questionario.
 
 ### Terza unità — Numeri, giorni, mesi e orari
 
-La prima lezione si sblocca dopo il test della seconda unità. Le quattro
+La prima lezione si sblocca dopo il test della seconda unità. Le sei
 lezioni hanno dieci esercizi e usano grafie didattiche ricavate dalle
 risposte del punto Milano 261 di *AIS, reloaded*.
 
@@ -352,6 +357,22 @@ risposte del punto Milano 261 di *AIS, reloaded*.
    e usa la carta 288 per *noeuf* (252472, `nø̞ːf̬`) e *dés* (252678, `deːs̠`).
    La carta 1265 (103280, `vɔt di fa`) documenta «otto giorni fa»,
    reso nella lezione come *vòtt dì fa*.
+5. **Ieri, oggi e domani** ordina *ier* (carta 349, risposta 264104,
+   `iˈeːr`), *incoeu* (346, 263741, `iŋˈkœ̝ː`) e *dumàn* (347, 263924,
+   `duˈmã̝ː`). Le date negli esercizi sono esempi originali.
+6. **I giorni della settimana** segue le carte 329–335 in ordine.
+   Le risposte sono 261336 (`lyne̝ˈdiˑ`), 261514 (`marteˈdi`),
+   261697 (`mɛ̝rkulˈdi`), 261876 (`dʒuɛˈdiˑ`), 262061 (`venɛ̝rˈdiˑ`),
+   262243 (`ˈs̠aːbe̝t`) e 262430 (`duˈmɛnɪ̃kɐ`). Gli esercizi collegano
+   i giorni agli avverbi della lezione precedente.
+
+Le voci lombarde [ier](https://it.wiktionary.org/w/index.php?oldid=2949291),
+[lünedì](https://it.wiktionary.org/w/index.php?oldid=3804754) e
+[sabet](https://it.wiktionary.org/w/index.php?oldid=3804758) confermano
+queste grafie. La voce [giovedì](https://it.wiktionary.org/w/index.php?oldid=4271116)
+indica una v facoltativa nella pronuncia. La grafia didattica *giuedì*
+segue la risposta milanese senza v. Questi riscontri lessicografici
+non documentano una conversazione spontanea.
 
 Le voci lombarde del Wikizionario per
 [cinch](https://it.wiktionary.org/w/index.php?oldid=4279097),
@@ -396,10 +417,10 @@ validata.
 | Contenuto | Incluso | Obiettivo richiesto |
 | --- | ---: | ---: |
 | Voci di riferimento storico | 50 (44 Cherubini, 2 formule da Porta e 4 espressioni da Tessa) | Non sostituiscono il lessico del corso |
-| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 43 | 1.000 |
+| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 53 | 1.000 |
 | Unità didattiche nel catalogo | 2 complete e 1 parziale | 12 |
-| Lezioni complete nei contenuti pilota | 24 | 120 |
-| Esercizi didattici e quesiti di verifica | 264 (240 di lezione e 24 dei test) | 1.500 |
+| Lezioni complete nei contenuti pilota | 26 | 120 |
+| Esercizi didattici e quesiti di verifica | 284 (260 di lezione e 24 dei test) | 1.500 |
 | Test di unità | 2 | 12 |
 | Schede grammaticali | 1 | 40 |
 | Modi di dire e proverbi | 0 | 100 |
@@ -459,7 +480,7 @@ in questi conteggi. Non copiarli nel catalogo o in produzione.
 Il catalogo è `resources/content/milanese/course.json`. Le 12 unità desiderate
 sono elencate nel piano editoriale nei metadati. Il catalogo contiene i
 record delle prime due unità, ciascuna con dieci lezioni e un test finale,
-e le prime quattro lezioni della terza unità.
+e le prime sei lezioni della terza unità.
 Ogni record pubblicato deve avere fonte consultata e stato di verifica.
 Le lezioni includono teoria, obiettivo, pronuncia, esempi, vocaboli e
 10–15 esercizi. Il test usa la stessa correzione e ha un’introduzione con
@@ -541,9 +562,9 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 - In Chromium con viewport mobile e database SQLite isolato, verificati
   accesso, percorso, correzione della terza lezione dell’unità 2 e sblocco
   della quarta. Le schermate di prova usano un profilo sintetico.
-- PHPUnit passa con 53 test e 1.032 asserzioni. Il test delle lezioni pilota usa
-  l’API del corso, verifica lo sblocco sequenziale e completa 24 lezioni e i due test finali, per 264 quesiti.
+- PHPUnit passa con 53 test e 1.084 asserzioni. Il test delle lezioni pilota usa
+  l’API del corso, verifica lo sblocco sequenziale e completa 26 lezioni e i due test finali, per 284 quesiti.
 - `milanese:verify-course` restituisce il codice 1 previsto per il corso
   incompleto. Le prime due unità superano il controllo di struttura.
-  Alla terza mancano sei lezioni e il test finale.
-  Nel corso restano 96 lezioni e 10 test finali.
+  Alla terza mancano quattro lezioni e il test finale.
+  Nel corso restano 94 lezioni e 10 test finali.

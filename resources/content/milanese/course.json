@@ -10829,6 +10829,991 @@
           "word.sett"
         ]
       }
+    },
+    {
+      "id": "word.ier",
+      "kind": "vocabulary",
+      "position": 94,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "ier",
+        "italian": "ieri",
+        "category": "avverbio di tempo",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[iˈeːr]",
+        "source_locator": "Milano 261, carta 349, risposta 264104.",
+        "usage_note": "Grafia didattica. Il giorno prima di oggi.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.incoeu",
+      "kind": "vocabulary",
+      "position": 95,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "incoeu",
+        "italian": "oggi",
+        "category": "avverbio di tempo",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[iŋˈkœ̝ː]",
+        "source_locator": "Milano 261, carta 346, risposta 263741.",
+        "usage_note": "Grafia didattica. Il giorno in cui si parla.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.duman",
+      "kind": "vocabulary",
+      "position": 96,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "dumàn",
+        "italian": "domani",
+        "category": "avverbio di tempo",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[duˈmã̝ː]",
+        "source_locator": "Milano 261, carta 347, risposta 263924.",
+        "usage_note": "Grafia didattica. Il giorno dopo oggi.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.lunedi",
+      "kind": "vocabulary",
+      "position": 97,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "lünedì",
+        "italian": "lunedì",
+        "category": "giorno della settimana",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[lyne̝ˈdiˑ]",
+        "source_locator": "Milano 261, carta 329, risposta 261336.",
+        "usage_note": "Grafia didattica. La prima vocale è ü.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.martedi",
+      "kind": "vocabulary",
+      "position": 98,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "martedì",
+        "italian": "martedì",
+        "category": "giorno della settimana",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[marteˈdi]",
+        "source_locator": "Milano 261, carta 330, risposta 261514.",
+        "usage_note": "Grafia didattica. Segue lünedì.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.merculdi",
+      "kind": "vocabulary",
+      "position": 99,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "merculdì",
+        "italian": "mercoledì",
+        "category": "giorno della settimana",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[mɛ̝rkulˈdi]",
+        "source_locator": "Milano 261, carta 331, risposta 261697.",
+        "usage_note": "Grafia didattica. La l precede direttamente la d.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.giuedi",
+      "kind": "vocabulary",
+      "position": 100,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "giuedì",
+        "italian": "giovedì",
+        "category": "giorno della settimana",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[dʒuɛˈdiˑ]",
+        "source_locator": "Milano 261, carta 332, risposta 261876.",
+        "usage_note": "Grafia didattica. La trascrizione milanese non ha una v.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.venerdi",
+      "kind": "vocabulary",
+      "position": 101,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "venerdì",
+        "italian": "venerdì",
+        "category": "giorno della settimana",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[venɛ̝rˈdiˑ]",
+        "source_locator": "Milano 261, carta 333, risposta 262061.",
+        "usage_note": "Grafia didattica. Ultimo giorno della serie in dì.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.sabet",
+      "kind": "vocabulary",
+      "position": 102,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "sabet",
+        "italian": "sabato",
+        "category": "giorno della settimana",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈs̠aːbe̝t]",
+        "source_locator": "Milano 261, carta 334, risposta 262243.",
+        "usage_note": "Grafia didattica. La prima sillaba è accentata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.dumenica",
+      "kind": "vocabulary",
+      "position": 103,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "dumènica",
+        "italian": "domenica",
+        "category": "giorno della settimana",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[duˈmɛnɪ̃kɐ]",
+        "source_locator": "Milano 261, carta 335, risposta 262430.",
+        "usage_note": "Grafia didattica. La e aperta porta l’accento.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "lesson.03.ieri-oggi-domani",
+      "kind": "lesson",
+      "position": 27,
+      "published": true,
+      "parent_id": "unit.03",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Ieri, oggi e domani",
+        "objective": "Colloca un evento rispetto al giorno in cui parli.",
+        "theory": "Immagina tre caselle consecutive sul calendario. Quella centrale è incoeu, oggi. A sinistra trovi ier, ieri, a destra dumàn, domani. Se oggi è il 12, ier indica l’11 e dumàn il 13. Le tre grafie sono adattate dalle carte 349, 346 e 347 di Milano.",
+        "examples": [
+          {
+            "milanese": "ier",
+            "italian": "ieri"
+          },
+          {
+            "milanese": "incoeu",
+            "italian": "oggi"
+          },
+          {
+            "milanese": "dumàn",
+            "italian": "domani"
+          }
+        ],
+        "pronunciation": "In ier [iˈeːr] la e è lunga. In incoeu [iŋˈkœ̝ː] le lettere oeu indicano un solo suono vocalico. In dumàn [duˈmã̝ː] la vocale finale è lunga e nasale.",
+        "summary": "Incoeu è il punto di riferimento. Ier precede incoeu e dumàn lo segue.",
+        "vocabulary_ids": [
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ],
+        "exercise_ids": [
+          "lesson.03.ieri-oggi-domani.01",
+          "lesson.03.ieri-oggi-domani.02",
+          "lesson.03.ieri-oggi-domani.03",
+          "lesson.03.ieri-oggi-domani.04",
+          "lesson.03.ieri-oggi-domani.05",
+          "lesson.03.ieri-oggi-domani.06",
+          "lesson.03.ieri-oggi-domani.07",
+          "lesson.03.ieri-oggi-domani.08",
+          "lesson.03.ieri-oggi-domani.09",
+          "lesson.03.ieri-oggi-domani.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.ieri-oggi-domani.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.03.ieri-oggi-domani",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale parola indica il giorno in cui stai parlando?",
+        "answers": [
+          "incoeu"
+        ],
+        "explanation": "Incoeu significa oggi.",
+        "vocabulary_ids": [
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ],
+        "options": [
+          "dumàn",
+          "incoeu",
+          "ier"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.ieri-oggi-domani.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.03.ieri-oggi-domani",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina ogni parola al suo significato.",
+        "answers": [
+          {
+            "ier": "ieri",
+            "dumàn": "domani",
+            "incoeu": "oggi"
+          }
+        ],
+        "explanation": "Ier indica il passato e dumàn il futuro rispetto a incoeu.",
+        "vocabulary_ids": [
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ],
+        "pairs": [
+          {
+            "left": "ier"
+          },
+          {
+            "left": "dumàn"
+          },
+          {
+            "left": "incoeu"
+          }
+        ],
+        "right_options": [
+          "oggi",
+          "domani",
+          "ieri"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.ieri-oggi-domani.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.03.ieri-oggi-domani",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ordina le tre parole da ieri a domani.",
+        "answers": [
+          "ier incoeu dumàn"
+        ],
+        "explanation": "Il giorno di oggi sta al centro.",
+        "vocabulary_ids": [
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ],
+        "tokens": [
+          "dumàn",
+          "ier",
+          "incoeu"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.ieri-oggi-domani.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.03.ieri-oggi-domani",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Oggi è il 12. A quale data si riferisce dumàn?",
+        "answers": [
+          "Il 13."
+        ],
+        "explanation": "Dumàn indica il giorno successivo.",
+        "vocabulary_ids": [
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ],
+        "options": [
+          "L’11.",
+          "Il 12.",
+          "Il 13."
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.ieri-oggi-domani.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.03.ieri-oggi-domani",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci ier in italiano.",
+        "answers": [
+          "ieri"
+        ],
+        "explanation": "Ier è il giorno prima di oggi.",
+        "vocabulary_ids": [
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.ieri-oggi-domani.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.03.ieri-oggi-domani",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Oggi è il 20. Scrivi in milanese la parola che indica il 19.",
+        "answers": [
+          "ier"
+        ],
+        "explanation": "Il 19 è ieri rispetto al 20.",
+        "vocabulary_ids": [
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.ieri-oggi-domani.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.03.ieri-oggi-domani",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale parola contiene il suono scritto oeu?",
+        "answers": [
+          "incoeu"
+        ],
+        "explanation": "In incoeu il gruppo oeu rappresenta una sola vocale.",
+        "vocabulary_ids": [
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ],
+        "options": [
+          "ier",
+          "incoeu",
+          "dumàn"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.ieri-oggi-domani.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.03.ieri-oggi-domani",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa la sequenza in milanese. Ier, ___, dumàn.",
+        "answers": [
+          "incoeu"
+        ],
+        "explanation": "Fra ieri e domani c’è oggi.",
+        "vocabulary_ids": [
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.ieri-oggi-domani.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.03.ieri-oggi-domani",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Ieri hai detto «dumàn» per fissare un incontro. Quale parola indica ora quel giorno?",
+        "answers": [
+          "incoeu"
+        ],
+        "explanation": "Il domani di ieri è oggi.",
+        "vocabulary_ids": [
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ],
+        "options": [
+          "incoeu",
+          "ier",
+          "dumàn"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.ieri-oggi-domani.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.03.ieri-oggi-domani",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "L’appuntamento è fra un giorno. Scrivi «domani» in milanese.",
+        "answers": [
+          "dumàn",
+          "duman"
+        ],
+        "explanation": "Dumàn indica il giorno che segue quello in cui parli.",
+        "vocabulary_ids": [
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.giorni-della-settimana",
+      "kind": "lesson",
+      "position": 28,
+      "published": true,
+      "parent_id": "unit.03",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "I giorni della settimana",
+        "objective": "Leggi un’agenda e trova il giorno prima o dopo un appuntamento.",
+        "theory": "Parti da lünedì. I primi cinque giorni terminano in dì. Osserva merculdì, con la l subito prima della d, e giuedì, senza la v dell’italiano. Seguono sabet e dumènica. Le grafie didattiche riprendono le carte milanesi dalla 329 alla 335.",
+        "examples": [
+          {
+            "milanese": "lünedì, martedì",
+            "italian": "lunedì, martedì"
+          },
+          {
+            "milanese": "merculdì, giuedì, venerdì",
+            "italian": "mercoledì, giovedì, venerdì"
+          },
+          {
+            "milanese": "sabet, dumènica",
+            "italian": "sabato, domenica"
+          }
+        ],
+        "pronunciation": "In lünedì [lyne̝ˈdiˑ] arrotonda le labbra per la ü. L’accento cade su dì fino a venerdì. In sabet [ˈs̠aːbe̝t] cade sulla prima sillaba e in dumènica [duˈmɛnɪ̃kɐ] sulla seconda.",
+        "summary": "Da lünedì a venerdì riconosci la finale dì. Dopo sabet e dumènica il ciclo ricomincia.",
+        "vocabulary_ids": [
+          "word.lunedi",
+          "word.martedi",
+          "word.merculdi",
+          "word.giuedi",
+          "word.venerdi",
+          "word.sabet",
+          "word.dumenica",
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ],
+        "exercise_ids": [
+          "lesson.03.giorni-della-settimana.01",
+          "lesson.03.giorni-della-settimana.02",
+          "lesson.03.giorni-della-settimana.03",
+          "lesson.03.giorni-della-settimana.04",
+          "lesson.03.giorni-della-settimana.05",
+          "lesson.03.giorni-della-settimana.06",
+          "lesson.03.giorni-della-settimana.07",
+          "lesson.03.giorni-della-settimana.08",
+          "lesson.03.giorni-della-settimana.09",
+          "lesson.03.giorni-della-settimana.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.giorni-della-settimana.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.03.giorni-della-settimana",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina i primi tre giorni ai nomi italiani.",
+        "answers": [
+          {
+            "lünedì": "lunedì",
+            "martedì": "martedì",
+            "merculdì": "mercoledì"
+          }
+        ],
+        "explanation": "Dopo lünedì vengono martedì e merculdì.",
+        "vocabulary_ids": [
+          "word.lunedi",
+          "word.martedi",
+          "word.merculdi",
+          "word.giuedi",
+          "word.venerdi",
+          "word.sabet",
+          "word.dumenica",
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ],
+        "pairs": [
+          {
+            "left": "lünedì"
+          },
+          {
+            "left": "martedì"
+          },
+          {
+            "left": "merculdì"
+          }
+        ],
+        "right_options": [
+          "mercoledì",
+          "martedì",
+          "lunedì"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.giorni-della-settimana.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.03.giorni-della-settimana",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale giorno segue merculdì?",
+        "answers": [
+          "giuedì"
+        ],
+        "explanation": "Giuedì è giovedì.",
+        "vocabulary_ids": [
+          "word.lunedi",
+          "word.martedi",
+          "word.merculdi",
+          "word.giuedi",
+          "word.venerdi",
+          "word.sabet",
+          "word.dumenica",
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ],
+        "options": [
+          "venerdì",
+          "giuedì",
+          "martedì"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.giorni-della-settimana.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.03.giorni-della-settimana",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci sabet in italiano.",
+        "answers": [
+          "sabato"
+        ],
+        "explanation": "Sabet precede la domenica.",
+        "vocabulary_ids": [
+          "word.lunedi",
+          "word.martedi",
+          "word.merculdi",
+          "word.giuedi",
+          "word.venerdi",
+          "word.sabet",
+          "word.dumenica",
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.giorni-della-settimana.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.03.giorni-della-settimana",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi la parte centrale della settimana da martedì a venerdì.",
+        "answers": [
+          "martedì merculdì giuedì venerdì"
+        ],
+        "explanation": "Merculdì e giuedì sono i due giorni centrali della sequenza.",
+        "vocabulary_ids": [
+          "word.lunedi",
+          "word.martedi",
+          "word.merculdi",
+          "word.giuedi",
+          "word.venerdi",
+          "word.sabet",
+          "word.dumenica",
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ],
+        "tokens": [
+          "giuedì",
+          "venerdì",
+          "martedì",
+          "merculdì"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.giorni-della-settimana.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.03.giorni-della-settimana",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Oggi è venerdì. Quale giorno indica dumàn?",
+        "answers": [
+          "sabet"
+        ],
+        "explanation": "Il giorno dopo venerdì è sabato.",
+        "vocabulary_ids": [
+          "word.lunedi",
+          "word.martedi",
+          "word.merculdi",
+          "word.giuedi",
+          "word.venerdi",
+          "word.sabet",
+          "word.dumenica",
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ],
+        "options": [
+          "sabet",
+          "dumènica",
+          "giuedì"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.giorni-della-settimana.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.03.giorni-della-settimana",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa in milanese. Venerdì, sabet, ___.",
+        "answers": [
+          "dumènica",
+          "dumenica"
+        ],
+        "explanation": "Dumènica chiude la settimana.",
+        "vocabulary_ids": [
+          "word.lunedi",
+          "word.martedi",
+          "word.merculdi",
+          "word.giuedi",
+          "word.venerdi",
+          "word.sabet",
+          "word.dumenica",
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.giorni-della-settimana.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.03.giorni-della-settimana",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale nome ha l’accento sulla prima sillaba?",
+        "answers": [
+          "sabet"
+        ],
+        "explanation": "In sabet è accentata la a.",
+        "vocabulary_ids": [
+          "word.lunedi",
+          "word.martedi",
+          "word.merculdi",
+          "word.giuedi",
+          "word.venerdi",
+          "word.sabet",
+          "word.dumenica",
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ],
+        "options": [
+          "lünedì",
+          "dumènica",
+          "sabet"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.giorni-della-settimana.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.03.giorni-della-settimana",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Oggi è martedì. Scrivi il giorno indicato da ier usando la grafia con ü.",
+        "answers": [
+          "lünedì",
+          "lünedi"
+        ],
+        "explanation": "Il giorno prima di martedì è lünedì.",
+        "vocabulary_ids": [
+          "word.lunedi",
+          "word.martedi",
+          "word.merculdi",
+          "word.giuedi",
+          "word.venerdi",
+          "word.sabet",
+          "word.dumenica",
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.giorni-della-settimana.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.03.giorni-della-settimana",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "L’appuntamento era per giuedì. Lo sposti avanti di due giorni. Quando sarà?",
+        "answers": [
+          "sabet"
+        ],
+        "explanation": "Un giorno dopo è venerdì, due giorni dopo è sabet.",
+        "vocabulary_ids": [
+          "word.lunedi",
+          "word.martedi",
+          "word.merculdi",
+          "word.giuedi",
+          "word.venerdi",
+          "word.sabet",
+          "word.dumenica",
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ],
+        "options": [
+          "dumènica",
+          "sabet",
+          "venerdì"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.giorni-della-settimana.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.03.giorni-della-settimana",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ordina quattro giorni consecutivi a partire da sabato.",
+        "answers": [
+          "sabet dumènica lünedì martedì"
+        ],
+        "explanation": "Dopo dumènica ricomincia la settimana con lünedì.",
+        "vocabulary_ids": [
+          "word.lunedi",
+          "word.martedi",
+          "word.merculdi",
+          "word.giuedi",
+          "word.venerdi",
+          "word.sabet",
+          "word.dumenica",
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ],
+        "tokens": [
+          "martedì",
+          "dumènica",
+          "sabet",
+          "lünedì"
+        ]
+      }
     }
   ]
 }

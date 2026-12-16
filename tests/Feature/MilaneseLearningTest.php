@@ -220,8 +220,8 @@ class MilaneseLearningTest extends TestCase
         $this->assertCount(44, array_filter($historical, fn ($record) => str_starts_with($record['id'], 'historical.cherubini.')));
         $this->assertSame($counts['vocabulary'] - count($historical), $report['curriculum_counts']['vocabulary']);
         $this->assertFalse($report['ready']);
-        $this->assertSame(26, $counts['lesson']);
-        $this->assertSame(24, $report['curriculum_counts']['lesson']);
+        $this->assertSame(28, $counts['lesson']);
+        $this->assertSame(26, $report['curriculum_counts']['lesson']);
         $this->assertSame(2, $report['curriculum_counts']['unit_test']);
         $this->assertSame([
             'L’unità unit.03 deve contenere 10 lezioni complete.',
@@ -356,6 +356,15 @@ class MilaneseLearningTest extends TestCase
             'lesson.03.da-otto-a-dieci' => [
                 'vòtt', 'nove', ['sètt', 'vòtt', 'noeuf', 'dés'], 'dés', 'Otto giorni fa.', 'vott',
                 ['dés' => '10', 'vòtt' => '8', 'noeuf' => '9'], ['vòtt', 'dì', 'fa'], 'noeuf', 'dés',
+            ],
+            'lesson.03.ieri-oggi-domani' => [
+                'incoeu', ['ier' => 'ieri', 'dumàn' => 'domani', 'incoeu' => 'oggi'],
+                ['ier', 'incoeu', 'dumàn'], 'Il 13.', 'ieri', 'ier', 'incoeu', 'incoeu', 'incoeu', 'dumàn',
+            ],
+            'lesson.03.giorni-della-settimana' => [
+                ['lünedì' => 'lunedì', 'martedì' => 'martedì', 'merculdì' => 'mercoledì'],
+                'giuedì', 'sabato', ['martedì', 'merculdì', 'giuedì', 'venerdì'],
+                'sabet', 'dumènica', 'sabet', 'lünedì', 'sabet', ['sabet', 'dumènica', 'lünedì', 'martedì'],
             ],
         ];
         $this->getJson(route('milanese.data'))
