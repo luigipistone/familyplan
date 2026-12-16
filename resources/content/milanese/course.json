@@ -14970,6 +14970,780 @@
           "word.surei"
         ]
       }
+    },
+    {
+      "id": "word.noster",
+      "kind": "vocabulary",
+      "position": 131,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "noster",
+        "italian": "nostro, nostri",
+        "category": "possessivo",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈnɔs̠ter]",
+        "source_locator": "Milano 261, carta 16, risposta 265194 e carta 18, risposta 265386.",
+        "usage_note": "Grafia didattica. Compare sia in el noster nonno sia in i noster neud.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.nonno",
+      "kind": "vocabulary",
+      "position": 132,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "nonno",
+        "italian": "nonno",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈnɔ̝ˑnu]",
+        "source_locator": "Milano 261, carta 16, risposta 265194.",
+        "usage_note": "Grafia didattica. Nella risposta el noster nonno la vocale finale suona come una u.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.nonna",
+      "kind": "vocabulary",
+      "position": 133,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "nonna",
+        "italian": "nonna",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈnɔːnɐ]",
+        "source_locator": "Milano 261, carta 17, risposta 216547.",
+        "usage_note": "Grafia didattica. In la nostra nonna.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.cusin",
+      "kind": "vocabulary",
+      "position": 134,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "cüsin",
+        "italian": "cugino, cugini, cugine",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[kyˈz̠ɪ̃ː]",
+        "source_locator": "Milano 261, carta 24, risposta 266490 e carta 26, risposta 266855.",
+        "usage_note": "Grafia didattica. Mè cüsin è singolare. I mè cüsin può indicare cugini o cugine.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.cusina",
+      "kind": "vocabulary",
+      "position": 135,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "cüsina",
+        "italian": "cugina",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[kyˈz̠ɪnɐ]",
+        "source_locator": "Milano 261, carta 25, risposta 266672.",
+        "usage_note": "Grafia didattica. In mia cüsina, «mia cugina».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "lesson.04.nonni-e-nipoti",
+      "kind": "lesson",
+      "position": 36,
+      "published": true,
+      "parent_id": "unit.04",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Nonni e nipoti",
+        "objective": "Cambia punto di vista tra due generazioni della stessa famiglia.",
+        "theory": "Anna e Luca sfogliano un album. Per indicare il padre della loro mamma dicono «el noster nonno». Per la madre della mamma ritrovi «la nostra nonna». Ora sono i nonni a mostrare una foto di Anna e Luca. Dicono «i noster neud». Qui neud indica i figli di un figlio o di una figlia. Le grafie didattiche seguono le carte milanesi 16, 17 e 18.",
+        "examples": [
+          {
+            "milanese": "el noster nonno",
+            "italian": "il nostro nonno"
+          },
+          {
+            "milanese": "la nostra nonna",
+            "italian": "la nostra nonna"
+          },
+          {
+            "milanese": "i noster neud",
+            "italian": "i nostri nipoti"
+          }
+        ],
+        "pronunciation": "Noster [ˈnɔs̠ter] e nostra [ˈnɔs̠trɐ] hanno la prima sillaba accentata. In nonno [ˈnɔ̝ˑnu] la vocale finale suona come una u. In nonna [ˈnɔːnɐ] la prima vocale è lunga.",
+        "summary": "El noster nonno e la nostra nonna indicano i nonni. Con i noster neud sono i nonni a parlare dei nipoti.",
+        "vocabulary_ids": [
+          "word.noster",
+          "word.nostra",
+          "word.nonno",
+          "word.nonna",
+          "word.neud"
+        ],
+        "exercise_ids": [
+          "lesson.04.nonni-e-nipoti.01",
+          "lesson.04.nonni-e-nipoti.02",
+          "lesson.04.nonni-e-nipoti.03",
+          "lesson.04.nonni-e-nipoti.04",
+          "lesson.04.nonni-e-nipoti.05",
+          "lesson.04.nonni-e-nipoti.06",
+          "lesson.04.nonni-e-nipoti.07",
+          "lesson.04.nonni-e-nipoti.08",
+          "lesson.04.nonni-e-nipoti.09",
+          "lesson.04.nonni-e-nipoti.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.nonni-e-nipoti.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.04.nonni-e-nipoti",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Anna e Luca indicano il padre della loro mamma. Quale gruppo scelgono?",
+        "answers": [
+          "el noster nonno"
+        ],
+        "explanation": "Il padre della mamma è il nonno.",
+        "vocabulary_ids": [
+          "word.noster",
+          "word.nostra",
+          "word.nonno",
+          "word.nonna",
+          "word.neud"
+        ],
+        "options": [
+          "la nostra nonna",
+          "el noster nonno",
+          "i noster neud"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.nonni-e-nipoti.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.04.nonni-e-nipoti",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «i noster neud» nella scena dell’album.",
+        "answers": [
+          "i nostri nipoti",
+          "nostri nipoti"
+        ],
+        "explanation": "Sono i nonni a indicare Anna e Luca.",
+        "vocabulary_ids": [
+          "word.noster",
+          "word.nostra",
+          "word.nonno",
+          "word.nonna",
+          "word.neud"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.nonni-e-nipoti.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.04.nonni-e-nipoti",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «el ___ nonno» con il possessivo che include chi parla.",
+        "answers": [
+          "noster"
+        ],
+        "explanation": "Noster significa nostro in questo gruppo.",
+        "vocabulary_ids": [
+          "word.noster",
+          "word.nostra",
+          "word.nonno",
+          "word.nonna",
+          "word.neud"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.nonni-e-nipoti.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.04.nonni-e-nipoti",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina i gruppi alle persone nella famiglia di Anna e Luca.",
+        "answers": [
+          {
+            "el noster nonno": "Il padre della mamma",
+            "la nostra nonna": "La madre della mamma",
+            "i noster neud": "Anna e Luca visti dai nonni"
+          }
+        ],
+        "explanation": "I primi due gruppi sono detti dai bambini, il terzo dai nonni.",
+        "vocabulary_ids": [
+          "word.noster",
+          "word.nostra",
+          "word.nonno",
+          "word.nonna",
+          "word.neud"
+        ],
+        "pairs": [
+          {
+            "left": "el noster nonno"
+          },
+          {
+            "left": "la nostra nonna"
+          },
+          {
+            "left": "i noster neud"
+          }
+        ],
+        "right_options": [
+          "Anna e Luca visti dai nonni",
+          "La madre della mamma",
+          "Il padre della mamma"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.nonni-e-nipoti.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.04.nonni-e-nipoti",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale suono senti alla fine di nonno secondo la trascrizione [ˈnɔ̝ˑnu]?",
+        "answers": [
+          "Una u."
+        ],
+        "explanation": "La trascrizione termina in [u].",
+        "vocabulary_ids": [
+          "word.noster",
+          "word.nostra",
+          "word.nonno",
+          "word.nonna",
+          "word.neud"
+        ],
+        "options": [
+          "Una a.",
+          "Una e.",
+          "Una u."
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.nonni-e-nipoti.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.04.nonni-e-nipoti",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi le parole dei nonni per indicare i loro nipoti.",
+        "answers": [
+          "i noster neud"
+        ],
+        "explanation": "I segnala il plurale e precede noster.",
+        "vocabulary_ids": [
+          "word.noster",
+          "word.nostra",
+          "word.nonno",
+          "word.nonna",
+          "word.neud"
+        ],
+        "tokens": [
+          "neud",
+          "i",
+          "noster"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.nonni-e-nipoti.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.04.nonni-e-nipoti",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Passa da «el noster nonno» alla nonna. Scrivi il gruppo completo.",
+        "answers": [
+          "la nostra nonna"
+        ],
+        "explanation": "Cambiano articolo, possessivo e nome.",
+        "vocabulary_ids": [
+          "word.noster",
+          "word.nostra",
+          "word.nonno",
+          "word.nonna",
+          "word.neud"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.nonni-e-nipoti.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.04.nonni-e-nipoti",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale parola resta identica in «el noster nonno» e «i noster neud»?",
+        "answers": [
+          "noster"
+        ],
+        "explanation": "Noster compare qui al singolare e al plurale.",
+        "vocabulary_ids": [
+          "word.noster",
+          "word.nostra",
+          "word.nonno",
+          "word.nonna",
+          "word.neud"
+        ],
+        "options": [
+          "noster",
+          "nonno",
+          "neud"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.nonni-e-nipoti.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.04.nonni-e-nipoti",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Quale articolo apre il gruppo «___ noster neud» per indicare più nipoti?",
+        "answers": [
+          "i"
+        ],
+        "explanation": "L’articolo plurale è i.",
+        "vocabulary_ids": [
+          "word.noster",
+          "word.nostra",
+          "word.nonno",
+          "word.nonna",
+          "word.neud"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.nonni-e-nipoti.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.04.nonni-e-nipoti",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Parli insieme a tua sorella. Scrivi «il nostro nonno» in tre parole.",
+        "answers": [
+          "el noster nonno"
+        ],
+        "explanation": "El precede il possessivo noster e il nome nonno.",
+        "vocabulary_ids": [
+          "word.noster",
+          "word.nostra",
+          "word.nonno",
+          "word.nonna",
+          "word.neud"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.cugini-e-cugine",
+      "kind": "lesson",
+      "position": 37,
+      "published": true,
+      "parent_id": "unit.04",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Cugini e cugine",
+        "objective": "Distingui il singolare dal plurale e usa il contesto per tradurre.",
+        "theory": "La figlia di tua zia è tua cugina. Se parli di lei dici «mia cüsina». Per suo fratello dici «mè cüsin». Nelle risposte milanesi delle carte 24 e 26 sia «i miei cugini» sia «le mie cugine» diventano «i mè cüsin». Per scegliere la traduzione italiana guarda chi viene indicato. Le grafie sono didattiche.",
+        "examples": [
+          {
+            "milanese": "mè cüsin",
+            "italian": "mio cugino"
+          },
+          {
+            "milanese": "mia cüsina",
+            "italian": "mia cugina"
+          },
+          {
+            "milanese": "i mè cüsin",
+            "italian": "i miei cugini oppure le mie cugine"
+          }
+        ],
+        "pronunciation": "In cüsin [kyˈz̠ɪ̃ː] la vocale accentata è lunga e nasale. In cüsina [kyˈz̠ɪnɐ] dopo la n trovi ancora una vocale. In entrambi i nomi la s suona come quella di «rosa» nella pronuncia sonora.",
+        "summary": "Al singolare distingui mè cüsin e mia cüsina. Al plurale le due risposte AIS coincidono.",
+        "vocabulary_ids": [
+          "word.cusin",
+          "word.cusina"
+        ],
+        "exercise_ids": [
+          "lesson.04.cugini-e-cugine.01",
+          "lesson.04.cugini-e-cugine.02",
+          "lesson.04.cugini-e-cugine.03",
+          "lesson.04.cugini-e-cugine.04",
+          "lesson.04.cugini-e-cugine.05",
+          "lesson.04.cugini-e-cugine.06",
+          "lesson.04.cugini-e-cugine.07",
+          "lesson.04.cugini-e-cugine.08",
+          "lesson.04.cugini-e-cugine.09",
+          "lesson.04.cugini-e-cugine.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.cugini-e-cugine.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.04.cugini-e-cugine",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Come presenti la figlia di tua zia?",
+        "answers": [
+          "mia cüsina"
+        ],
+        "explanation": "Per una sola cugina la carta 25 riporta mia cüsina.",
+        "vocabulary_ids": [
+          "word.cusin",
+          "word.cusina"
+        ],
+        "options": [
+          "mè cüsin",
+          "i mè cüsin",
+          "mia cüsina"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.cugini-e-cugine.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.04.cugini-e-cugine",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «mè cüsin».",
+        "answers": [
+          "mio cugino",
+          "il mio cugino"
+        ],
+        "explanation": "Qui manca l’articolo plurale i.",
+        "vocabulary_ids": [
+          "word.cusin",
+          "word.cusina"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.cugini-e-cugine.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.04.cugini-e-cugine",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «___ cüsina» per dire «mia cugina».",
+        "answers": [
+          "mia"
+        ],
+        "explanation": "Il possessivo singolare è mia.",
+        "vocabulary_ids": [
+          "word.cusin",
+          "word.cusina"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.cugini-e-cugine.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.04.cugini-e-cugine",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Indichi due figlie di tuo zio. Come traduci «i mè cüsin» in questa scena?",
+        "answers": [
+          "Le mie cugine."
+        ],
+        "explanation": "Il contesto specifica che sono due cugine.",
+        "vocabulary_ids": [
+          "word.cusin",
+          "word.cusina"
+        ],
+        "options": [
+          "Mia cugina.",
+          "Le mie cugine.",
+          "Mio cugino."
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.cugini-e-cugine.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.04.cugini-e-cugine",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi «i miei cugini» secondo la carta 24.",
+        "answers": [
+          "i mè cüsin"
+        ],
+        "explanation": "I precede il gruppo mè cüsin.",
+        "vocabulary_ids": [
+          "word.cusin",
+          "word.cusina"
+        ],
+        "tokens": [
+          "cüsin",
+          "i",
+          "mè"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.cugini-e-cugine.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.04.cugini-e-cugine",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Senza altre informazioni, traduci «i mè cüsin» in uno dei due modi possibili.",
+        "answers": [
+          "i miei cugini",
+          "le mie cugine",
+          "miei cugini",
+          "mie cugine"
+        ],
+        "explanation": "Le carte 24 e 26 hanno la stessa trascrizione al plurale.",
+        "vocabulary_ids": [
+          "word.cusin",
+          "word.cusina"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.cugini-e-cugine.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.04.cugini-e-cugine",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale parola ha una vocale dopo la n?",
+        "answers": [
+          "cüsina"
+        ],
+        "explanation": "Cüsina termina in a.",
+        "vocabulary_ids": [
+          "word.cusin",
+          "word.cusina"
+        ],
+        "options": [
+          "cüsina",
+          "cüsin"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.cugini-e-cugine.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.04.cugini-e-cugine",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Parli di un solo cugino. Togli il plurale da «i mè cüsin».",
+        "answers": [
+          "mè cüsin",
+          "me cüsin"
+        ],
+        "explanation": "Basta togliere i.",
+        "vocabulary_ids": [
+          "word.cusin",
+          "word.cusina"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.cugini-e-cugine.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.04.cugini-e-cugine",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale informazione dà la i iniziale di «i mè cüsin»?",
+        "answers": [
+          "Ci sono più persone."
+        ],
+        "explanation": "La i segnala il plurale in entrambe le risposte.",
+        "vocabulary_ids": [
+          "word.cusin",
+          "word.cusina"
+        ],
+        "options": [
+          "Si parla solo di ragazze.",
+          "Ci sono più persone.",
+          "Si parla di una persona sola."
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.cugini-e-cugine.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.04.cugini-e-cugine",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi «mia cugina» nella grafia della lezione.",
+        "answers": [
+          "mia cüsina"
+        ],
+        "explanation": "Mia e cüsina sono le due parole della carta 25.",
+        "vocabulary_ids": [
+          "word.cusin",
+          "word.cusina"
+        ]
+      }
     }
   ]
 }

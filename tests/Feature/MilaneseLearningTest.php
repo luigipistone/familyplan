@@ -220,8 +220,8 @@ class MilaneseLearningTest extends TestCase
         $this->assertCount(44, array_filter($historical, fn ($record) => str_starts_with($record['id'], 'historical.cherubini.')));
         $this->assertSame($counts['vocabulary'] - count($historical), $report['curriculum_counts']['vocabulary']);
         $this->assertFalse($report['ready']);
-        $this->assertSame(35, $counts['lesson']);
-        $this->assertSame(32, $report['curriculum_counts']['lesson']);
+        $this->assertSame(37, $counts['lesson']);
+        $this->assertSame(34, $report['curriculum_counts']['lesson']);
         $this->assertSame(3, $report['curriculum_counts']['unit_test']);
         $this->assertSame([
             'L’unità unit.04 deve contenere 10 lezioni complete.',
@@ -401,6 +401,15 @@ class MilaneseLearningTest extends TestCase
                 'tò fradell', ['fradell' => 'fradei', 'surela' => 'surei'], 'tua sorella',
                 'i', ['i', 'tò', 'surei'], 'Tua diventa tò.', 'i tò fradei', 'surei',
                 'i tuoi fratelli', 'tua surela',
+            ],
+            'lesson.04.nonni-e-nipoti' => [
+                'el noster nonno', 'i nostri nipoti', 'noster',
+                ['el noster nonno' => 'Il padre della mamma', 'la nostra nonna' => 'La madre della mamma', 'i noster neud' => 'Anna e Luca visti dai nonni'],
+                'Una u.', ['i', 'noster', 'neud'], 'la nostra nonna', 'noster', 'i', 'el noster nonno',
+            ],
+            'lesson.04.cugini-e-cugine' => [
+                'mia cüsina', 'mio cugino', 'mia', 'Le mie cugine.', ['i', 'mè', 'cüsin'],
+                'le mie cugine', 'cüsina', 'mè cüsin', 'Ci sono più persone.', 'mia cüsina',
             ],
         ];
         $this->getJson(route('milanese.data'))
