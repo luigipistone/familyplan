@@ -190,6 +190,13 @@ milanese.
 [Primo Moroni su Milano e i suoi quartieri](https://archive.org/details/ac-1001-a-primo-su-milano-quartieri-ott)
 · [Milanesi brava gente?](https://archive.org/details/RadioVanloon-7_33)
 
+La ricerca video su Internet Archive con `mediatype:movies AND
+("dialetto milanese" OR "in milanese")` ha restituito due falsi positivi.
+Nella [cronaca da Roma e Milano](https://archive.org/details/youtube-NFduIo3vu0Q)
+la sequenza compare in «sit-in milanese». L’altro risultato è un
+[titolo sportivo in olandese](https://archive.org/details/2322407-de-vrij-pakt-ibrahimovic-hoofdrol-af-in-milanese-derby).
+I metadati non documentano uno scambio in dialetto. La ricerca resta aperta.
+
 ### Lezioni della prima unità
 
 1. **Leggere oeu e sci** introduce quattro parole e le relative indicazioni
@@ -273,7 +280,15 @@ grafia delle rispettive fonti.
    (risposta 65672, `in ˈdue te veː`). *Perchè te taset?* è la grafia
    didattica adottata per il primo esempio.
 
-Le sei lezioni hanno 10 esercizi ciascuna. Nel percorso compaiono
+7. **Distinguere nostra e vostra** confronta la carta 17 (216547,
+   `la ˈnɔs̠trɐ ˈnɔːnɐ`) con la carta 22 (266124, `la ˈvɔs̠tra neˈuːdɐ`).
+   Le situazioni in cui cambia chi parla sono esercizi originali.
+8. **Dal singolare al plurale con voster** usa la coppia della carta 21
+   (265943, `el ˈvɔs̠ter ne̞ˈuːd , i ˈvɔs̠ter ne̞ˈuːd`). In questa coppia
+   solo l’articolo segnala il numero. *El voster neud* e *i voster neud*
+   sono grafie didattiche, come *la vostra neuda* nella lezione precedente.
+
+Le otto lezioni hanno 10 esercizi ciascuna. Nel percorso compaiono
 sotto il titolo dell’unità. La prima si sblocca dopo il superamento del
 test della prima unità. Le attestazioni AIS sono risposte a stimoli di
 un questionario.
@@ -312,10 +327,10 @@ validata.
 | Contenuto | Incluso | Obiettivo richiesto |
 | --- | ---: | ---: |
 | Voci di riferimento storico | 50 (44 Cherubini, 2 formule da Porta e 4 espressioni da Tessa) | Non sostituiscono il lessico del corso |
-| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 23 | 1.000 |
+| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 27 | 1.000 |
 | Unità didattiche nel catalogo | 1 completa e 1 parziale | 12 |
-| Lezioni complete nei contenuti pilota | 16 | 120 |
-| Esercizi didattici e quesiti di verifica | 172 (160 di lezione e 12 del test) | 1.500 |
+| Lezioni complete nei contenuti pilota | 18 | 120 |
+| Esercizi didattici e quesiti di verifica | 192 (180 di lezione e 12 del test) | 1.500 |
 | Test di unità | 1 | 12 |
 | Schede grammaticali | 1 | 40 |
 | Modi di dire e proverbi | 0 | 100 |
@@ -375,7 +390,7 @@ in questi conteggi. Non copiarli nel catalogo o in produzione.
 Il catalogo è `resources/content/milanese/course.json`. Le 12 unità desiderate
 sono elencate nel piano editoriale nei metadati. Il catalogo contiene i
 record didattici delle dieci lezioni dell’unità 1, del relativo test finale e
-delle prime sei lezioni dell’unità 2.
+delle prime otto lezioni dell’unità 2.
 Ogni record pubblicato deve avere fonte consultata e stato di verifica.
 Le lezioni includono teoria, obiettivo, pronuncia, esempi, vocaboli e
 10–15 esercizi. Il test usa la stessa correzione e ha un’introduzione con
@@ -457,8 +472,8 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 - In Chromium con viewport mobile e database SQLite isolato, verificati
   accesso, percorso, correzione della terza lezione dell’unità 2 e sblocco
   della quarta. Le schermate di prova usano un profilo sintetico.
-- PHPUnit passa con 53 test e 789 asserzioni. Il test delle lezioni pilota usa
-  l’API del corso, verifica lo sblocco sequenziale e completa sedici lezioni e il test della prima unità, per 172 quesiti.
+- PHPUnit passa con 53 test e 841 asserzioni. Il test delle lezioni pilota usa
+  l’API del corso, verifica lo sblocco sequenziale e completa diciotto lezioni e il test della prima unità, per 192 quesiti.
 - `milanese:verify-course` restituisce il codice 1 previsto per il corso
   incompleto. La prima unità supera il controllo di struttura. Alla seconda mancano
-  quattro lezioni e il test finale. Nel corso restano 104 lezioni e 11 test finali.
+  due lezioni e il test finale. Nel corso restano 102 lezioni e 11 test finali.

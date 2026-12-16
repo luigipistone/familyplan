@@ -7332,6 +7332,718 @@
           "word.taset"
         ]
       }
+    },
+    {
+      "id": "word.nostra",
+      "kind": "vocabulary",
+      "position": 74,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "nostra",
+        "italian": "nostra",
+        "category": "possessivo",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈnɔs̠trɐ]",
+        "source_locator": "Milano 261, carta 17, risposta 216547.",
+        "usage_note": "Grafia didattica. In la nostra nonna indica il gruppo di chi parla.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.vostra",
+      "kind": "vocabulary",
+      "position": 75,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "vostra",
+        "italian": "vostra",
+        "category": "possessivo",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈvɔs̠tra]",
+        "source_locator": "Milano 261, carta 22, risposta 266124.",
+        "usage_note": "Grafia didattica. In la vostra neuda indica il gruppo a cui ci si rivolge.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.voster",
+      "kind": "vocabulary",
+      "position": 76,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "voster",
+        "italian": "vostro, vostri",
+        "category": "possessivo",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈvɔs̠ter]",
+        "source_locator": "Milano 261, carta 21, risposta 265943.",
+        "usage_note": "Grafia didattica. In el voster neud e i voster neud resta uguale al plurale.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.neud",
+      "kind": "vocabulary",
+      "position": 77,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "neud",
+        "italian": "nipote, nipoti",
+        "category": "nome",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ne̞ˈuːd]",
+        "source_locator": "Milano 261, carta 21, risposta 265943.",
+        "usage_note": "Grafia didattica. Nella coppia della carta 21 il numero si riconosce dall’articolo.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "lesson.02.nostra-e-vostra",
+      "kind": "lesson",
+      "position": 18,
+      "published": true,
+      "parent_id": "unit.02",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Distinguere nostra e vostra",
+        "objective": "Scegli il possessivo in base a chi parla e a chi ascolta.",
+        "theory": "Tu e tuo fratello mostrate una foto di famiglia. Per indicare la nonna che avete in comune dite «la nostra nonna». Un amico che si rivolge a voi usa invece vostra per parlare di una persona della vostra famiglia. Nelle due risposte milanesi il possessivo sta tra la e il nome. Usiamo grafie didattiche ricavate dalle trascrizioni AIS.",
+        "examples": [
+          {
+            "milanese": "la nostra nonna",
+            "italian": "la nostra nonna (carta 17)"
+          },
+          {
+            "milanese": "la vostra neuda",
+            "italian": "la vostra nipote (carta 22)"
+          }
+        ],
+        "pronunciation": "In [ˈnɔs̠trɐ] e [ˈvɔs̠tra] la o è aperta e accentata. Per distinguere i possessivi fai attenzione alla consonante iniziale. Neuda [neˈuːdɐ] ha l’accento sulla u.",
+        "summary": "Nostra include chi parla. Vostra rimanda alle persone a cui si parla.",
+        "vocabulary_ids": [
+          "word.nostra",
+          "word.vostra"
+        ],
+        "exercise_ids": [
+          "lesson.02.nostra-e-vostra.01",
+          "lesson.02.nostra-e-vostra.02",
+          "lesson.02.nostra-e-vostra.03",
+          "lesson.02.nostra-e-vostra.04",
+          "lesson.02.nostra-e-vostra.05",
+          "lesson.02.nostra-e-vostra.06",
+          "lesson.02.nostra-e-vostra.07",
+          "lesson.02.nostra-e-vostra.08",
+          "lesson.02.nostra-e-vostra.09",
+          "lesson.02.nostra-e-vostra.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.nostra-e-vostra.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.02.nostra-e-vostra",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Tu e tua sorella presentate insieme la nonna. Quale gruppo scegliete?",
+        "answers": [
+          "la nostra nonna"
+        ],
+        "explanation": "Chi presenta la nonna è parte del gruppo.",
+        "vocabulary_ids": [
+          "word.nostra",
+          "word.vostra"
+        ],
+        "options": [
+          "la vostra nonna",
+          "la nostra nonna",
+          "la nonna vostra"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.nostra-e-vostra.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.02.nostra-e-vostra",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «la vostra neuda».",
+        "answers": [
+          "la vostra nipote",
+          "vostra nipote"
+        ],
+        "explanation": "Neuda indica qui una nipote.",
+        "vocabulary_ids": [
+          "word.nostra",
+          "word.vostra"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.nostra-e-vostra.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.02.nostra-e-vostra",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Parli a due nonni della loro nipote. Completa «la ___ neuda».",
+        "answers": [
+          "vostra"
+        ],
+        "explanation": "Ti rivolgi ai due nonni insieme.",
+        "vocabulary_ids": [
+          "word.nostra",
+          "word.vostra"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.nostra-e-vostra.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.02.nostra-e-vostra",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi il gruppo della carta 17.",
+        "answers": [
+          "la nostra nonna"
+        ],
+        "explanation": "Il possessivo precede il nome.",
+        "vocabulary_ids": [
+          "word.nostra",
+          "word.vostra"
+        ],
+        "tokens": [
+          "nonna",
+          "la",
+          "nostra"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.nostra-e-vostra.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.02.nostra-e-vostra",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale suono distingue subito vostra da nostra?",
+        "answers": [
+          "[v]"
+        ],
+        "explanation": "La prima consonante di vostra è [v].",
+        "vocabulary_ids": [
+          "word.nostra",
+          "word.vostra"
+        ],
+        "options": [
+          "[s̠]",
+          "[ɔ]",
+          "[v]"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.nostra-e-vostra.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.02.nostra-e-vostra",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Due persone dicono «la nostra nonna». Chi è incluso in nostra?",
+        "answers": [
+          "Chi parla."
+        ],
+        "explanation": "Nostra comprende chi pronuncia la frase.",
+        "vocabulary_ids": [
+          "word.nostra",
+          "word.vostra"
+        ],
+        "options": [
+          "Chi parla.",
+          "Solo chi ascolta.",
+          "Solo la nonna."
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.nostra-e-vostra.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.02.nostra-e-vostra",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Riscrivi «la nostra neuda» dal punto di vista di un amico che si rivolge a voi.",
+        "answers": [
+          "la vostra neuda"
+        ],
+        "explanation": "Cambia il possessivo. Articolo e nome restano uguali.",
+        "vocabulary_ids": [
+          "word.nostra",
+          "word.vostra"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.nostra-e-vostra.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.02.nostra-e-vostra",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Dove cade l’accento di neuda nella risposta milanese?",
+        "answers": [
+          "Sulla u."
+        ],
+        "explanation": "[neˈuːdɐ] ha la seconda sillaba accentata.",
+        "vocabulary_ids": [
+          "word.nostra",
+          "word.vostra"
+        ],
+        "options": [
+          "Sulla e.",
+          "Sulla u.",
+          "Sulla a."
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.nostra-e-vostra.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.02.nostra-e-vostra",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Quale parola segue la in «la nostra nonna»?",
+        "answers": [
+          "nostra"
+        ],
+        "explanation": "Il possessivo occupa la posizione centrale.",
+        "vocabulary_ids": [
+          "word.nostra",
+          "word.vostra"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.nostra-e-vostra.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.02.nostra-e-vostra",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Tua sorella dice agli amici «la nostra nonna». Gli amici si rivolgono a voi due. Quale possessivo useranno per la stessa nonna?",
+        "answers": [
+          "vostra"
+        ],
+        "explanation": "Gli amici ora parlano della nonna di voi due.",
+        "vocabulary_ids": [
+          "word.nostra",
+          "word.vostra"
+        ],
+        "options": [
+          "nostra",
+          "mia",
+          "vostra"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.el-voster-i-voster",
+      "kind": "lesson",
+      "position": 19,
+      "published": true,
+      "parent_id": "unit.02",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Dal singolare al plurale con voster",
+        "objective": "Usa el e i per distinguere un nipote da più nipoti.",
+        "theory": "Nella carta 21 di Milano trovi due gruppi quasi identici. Leggili coprendo la prima parola. Rimane sempre «voster neud». Scopri l’articolo e puoi capire di quante persone si parla. La carta 22 mostra anche il femminile singolare «la vostra neuda». Le grafie sono didattiche.",
+        "examples": [
+          {
+            "milanese": "el voster neud",
+            "italian": "il vostro nipote"
+          },
+          {
+            "milanese": "i voster neud",
+            "italian": "i vostri nipoti"
+          },
+          {
+            "milanese": "la vostra neuda",
+            "italian": "la vostra nipote"
+          }
+        ],
+        "pronunciation": "In [ˈvɔs̠ter ne̞ˈuːd] senti una o aperta in voster. Il segno ː indica la durata della u in neud. La trascrizione è identica nei due gruppi dopo l’articolo.",
+        "summary": "El voster neud indica un nipote. I voster neud ne indica più di uno.",
+        "vocabulary_ids": [
+          "word.voster",
+          "word.neud",
+          "word.vostra"
+        ],
+        "exercise_ids": [
+          "lesson.02.el-voster-i-voster.01",
+          "lesson.02.el-voster-i-voster.02",
+          "lesson.02.el-voster-i-voster.03",
+          "lesson.02.el-voster-i-voster.04",
+          "lesson.02.el-voster-i-voster.05",
+          "lesson.02.el-voster-i-voster.06",
+          "lesson.02.el-voster-i-voster.07",
+          "lesson.02.el-voster-i-voster.08",
+          "lesson.02.el-voster-i-voster.09",
+          "lesson.02.el-voster-i-voster.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.el-voster-i-voster.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.02.el-voster-i-voster",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale espressione indica più nipoti?",
+        "answers": [
+          "i voster neud"
+        ],
+        "explanation": "I segnala il plurale.",
+        "vocabulary_ids": [
+          "word.voster",
+          "word.neud",
+          "word.vostra"
+        ],
+        "options": [
+          "el voster neud",
+          "la vostra neuda",
+          "i voster neud"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.el-voster-i-voster.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.02.el-voster-i-voster",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «el voster neud».",
+        "answers": [
+          "il vostro nipote",
+          "vostro nipote"
+        ],
+        "explanation": "El indica il singolare.",
+        "vocabulary_ids": [
+          "word.voster",
+          "word.neud",
+          "word.vostra"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.el-voster-i-voster.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.02.el-voster-i-voster",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa al plurale «___ voster neud».",
+        "answers": [
+          "i"
+        ],
+        "explanation": "Al plurale i prende il posto di el.",
+        "vocabulary_ids": [
+          "word.voster",
+          "word.neud",
+          "word.vostra"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.el-voster-i-voster.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.02.el-voster-i-voster",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi «il vostro nipote».",
+        "answers": [
+          "el voster neud"
+        ],
+        "explanation": "El precede il possessivo voster.",
+        "vocabulary_ids": [
+          "word.voster",
+          "word.neud",
+          "word.vostra"
+        ],
+        "tokens": [
+          "neud",
+          "voster",
+          "el"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.el-voster-i-voster.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.02.el-voster-i-voster",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale parte resta uguale passando dal singolare al plurale nella carta 21?",
+        "answers": [
+          "voster neud"
+        ],
+        "explanation": "Cambia solo l’articolo iniziale.",
+        "vocabulary_ids": [
+          "word.voster",
+          "word.neud",
+          "word.vostra"
+        ],
+        "options": [
+          "el voster",
+          "voster neud",
+          "i voster"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.el-voster-i-voster.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.02.el-voster-i-voster",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Volgi al plurale «el voster neud».",
+        "answers": [
+          "i voster neud"
+        ],
+        "explanation": "Il nome neud rimane invariato.",
+        "vocabulary_ids": [
+          "word.voster",
+          "word.neud",
+          "word.vostra"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.el-voster-i-voster.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.02.el-voster-i-voster",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Leggi solo «voster neud». Puoi stabilire il numero dalla carta 21?",
+        "answers": [
+          "No, serve l’articolo."
+        ],
+        "explanation": "Entrambe le risposte terminano con queste parole.",
+        "vocabulary_ids": [
+          "word.voster",
+          "word.neud",
+          "word.vostra"
+        ],
+        "options": [
+          "Sì, è singolare.",
+          "No, serve l’articolo.",
+          "Sì, è plurale."
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.el-voster-i-voster.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.02.el-voster-i-voster",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «el ___ neud» con il possessivo che significa «vostro».",
+        "answers": [
+          "voster"
+        ],
+        "explanation": "Voster si usa qui anche al singolare.",
+        "vocabulary_ids": [
+          "word.voster",
+          "word.neud",
+          "word.vostra"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.el-voster-i-voster.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.02.el-voster-i-voster",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale forma corrisponde a «la vostra nipote»?",
+        "answers": [
+          "la vostra neuda"
+        ],
+        "explanation": "Nella carta 22 il nome termina in a.",
+        "vocabulary_ids": [
+          "word.voster",
+          "word.neud",
+          "word.vostra"
+        ],
+        "options": [
+          "la vostra neuda",
+          "i voster neud",
+          "el voster neud"
+        ]
+      }
+    },
+    {
+      "id": "lesson.02.el-voster-i-voster.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.02.el-voster-i-voster",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Nella foto ora resta un solo nipote. Riscrivi «i voster neud» al singolare.",
+        "answers": [
+          "el voster neud"
+        ],
+        "explanation": "El segnala che si tratta di una sola persona.",
+        "vocabulary_ids": [
+          "word.voster",
+          "word.neud",
+          "word.vostra"
+        ]
+      }
     }
   ]
 }

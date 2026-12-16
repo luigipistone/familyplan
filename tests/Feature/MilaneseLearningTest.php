@@ -220,8 +220,8 @@ class MilaneseLearningTest extends TestCase
         $this->assertCount(44, array_filter($historical, fn ($record) => str_starts_with($record['id'], 'historical.cherubini.')));
         $this->assertSame($counts['vocabulary'] - count($historical), $report['curriculum_counts']['vocabulary']);
         $this->assertFalse($report['ready']);
-        $this->assertSame(17, $counts['lesson']);
-        $this->assertSame(16, $report['curriculum_counts']['lesson']);
+        $this->assertSame(19, $counts['lesson']);
+        $this->assertSame(18, $report['curriculum_counts']['lesson']);
         $this->assertSame(1, $report['curriculum_counts']['unit_test']);
         $this->assertSame([
             'L’unità unit.02 deve contenere 10 lezioni complete.',
@@ -315,6 +315,15 @@ class MilaneseLearningTest extends TestCase
                 'perchè', 'come mai taci', 'te', ['Perchè', 'te', 'taset?'], '[in ˈdue te veː]',
                 ['Perchè te taset?' => 'Il motivo', '[in ˈdue te veː]' => 'La destinazione'],
                 'true', 'A chi ascolta.', '[ɛ], una e aperta.', 'taset',
+            ],
+            'lesson.02.nostra-e-vostra' => [
+                'la nostra nonna', 'vostra nipote', 'vostra', ['la', 'nostra', 'nonna'],
+                '[v]', 'Chi parla.', 'la vostra neuda', 'Sulla u.', 'nostra', 'vostra',
+            ],
+            'lesson.02.el-voster-i-voster' => [
+                'i voster neud', 'il vostro nipote', 'i', ['el', 'voster', 'neud'],
+                'voster neud', 'i voster neud', 'No, serve l’articolo.', 'voster',
+                'la vostra neuda', 'el voster neud',
             ],
         ];
         $this->getJson(route('milanese.data'))
