@@ -9125,6 +9125,879 @@
           "Lü el dòrma?"
         ]
       }
+    },
+    {
+      "id": "unit.03",
+      "kind": "unit",
+      "position": 3,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Numeri, giorni, mesi e orari",
+        "description": "Impara a contare e a riconoscere le quantità nelle espressioni di tempo."
+      }
+    },
+    {
+      "id": "word.vun",
+      "kind": "vocabulary",
+      "position": 81,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "vün",
+        "italian": "uno",
+        "category": "numerale",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[vʏ̃ː]",
+        "source_locator": "Milano 261, carta 284, risposta 250813.",
+        "usage_note": "Grafia didattica. La vocale è nasalizzata.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.voeuna",
+      "kind": "vocabulary",
+      "position": 82,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "voeuna",
+        "italian": "una",
+        "category": "numerale",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈvøˑnɐ]",
+        "source_locator": "Milano 261, carta 284, risposta 250813.",
+        "usage_note": "Grafia didattica. Seconda forma della risposta per uno.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.du",
+      "kind": "vocabulary",
+      "position": 83,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "dü",
+        "italian": "due",
+        "category": "numerale",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[dʏː]",
+        "source_locator": "Milano 261, carta 284, risposta 251016 e carta 47, risposta 257341.",
+        "usage_note": "Grafia didattica. In dü òmen, «due uomini».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.do",
+      "kind": "vocabulary",
+      "position": 84,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "dò",
+        "italian": "due",
+        "category": "numerale",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[dɔ]",
+        "source_locator": "Milano 261, carta 284, risposta 251016 e carta 48, risposta 257520.",
+        "usage_note": "Grafia didattica. In dò donn, «due donne».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.tri",
+      "kind": "vocabulary",
+      "position": 85,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "tri",
+        "italian": "tre",
+        "category": "numerale",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[triː]",
+        "source_locator": "Milano 261, carta 285, risposta 251224.",
+        "usage_note": "Grafia didattica. Prima forma della risposta per tre.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.tre",
+      "kind": "vocabulary",
+      "position": 86,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "trè",
+        "italian": "tre",
+        "category": "numerale",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[trɛː]",
+        "source_locator": "Milano 261, carta 285, risposta 251224.",
+        "usage_note": "Grafia didattica. Seconda forma della risposta per tre.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.quater",
+      "kind": "vocabulary",
+      "position": 87,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "quater",
+        "italian": "quattro",
+        "category": "numerale",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈkwater]",
+        "source_locator": "Milano 261, carta 285, risposta 251432.",
+        "usage_note": "Grafia didattica. Accento sulla prima sillaba.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "lesson.03.uno-e-due",
+      "kind": "lesson",
+      "position": 23,
+      "published": true,
+      "parent_id": "unit.03",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Contare fino a due",
+        "objective": "Riconosci le forme di uno e scegli come dire due davanti a òmen e donn.",
+        "theory": "La carta 284 di Milano riporta due forme per ciascun numero. Per uno trovi vün e voeuna, per due trovi dü e dò. Per ricordare la seconda coppia guarda chi stai contando. Nelle carte 47 e 48 trovi dü con òmen e dò con donn. Usiamo grafie didattiche per leggere le trascrizioni.",
+        "examples": [
+          {
+            "milanese": "vün, voeuna",
+            "italian": "uno, una"
+          },
+          {
+            "milanese": "dü òmen",
+            "italian": "due uomini"
+          },
+          {
+            "milanese": "dò donn",
+            "italian": "due donne"
+          }
+        ],
+        "pronunciation": "Per la ü di dü arrotonda le labbra come per una u mentre provi a dire i. La ò di dò è aperta. In voeuna [ˈvøˑnɐ] le lettere oeu indicano un solo suono vocalico.",
+        "summary": "Vün e voeuna indicano una sola unità. Per due ricorda le coppie dü òmen e dò donn.",
+        "vocabulary_ids": [
+          "word.vun",
+          "word.voeuna",
+          "word.du",
+          "word.do"
+        ],
+        "exercise_ids": [
+          "lesson.03.uno-e-due.01",
+          "lesson.03.uno-e-due.02",
+          "lesson.03.uno-e-due.03",
+          "lesson.03.uno-e-due.04",
+          "lesson.03.uno-e-due.05",
+          "lesson.03.uno-e-due.06",
+          "lesson.03.uno-e-due.07",
+          "lesson.03.uno-e-due.08",
+          "lesson.03.uno-e-due.09",
+          "lesson.03.uno-e-due.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.uno-e-due.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.03.uno-e-due",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale numero indica vün?",
+        "answers": [
+          "Uno."
+        ],
+        "explanation": "Vün è la prima forma della carta 284.",
+        "vocabulary_ids": [
+          "word.vun",
+          "word.voeuna",
+          "word.du",
+          "word.do"
+        ],
+        "options": [
+          "Due.",
+          "Uno.",
+          "Tre."
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.uno-e-due.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.03.uno-e-due",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «dü òmen».",
+        "answers": [
+          "due uomini",
+          "2 uomini"
+        ],
+        "explanation": "Òmen significa uomini.",
+        "vocabulary_ids": [
+          "word.vun",
+          "word.voeuna",
+          "word.du",
+          "word.do"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.uno-e-due.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.03.uno-e-due",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «___ donn» per indicare due donne.",
+        "answers": [
+          "dò",
+          "do"
+        ],
+        "explanation": "La carta 48 riporta [dɔ dɔˑn].",
+        "vocabulary_ids": [
+          "word.vun",
+          "word.voeuna",
+          "word.du",
+          "word.do"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.uno-e-due.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.03.uno-e-due",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale forma corrisponde a «una» nella coppia della lezione?",
+        "answers": [
+          "voeuna"
+        ],
+        "explanation": "Voeuna è la seconda forma accanto a vün.",
+        "vocabulary_ids": [
+          "word.vun",
+          "word.voeuna",
+          "word.du",
+          "word.do"
+        ],
+        "options": [
+          "dü",
+          "dò",
+          "voeuna"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.uno-e-due.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.03.uno-e-due",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina le quantità alle persone contate.",
+        "answers": [
+          {
+            "dò donn": "due donne",
+            "dü òmen": "due uomini"
+          }
+        ],
+        "explanation": "Cambia la forma del numero, ma la quantità resta due.",
+        "vocabulary_ids": [
+          "word.vun",
+          "word.voeuna",
+          "word.du",
+          "word.do"
+        ],
+        "pairs": [
+          {
+            "left": "dò donn"
+          },
+          {
+            "left": "dü òmen"
+          }
+        ],
+        "right_options": [
+          "due uomini",
+          "due donne"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.uno-e-due.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.03.uno-e-due",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi la forma di «due» che precede òmen.",
+        "answers": [
+          "dü"
+        ],
+        "explanation": "La carta 47 riporta [dʏ ˈɔmɛn].",
+        "vocabulary_ids": [
+          "word.vun",
+          "word.voeuna",
+          "word.du",
+          "word.do"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.uno-e-due.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.03.uno-e-due",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale gruppo contiene una o aperta nel numerale?",
+        "answers": [
+          "dò donn"
+        ],
+        "explanation": "Dò si pronuncia [dɔ].",
+        "vocabulary_ids": [
+          "word.vun",
+          "word.voeuna",
+          "word.du",
+          "word.do"
+        ],
+        "options": [
+          "dò donn",
+          "dü òmen",
+          "vün"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.uno-e-due.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.03.uno-e-due",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «dò donn».",
+        "answers": [
+          "due donne",
+          "2 donne"
+        ],
+        "explanation": "Dò significa due davanti a donn.",
+        "vocabulary_ids": [
+          "word.vun",
+          "word.voeuna",
+          "word.du",
+          "word.do"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.uno-e-due.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.03.uno-e-due",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale coppia indica sempre la quantità 1?",
+        "answers": [
+          "vün e voeuna"
+        ],
+        "explanation": "Entrambe le forme corrispondono al primo numero.",
+        "vocabulary_ids": [
+          "word.vun",
+          "word.voeuna",
+          "word.du",
+          "word.do"
+        ],
+        "options": [
+          "dü e dò",
+          "vün e dü",
+          "vün e voeuna"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.uno-e-due.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.03.uno-e-due",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi «due donne» usando le due parole della lezione.",
+        "answers": [
+          "dò donn",
+          "do donn"
+        ],
+        "explanation": "Il numerale dò precede il nome donn.",
+        "vocabulary_ids": [
+          "word.vun",
+          "word.voeuna",
+          "word.du",
+          "word.do"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.tre-e-quattro",
+      "kind": "lesson",
+      "position": 24,
+      "published": true,
+      "parent_id": "unit.03",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Arrivare a quattro",
+        "objective": "Riconosci due forme per tre e conta fino a quattro.",
+        "theory": "Nella carta 285 di Milano la risposta per tre contiene tri e trè. Valgono entrambi 3. La risposta per quattro è quater. Per contare in ordine segui la sequenza didattica vün, dü, tri, quater. Le grafie sono adattate dalle trascrizioni.",
+        "examples": [
+          {
+            "milanese": "tri, trè",
+            "italian": "due forme per tre"
+          },
+          {
+            "milanese": "quater",
+            "italian": "quattro"
+          },
+          {
+            "milanese": "vün, dü, tri, quater",
+            "italian": "uno, due, tre, quattro"
+          }
+        ],
+        "pronunciation": "In [triː] e [trɛː] il segno ː indica una vocale lunga. Trè ha una e aperta. In quater [ˈkwater] la prima sillaba è accentata.",
+        "summary": "Tri e trè occupano lo stesso posto nel conteggio. Dopo il tre viene quater.",
+        "vocabulary_ids": [
+          "word.tri",
+          "word.tre",
+          "word.quater",
+          "word.vun",
+          "word.du"
+        ],
+        "exercise_ids": [
+          "lesson.03.tre-e-quattro.01",
+          "lesson.03.tre-e-quattro.02",
+          "lesson.03.tre-e-quattro.03",
+          "lesson.03.tre-e-quattro.04",
+          "lesson.03.tre-e-quattro.05",
+          "lesson.03.tre-e-quattro.06",
+          "lesson.03.tre-e-quattro.07",
+          "lesson.03.tre-e-quattro.08",
+          "lesson.03.tre-e-quattro.09",
+          "lesson.03.tre-e-quattro.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.tre-e-quattro.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.03.tre-e-quattro",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Hai contato tre oggetti. Quale forma puoi usare?",
+        "answers": [
+          "tri"
+        ],
+        "explanation": "Tri corrisponde a 3.",
+        "vocabulary_ids": [
+          "word.tri",
+          "word.tre",
+          "word.quater",
+          "word.vun",
+          "word.du"
+        ],
+        "options": [
+          "quater",
+          "tri",
+          "dü"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.tre-e-quattro.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.03.tre-e-quattro",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci quater in italiano in lettere.",
+        "answers": [
+          "quattro"
+        ],
+        "explanation": "La seconda risposta della carta 285 indica quattro.",
+        "vocabulary_ids": [
+          "word.tri",
+          "word.tre",
+          "word.quater",
+          "word.vun",
+          "word.du"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.tre-e-quattro.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.03.tre-e-quattro",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa con la forma di tre che termina in i. Vün, dü, ___, quater.",
+        "answers": [
+          "tri"
+        ],
+        "explanation": "La vocale finale di tri è una i lunga.",
+        "vocabulary_ids": [
+          "word.tri",
+          "word.tre",
+          "word.quater",
+          "word.vun",
+          "word.du"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.tre-e-quattro.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.03.tre-e-quattro",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Metti i numeri in ordine crescente.",
+        "answers": [
+          "vün dü tri quater"
+        ],
+        "explanation": "La sequenza va da uno a quattro.",
+        "vocabulary_ids": [
+          "word.tri",
+          "word.tre",
+          "word.quater",
+          "word.vun",
+          "word.du"
+        ],
+        "tokens": [
+          "tri",
+          "vün",
+          "quater",
+          "dü"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.tre-e-quattro.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.03.tre-e-quattro",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale numero ha la stessa quantità di tri?",
+        "answers": [
+          "trè"
+        ],
+        "explanation": "Trè è la seconda forma per 3.",
+        "vocabulary_ids": [
+          "word.tri",
+          "word.tre",
+          "word.quater",
+          "word.vun",
+          "word.du"
+        ],
+        "options": [
+          "vün",
+          "dü",
+          "trè"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.tre-e-quattro.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.03.tre-e-quattro",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina ogni forma alla cifra corrispondente.",
+        "answers": [
+          {
+            "dü": "2",
+            "trè": "3",
+            "quater": "4"
+          }
+        ],
+        "explanation": "Dü vale due, trè vale tre e quater vale quattro.",
+        "vocabulary_ids": [
+          "word.tri",
+          "word.tre",
+          "word.quater",
+          "word.vun",
+          "word.du"
+        ],
+        "pairs": [
+          {
+            "left": "dü"
+          },
+          {
+            "left": "trè"
+          },
+          {
+            "left": "quater"
+          }
+        ],
+        "right_options": [
+          "4",
+          "3",
+          "2"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.tre-e-quattro.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.03.tre-e-quattro",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Dove cade l’accento in quater?",
+        "answers": [
+          "Su qua."
+        ],
+        "explanation": "[ˈkwater] ha l’accento sulla prima sillaba.",
+        "vocabulary_ids": [
+          "word.tri",
+          "word.tre",
+          "word.quater",
+          "word.vun",
+          "word.du"
+        ],
+        "options": [
+          "Su qua.",
+          "Su ter."
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.tre-e-quattro.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.03.tre-e-quattro",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi in milanese il numero che viene dopo trè.",
+        "answers": [
+          "quater"
+        ],
+        "explanation": "Dopo il tre viene il quattro.",
+        "vocabulary_ids": [
+          "word.tri",
+          "word.tre",
+          "word.quater",
+          "word.vun",
+          "word.du"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.tre-e-quattro.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.03.tre-e-quattro",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Conta a ritroso dal quattro all’uno.",
+        "answers": [
+          "quater trè dü vün"
+        ],
+        "explanation": "Si scende di una unità a ogni passo.",
+        "vocabulary_ids": [
+          "word.tri",
+          "word.tre",
+          "word.quater",
+          "word.vun",
+          "word.du"
+        ],
+        "tokens": [
+          "dü",
+          "vün",
+          "quater",
+          "trè"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.tre-e-quattro.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.03.tre-e-quattro",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Hai quattro gettoni e ne togli uno. Scrivi in milanese quanti ne restano.",
+        "answers": [
+          "tri",
+          "trè",
+          "tre"
+        ],
+        "explanation": "Restano tre gettoni. La carta 285 registra tri e trè.",
+        "vocabulary_ids": [
+          "word.tri",
+          "word.tre",
+          "word.quater",
+          "word.vun",
+          "word.du"
+        ]
+      }
     }
   ]
 }

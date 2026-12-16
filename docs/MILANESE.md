@@ -203,6 +203,13 @@ Estendendo la ricerca audio e video a «meneghino», «dialett milanes»,
 La descrizione identifica l’opera e l’interprete. La lettura di un testo
 letterario non permette di verificare l’uso in conversazione spontanea.
 
+Una ricerca tra audio e video di Internet Archive con «dialetto di Milano»,
+«dialetto meneghino» e «Milanese dialect» non ha restituito risultati.
+Il filtro per lingua `language:lmo OR language:Lombard` ha restituito solo
+[Nicole speaking Bresciano](https://archive.org/details/Nicole_20200908_lmo),
+già escluso per la varietà linguistica. Resta da verificare un esempio
+accessibile di conversazione spontanea nel milanese di oggi.
+
 ### Lezioni della prima unità
 
 1. **Leggere oeu e sci** introduce quattro parole e le relative indicazioni
@@ -313,6 +320,25 @@ test della prima unità. Le attestazioni AIS sono risposte a stimoli di
 un questionario.
 [Dataset AIS, reloaded](https://github.com/liri-uzh/AIS-reloaded-dataset/tree/edcd27193dfb9b6d6ba7fcfe00e79b326b613c6f)
 
+### Terza unità — Numeri, giorni, mesi e orari
+
+La prima lezione si sblocca dopo il test della seconda unità. Entrambe
+le lezioni hanno dieci esercizi e usano grafie didattiche ricavate dalle
+risposte del punto Milano 261 di *AIS, reloaded*.
+
+1. **Contare fino a due** presenta la carta 284, risposte 250813
+   (`vʏ̃ː , ˈvøˑnɐ`) e 251016 (`dʏː , dɔ`). Le carte 47 e 48 documentano
+   *dü òmen* «due uomini» (257341, `dʏ ˈɔmɛn`) e *dò donn* «due donne»
+   (257520, `dɔ dɔˑn`). La voce [vün del Wikizionario](https://it.wiktionary.org/w/index.php?oldid=3158612)
+   distingue la grafia moderna *vün* dalla classica *vun* e rimanda a
+   Franco Nicoli, *Grammatica milanese*, p. 203. Il rimando è indiretto.
+   La voce è classificata come lombarda e riporta il femminile *vüna*.
+   Per *voeuna* la lezione segue la vocale della trascrizione milanese.
+2. **Arrivare a quattro** distingue le due risposte della carta 285.
+   La riga 251224 (`triː , trɛː`) registra due forme per tre, la 251432
+   (`ˈkwater`) registra quattro. La lista da sola non stabilisce quando
+   scegliere *tri* o *trè*. Le sequenze di conteggio sono esercizi originali.
+
 ### Consultazione effettiva
 
 È stato consultato il progetto pubblico
@@ -346,10 +372,10 @@ validata.
 | Contenuto | Incluso | Obiettivo richiesto |
 | --- | ---: | ---: |
 | Voci di riferimento storico | 50 (44 Cherubini, 2 formule da Porta e 4 espressioni da Tessa) | Non sostituiscono il lessico del corso |
-| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 30 | 1.000 |
-| Unità didattiche nel catalogo | 2 complete | 12 |
-| Lezioni complete nei contenuti pilota | 20 | 120 |
-| Esercizi didattici e quesiti di verifica | 224 (200 di lezione e 24 dei test) | 1.500 |
+| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 37 | 1.000 |
+| Unità didattiche nel catalogo | 2 complete e 1 parziale | 12 |
+| Lezioni complete nei contenuti pilota | 22 | 120 |
+| Esercizi didattici e quesiti di verifica | 244 (220 di lezione e 24 dei test) | 1.500 |
 | Test di unità | 2 | 12 |
 | Schede grammaticali | 1 | 40 |
 | Modi di dire e proverbi | 0 | 100 |
@@ -408,7 +434,8 @@ in questi conteggi. Non copiarli nel catalogo o in produzione.
 
 Il catalogo è `resources/content/milanese/course.json`. Le 12 unità desiderate
 sono elencate nel piano editoriale nei metadati. Il catalogo contiene i
-record delle prime due unità, ciascuna con dieci lezioni e un test finale.
+record delle prime due unità, ciascuna con dieci lezioni e un test finale,
+e le prime due lezioni della terza unità.
 Ogni record pubblicato deve avere fonte consultata e stato di verifica.
 Le lezioni includono teoria, obiettivo, pronuncia, esempi, vocaboli e
 10–15 esercizi. Il test usa la stessa correzione e ha un’introduzione con
@@ -490,8 +517,9 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 - In Chromium con viewport mobile e database SQLite isolato, verificati
   accesso, percorso, correzione della terza lezione dell’unità 2 e sblocco
   della quarta. Le schermate di prova usano un profilo sintetico.
-- PHPUnit passa con 53 test e 926 asserzioni. Il test delle lezioni pilota usa
-  l’API del corso, verifica lo sblocco sequenziale e completa 20 lezioni e i due test finali, per 224 quesiti.
+- PHPUnit passa con 53 test e 980 asserzioni. Il test delle lezioni pilota usa
+  l’API del corso, verifica lo sblocco sequenziale e completa 22 lezioni e i due test finali, per 244 quesiti.
 - `milanese:verify-course` restituisce il codice 1 previsto per il corso
-  incompleto. Entrambe le unità superano il controllo di struttura.
-  Nel corso restano 100 lezioni e 10 test finali.
+  incompleto. Le prime due unità superano il controllo di struttura.
+  Alla terza mancano otto lezioni e il test finale.
+  Nel corso restano 98 lezioni e 10 test finali.
