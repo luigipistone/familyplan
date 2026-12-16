@@ -3,7 +3,7 @@
 **PR di lavoro, non pronta per il merge o per l’attivazione in produzione.**
 Il percorso pilota comprende **120 lezioni e 12 test finali**. Tutte le
 unità sono percorribili. Restano da ampliare il lessico, le schede
-grammaticali, i modi di dire e i dialoghi. Le grafie didattiche e le
+grammaticali e i modi di dire. Le grafie didattiche e le
 risposte ammesse richiedono ancora una revisione linguistica.
 Nessun merge/deploy o modifica di utenti/configurazioni/dati di produzione è
 stato eseguito. Il branch è `codex/imparem-milanese`.
@@ -281,6 +281,12 @@ e «mercati». I soli tre risultati sono opere di Delio Tessa,
 [El caval de bara](https://archive.org/details/2021-06-26-tessa-delio-el-caval-de-bara-acg-pul-amplif-001)
 e [De là del mur](https://archive.org/details/delio-tessa-de-la-del-mur).
 I metadati non documentano una conversazione spontanea contemporanea.
+
+Un’ulteriore ricerca nei metadati audio e video di Internet Archive
+ha combinato «dialetto milanese» o «in milanese» con «chiacchierata»,
+«telefonata», «dialogo», «conversazione» o «intervista». La ricerca
+non ha restituito risultati. Resta aperta la verifica di uno scambio
+spontaneo fra parlanti della città.
 
 ### Lezioni della prima unità
 
@@ -718,6 +724,26 @@ di lettura sono didattiche. Queste citazioni documentano l’uso letterario
 e proverbiale dell’epoca. La loro diffusione nel parlato odierno resta da
 verificare.
 
+### Dizionario e dialoghi di approfondimento
+
+La sezione Dialoghi comprende lo scambio iniziale, i dieci dell’unità 11
+e 39 nuove scene indipendenti di tre turni ciascuna. Le scene si possono
+usare a coppie. Leggere la situazione, coprire la seconda battuta e
+provare a rispondere prima di confrontare le due versioni.
+
+Le 75 nuove voci del dizionario riguardano animali e campagna, tempo
+atmosferico, salute, casa e lettura, cucina e spesa, reazioni e richieste.
+Ogni scheda riporta la trascrizione IPA della risposta selezionata e il
+riferimento alla carta di *AIS, reloaded*. La grafia è didattica.
+
+Per esempio, in **I primi fiocchi** la domanda sul tempo riprende la
+risposta 147362, *Fiòca!* la 159674 e *la fiòca* la 162430. Il verbo
+e il nome si distinguono nel contesto. L’invito *Varda!* viene dalla
+risposta 245980. La sequenza e la punteggiatura sono redazionali.
+In ogni nuova scena `vocabulary_ids` rimanda alle voci usate e
+`source_locator` riunisce i riferimenti. Nessuna scena è presentata
+come trascrizione di una conversazione registrata.
+
 ### Consultazione effettiva
 
 È stato consultato il progetto pubblico
@@ -751,14 +777,14 @@ validata.
 | Contenuto | Incluso | Obiettivo richiesto |
 | --- | ---: | ---: |
 | Voci di riferimento storico | 50 (44 Cherubini, 2 formule da Porta e 4 espressioni da Tessa) | Non sostituiscono il lessico del corso |
-| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 363 | 1.000 |
+| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 438 | 1.000 |
 | Unità didattiche nel catalogo | 12 complete | 12 |
 | Lezioni complete nei contenuti pilota | 120 | 120 |
 | Esercizi didattici e quesiti di verifica | 1.506 (1.362 di lezione e 144 dei test) | 1.500 |
 | Test di unità | 12 | 12 |
 | Schede grammaticali | 21 | 40 |
 | Modi di dire e proverbi | 12 | 100 |
-| Dialoghi | 11 | 50 |
+| Dialoghi | 50 | 50 |
 | Audio autentici integrati | 0 | Solo se legalmente verificati |
 
 I dati sintetici nei test e nel database SQLite isolato del browser sono
@@ -862,8 +888,8 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
    edizione, pagina o lemma, URL, licenza e ambito per ogni materiale.
 2. Verificare la scelta grafica del progetto pilota con ulteriori fonti e
    mantenere esplicita la provenienza delle varianti.
-3. Aggiungere e verificare 637 voci di lessico, 19 schede grammaticali,
-   88 modi di dire o proverbi e 39 dialoghi per raggiungere gli obiettivi.
+3. Aggiungere e verificare 562 voci di lessico, 19 schede grammaticali e
+   88 modi di dire o proverbi per raggiungere gli obiettivi.
 4. Rivedere sequenza, prerequisiti, ambiguità dei distrattori, alternative corrette
    e adeguatezza al principiante. La verifica automatica non sostituisce questa
    revisione linguistica.
@@ -894,10 +920,10 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 - In Chromium con viewport mobile e database SQLite isolato, verificati
   accesso, percorso, correzione della terza lezione dell’unità 2 e sblocco
   della quarta. Le schermate di prova usano un profilo sintetico.
-- PHPUnit passa con 53 test e 4.906 asserzioni. Il test via API percorre
+- PHPUnit passa con 54 test e 5.218 asserzioni. Il test via API percorre
   120 lezioni e 12 verifiche, controlla i blocchi fra le tappe e risponde
   a 1.506 quesiti. Per le nuove lezioni usa le soluzioni del catalogo e
   controlla separatamente la prima risposta di ciascun nuovo test finale.
   Questa prova verifica il funzionamento del percorso.
 - `milanese:verify-course` segnala zero errori di integrità e restituisce
-  codice 1 per le quattro categorie ancora sotto soglia.
+  codice 1 per le tre categorie ancora sotto soglia.

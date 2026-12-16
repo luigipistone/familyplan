@@ -232,6 +232,26 @@ class MilaneseLearningTest extends TestCase
         }
     }
 
+    public function test_dialogues_are_distinct_and_reference_published_words(): void
+    {
+        $records = collect((new ContentImporter)->read()['records'])->where('published', true)->keyBy('id');
+        $dialogues = $records->where('kind', 'dialogue');
+        $this->assertGreaterThanOrEqual(50, $dialogues->count());
+        $this->assertCount($dialogues->count(), $dialogues->unique(fn ($row) => array_column($row['body']['lines'], 'milanese')));
+
+        foreach ($dialogues as $id => $dialogue) {
+            $body = $dialogue['body'];
+            $this->assertGreaterThanOrEqual(2, count(array_unique(array_column($body['lines'], 'speaker'))), $id);
+            if (str_starts_with($id, 'dialogue.scena.')) {
+                $this->assertNotEmpty($body['source_locator'], $id);
+                $this->assertNotEmpty($body['vocabulary_ids'], $id);
+                foreach ($body['vocabulary_ids'] as $word) {
+                    $this->assertSame('vocabulary', $records[$word]['kind'] ?? null, $id);
+                }
+            }
+        }
+    }
+
     public function test_pilot_lessons_can_be_completed_in_sequence_through_the_course_api(): void
     {
         $importer = new ContentImporter;

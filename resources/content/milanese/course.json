@@ -60820,6 +60820,3227 @@
         ]
       },
       "parent_id": "lesson.12.test-finale"
+    },
+    {
+      "id": "word.ais.63390",
+      "kind": "vocabulary",
+      "position": 414,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Che bel can!",
+        "italian": "Che bel cane!",
+        "register": "risposta orale a questionario",
+        "category": "Animali e campagna",
+        "scope": "curriculum",
+        "pronunciation": "[ke bɛl kãː]",
+        "source_locator": "Milano 261, carta 1103, risposta 63390.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.63873",
+      "kind": "vocabulary",
+      "position": 415,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "L’è tò?",
+        "italian": "È tuo?",
+        "register": "risposta orale a questionario",
+        "category": "Animali e campagna",
+        "scope": "curriculum",
+        "pronunciation": "[l ɛ tɔː]",
+        "source_locator": "Milano 261, carta 1106, risposta 63873.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.64357",
+      "kind": "vocabulary",
+      "position": 416,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "El sgagna?",
+        "italian": "Morde?",
+        "register": "risposta orale a questionario",
+        "category": "Animali e campagna",
+        "scope": "curriculum",
+        "pronunciation": "[el z̠ˈɡaɲa]",
+        "source_locator": "Milano 261, carta 1109, risposta 64357.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.53846",
+      "kind": "vocabulary",
+      "position": 417,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "El can el buja",
+        "italian": "Il cane abbaia",
+        "register": "risposta orale a questionario",
+        "category": "Animali e campagna",
+        "scope": "curriculum",
+        "pronunciation": "[el kã el ˈbujɐ]",
+        "source_locator": "Milano 261, carta 1099, risposta 53846.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.54815",
+      "kind": "vocabulary",
+      "position": 418,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el gatt",
+        "italian": "il gatto",
+        "register": "risposta orale a questionario",
+        "category": "Animali e campagna",
+        "scope": "curriculum",
+        "pronunciation": "[el ɡat]",
+        "source_locator": "Milano 261, carta 1114, risposta 54815.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.129177",
+      "kind": "vocabulary",
+      "position": 419,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el ratt",
+        "italian": "il topo",
+        "register": "risposta orale a questionario",
+        "category": "Animali e campagna",
+        "scope": "curriculum",
+        "pronunciation": "[el rat]",
+        "source_locator": "Milano 261, carta 444, risposta 129177.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.55938",
+      "kind": "vocabulary",
+      "position": 420,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "la gaina",
+        "italian": "la gallina",
+        "register": "risposta orale a questionario",
+        "category": "Animali e campagna",
+        "scope": "curriculum",
+        "pronunciation": "[la ɡaˈiːnɐ]",
+        "source_locator": "Milano 261, carta 1122, risposta 55938.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.56099",
+      "kind": "vocabulary",
+      "position": 421,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el gall",
+        "italian": "il gallo",
+        "register": "risposta orale a questionario",
+        "category": "Animali e campagna",
+        "scope": "curriculum",
+        "pronunciation": "[el ɡaˑl]",
+        "source_locator": "Milano 261, carta 1121, risposta 56099.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.140504",
+      "kind": "vocabulary",
+      "position": 422,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el nid",
+        "italian": "il nido",
+        "register": "risposta orale a questionario",
+        "category": "Animali e campagna",
+        "scope": "curriculum",
+        "pronunciation": "[el nid̥]",
+        "source_locator": "Milano 261, carta 515, risposta 140504.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.111246",
+      "kind": "vocabulary",
+      "position": 423,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "un ram",
+        "italian": "un ramo",
+        "register": "risposta orale a questionario",
+        "category": "Animali e campagna",
+        "scope": "curriculum",
+        "pronunciation": "[un ram]",
+        "source_locator": "Milano 261, carta 559, risposta 111246.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.111903",
+      "kind": "vocabulary",
+      "position": 424,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "la foeja",
+        "italian": "la foglia",
+        "register": "risposta orale a questionario",
+        "category": "Animali e campagna",
+        "scope": "curriculum",
+        "pronunciation": "[la ˈføˑja]",
+        "source_locator": "Milano 261, carta 562, risposta 111903.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.119747",
+      "kind": "vocabulary",
+      "position": 425,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el bosch",
+        "italian": "il bosco",
+        "register": "risposta orale a questionario",
+        "category": "Animali e campagna",
+        "scope": "curriculum",
+        "pronunciation": "[el bus̠k]",
+        "source_locator": "Milano 261, carta 530, risposta 119747.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.33084",
+      "kind": "vocabulary",
+      "position": 426,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el prà",
+        "italian": "il prato",
+        "register": "risposta orale a questionario",
+        "category": "Animali e campagna",
+        "scope": "curriculum",
+        "pronunciation": "[el praː]",
+        "source_locator": "Milano 261, carta 1415, risposta 33084.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.80269",
+      "kind": "vocabulary",
+      "position": 427,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el camp",
+        "italian": "il campo",
+        "register": "risposta orale a questionario",
+        "category": "Animali e campagna",
+        "scope": "curriculum",
+        "pronunciation": "[el kaːmp]",
+        "source_locator": "Milano 261, carta 1416, risposta 80269.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.33601",
+      "kind": "vocabulary",
+      "position": 428,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "la stalla",
+        "italian": "la stalla",
+        "register": "risposta orale a questionario",
+        "category": "Animali e campagna",
+        "scope": "curriculum",
+        "pronunciation": "[la s̠ˈtaˑla]",
+        "source_locator": "Milano 261, carta 1165, risposta 33601.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.37637",
+      "kind": "vocabulary",
+      "position": 429,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "La vacca l’è mungiüda",
+        "italian": "La mucca è stata munta",
+        "register": "risposta orale a questionario",
+        "category": "Animali e campagna",
+        "scope": "curriculum",
+        "pronunciation": "[la ˈvɑka l ɛ munˈdʒyːdɐ]",
+        "source_locator": "Milano 261, carta 1195, risposta 37637.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.159674",
+      "kind": "vocabulary",
+      "position": 430,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Fiòca",
+        "italian": "Nevica",
+        "register": "risposta orale a questionario",
+        "category": "Il cielo e il tempo",
+        "scope": "curriculum",
+        "pronunciation": "[ˈfjɔka]",
+        "source_locator": "Milano 261, carta 377, risposta 159674.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.162430",
+      "kind": "vocabulary",
+      "position": 431,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "la fiòca",
+        "italian": "la neve",
+        "register": "risposta orale a questionario",
+        "category": "Il cielo e il tempo",
+        "scope": "curriculum",
+        "pronunciation": "[la ˈfjɔka]",
+        "source_locator": "Milano 261, carta 378, risposta 162430.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.154970",
+      "kind": "vocabulary",
+      "position": 432,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "la pioeuva",
+        "italian": "la pioggia",
+        "register": "risposta orale a questionario",
+        "category": "Il cielo e il tempo",
+        "scope": "curriculum",
+        "pronunciation": "[la ˈpjøˑvɐ]",
+        "source_locator": "Milano 261, carta 369, risposta 154970.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.153300",
+      "kind": "vocabulary",
+      "position": 433,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "L’è piovü",
+        "italian": "È piovuto",
+        "register": "risposta orale a questionario",
+        "category": "Il cielo e il tempo",
+        "scope": "curriculum",
+        "pronunciation": "[l ɛ pjuˈʋʏˑ]",
+        "source_locator": "Milano 261, carta 367, risposta 153300.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.154569",
+      "kind": "vocabulary",
+      "position": 434,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Gh’hoo i pè masarà",
+        "italian": "Ho i piedi fradici",
+        "register": "risposta orale a questionario",
+        "category": "Il cielo e il tempo",
+        "scope": "curriculum",
+        "pronunciation": "[ɡʊ i pe mɑz̠aˈraː]",
+        "source_locator": "Milano 261, carta 1677, risposta 154569.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.159456",
+      "kind": "vocabulary",
+      "position": 435,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el vent",
+        "italian": "il vento",
+        "register": "risposta orale a questionario",
+        "category": "Il cielo e il tempo",
+        "scope": "curriculum",
+        "pronunciation": "[el vɛ̝̃ːnt]",
+        "source_locator": "Milano 261, carta 399, risposta 159456.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.156034",
+      "kind": "vocabulary",
+      "position": 436,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "la saetta",
+        "italian": "il fulmine",
+        "register": "risposta orale a questionario",
+        "category": "Il cielo e il tempo",
+        "scope": "curriculum",
+        "pronunciation": "[la s̠aˈɛˑta]",
+        "source_locator": "Milano 261, carta 393, risposta 156034.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.156925",
+      "kind": "vocabulary",
+      "position": 437,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "El tròna",
+        "italian": "Tuona",
+        "register": "risposta orale a questionario",
+        "category": "Il cielo e il tempo",
+        "scope": "curriculum",
+        "pronunciation": "[el ˈtrɔnɐ]",
+        "source_locator": "Milano 261, carta 396, risposta 156925.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.146722",
+      "kind": "vocabulary",
+      "position": 438,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "la lüna",
+        "italian": "la luna",
+        "register": "risposta orale a questionario",
+        "category": "Il cielo e il tempo",
+        "scope": "curriculum",
+        "pronunciation": "[la ˈlynɐ]",
+        "source_locator": "Milano 261, carta 361, risposta 146722.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.234715",
+      "kind": "vocabulary",
+      "position": 439,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Gh’hoo sogn",
+        "italian": "Ho sonno",
+        "register": "risposta orale a questionario",
+        "category": "Riposo e salute",
+        "scope": "curriculum",
+        "pronunciation": "[ɡu s̠ɔɲ]",
+        "source_locator": "Milano 261, carta 643, risposta 234715.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.234876",
+      "kind": "vocabulary",
+      "position": 440,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Ripòset!",
+        "italian": "Riposati!",
+        "register": "risposta orale a questionario",
+        "category": "Riposo e salute",
+        "scope": "curriculum",
+        "pronunciation": "[riˈpɔz̠et]",
+        "source_locator": "Milano 261, carta 644, risposta 234876.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.254647",
+      "kind": "vocabulary",
+      "position": 441,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Gh’hoo la fever",
+        "italian": "Ho la febbre",
+        "register": "risposta orale a questionario",
+        "category": "Riposo e salute",
+        "scope": "curriculum",
+        "pronunciation": "[ɡu la ˈfevɛ̝r]",
+        "source_locator": "Milano 261, carta 697, risposta 254647.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.265628",
+      "kind": "vocabulary",
+      "position": 442,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Sètes giò!",
+        "italian": "Siediti!",
+        "register": "risposta orale a questionario",
+        "category": "Riposo e salute",
+        "scope": "curriculum",
+        "pronunciation": "[ˈs̠ɛtez̠ dʒɔ]",
+        "source_locator": "Milano 261, carta 663, risposta 265628.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.270207",
+      "kind": "vocabulary",
+      "position": 443,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Moeuves nò!",
+        "italian": "Non muoverti!",
+        "register": "risposta orale a questionario",
+        "category": "Riposo e salute",
+        "scope": "curriculum",
+        "pronunciation": "[ˈmøvez̠ nɔː]",
+        "source_locator": "Milano 261, carta 1647, risposta 270207.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.184661",
+      "kind": "vocabulary",
+      "position": 444,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Tegn fermo!",
+        "italian": "Tieni fermo!",
+        "register": "risposta orale a questionario",
+        "category": "Riposo e salute",
+        "scope": "curriculum",
+        "pronunciation": "[tɛɲ ˈfeˑrmʊ]",
+        "source_locator": "Milano 261, carta 1620, risposta 184661.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.20761",
+      "kind": "vocabulary",
+      "position": 445,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "la man dèstra",
+        "italian": "la mano destra",
+        "register": "risposta orale a questionario",
+        "category": "Riposo e salute",
+        "scope": "curriculum",
+        "pronunciation": "[la mãːn ˈdɛs̠trɐ]",
+        "source_locator": "Milano 261, carta 148, risposta 20761.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.20600",
+      "kind": "vocabulary",
+      "position": 446,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "la man mansina",
+        "italian": "la mano sinistra",
+        "register": "risposta orale a questionario",
+        "category": "Riposo e salute",
+        "scope": "curriculum",
+        "pronunciation": "[la mãː manˈs̠inɐ]",
+        "source_locator": "Milano 261, carta 149, risposta 20600.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.19898",
+      "kind": "vocabulary",
+      "position": 447,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el brasc",
+        "italian": "il braccio",
+        "register": "risposta orale a questionario",
+        "category": "Riposo e salute",
+        "scope": "curriculum",
+        "pronunciation": "[el braˑʃ]",
+        "source_locator": "Milano 261, carta 144, risposta 19898.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.23523",
+      "kind": "vocabulary",
+      "position": 448,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el pè",
+        "italian": "il piede",
+        "register": "risposta orale a questionario",
+        "category": "Riposo e salute",
+        "scope": "curriculum",
+        "pronunciation": "[el peː]",
+        "source_locator": "Milano 261, carta 163, risposta 23523.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.269294",
+      "kind": "vocabulary",
+      "position": 449,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el coo",
+        "italian": "la testa",
+        "register": "risposta orale a questionario",
+        "category": "Riposo e salute",
+        "scope": "curriculum",
+        "pronunciation": "[el kuː]",
+        "source_locator": "Milano 261, carta 93, risposta 269294.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.11667",
+      "kind": "vocabulary",
+      "position": 450,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "la boca",
+        "italian": "la bocca",
+        "register": "risposta orale a questionario",
+        "category": "Riposo e salute",
+        "scope": "curriculum",
+        "pronunciation": "[la ˈbʊkɐ]",
+        "source_locator": "Milano 261, carta 104, risposta 11667.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.182584",
+      "kind": "vocabulary",
+      "position": 451,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el tècc",
+        "italian": "il tetto",
+        "register": "risposta orale a questionario",
+        "category": "Casa e lettura",
+        "scope": "curriculum",
+        "pronunciation": "[el tɛtʃ]",
+        "source_locator": "Milano 261, carta 864, risposta 182584.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.177916",
+      "kind": "vocabulary",
+      "position": 452,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "la scala",
+        "italian": "la scala",
+        "register": "risposta orale a questionario",
+        "category": "Casa e lettura",
+        "scope": "curriculum",
+        "pronunciation": "[la s̠ˈkalɐ]",
+        "source_locator": "Milano 261, carta 872, risposta 177916.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.181524",
+      "kind": "vocabulary",
+      "position": 453,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el paviment",
+        "italian": "il pavimento",
+        "register": "risposta orale a questionario",
+        "category": "Casa e lettura",
+        "scope": "curriculum",
+        "pronunciation": "[el paviˈmẽːnt]",
+        "source_locator": "Milano 261, carta 876, risposta 181524.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.277145",
+      "kind": "vocabulary",
+      "position": 454,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "la polver",
+        "italian": "la polvere",
+        "register": "risposta orale a questionario",
+        "category": "Casa e lettura",
+        "scope": "curriculum",
+        "pronunciation": "[la ˈpʊlvɛr]",
+        "source_locator": "Milano 261, carta 851, risposta 277145.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.194341",
+      "kind": "vocabulary",
+      "position": 455,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el füm",
+        "italian": "il fumo",
+        "register": "risposta orale a questionario",
+        "category": "Casa e lettura",
+        "scope": "curriculum",
+        "pronunciation": "[el fym]",
+        "source_locator": "Milano 261, carta 928, risposta 194341.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.192657",
+      "kind": "vocabulary",
+      "position": 456,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "la legna sècca",
+        "italian": "la legna secca",
+        "register": "risposta orale a questionario",
+        "category": "Casa e lettura",
+        "scope": "curriculum",
+        "pronunciation": "[la ˈlɛɲa ˈs̠ɛkx͉a]",
+        "source_locator": "Milano 261, carta 919, risposta 192657.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.185086",
+      "kind": "vocabulary",
+      "position": 457,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Burla minga giò!",
+        "italian": "Non cadere!",
+        "register": "risposta orale a questionario",
+        "category": "Casa e lettura",
+        "scope": "curriculum",
+        "pronunciation": "[ˈbʊrla ˈmiŋɡa dʒɔː]",
+        "source_locator": "Milano 261, carta 1621, risposta 185086.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.185300",
+      "kind": "vocabulary",
+      "position": 458,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Burlé minga giò!",
+        "italian": "Non cadete!",
+        "register": "risposta orale a questionario",
+        "category": "Casa e lettura",
+        "scope": "curriculum",
+        "pronunciation": "[burˈle ˈmiŋɡɐ dʒɔː]",
+        "source_locator": "Milano 261, carta 1621, risposta 185300.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.186568",
+      "kind": "vocabulary",
+      "position": 459,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Dervì la porta!",
+        "italian": "Aprite la porta!",
+        "register": "risposta orale a questionario",
+        "category": "Casa e lettura",
+        "scope": "curriculum",
+        "pronunciation": "[derˈviˑ la ˈpɔrtɐ]",
+        "source_locator": "Milano 261, carta 1626, risposta 186568.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.265811",
+      "kind": "vocabulary",
+      "position": 460,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Setèves giò tücc!",
+        "italian": "Sedetevi tutti!",
+        "register": "risposta orale a questionario",
+        "category": "Casa e lettura",
+        "scope": "curriculum",
+        "pronunciation": "[s̠eˈtɛvez̠ dʒɔ tytʃ]",
+        "source_locator": "Milano 261, carta 664, risposta 265811.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.277884",
+      "kind": "vocabulary",
+      "position": 461,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el liber",
+        "italian": "il libro",
+        "register": "risposta orale a questionario",
+        "category": "Casa e lettura",
+        "scope": "curriculum",
+        "pronunciation": "[el ˈlibɛr]",
+        "source_locator": "Milano 261, carta 763, risposta 277884.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.279067",
+      "kind": "vocabulary",
+      "position": 462,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Te l’hee legiü?",
+        "italian": "L’hai letto?",
+        "register": "risposta orale a questionario",
+        "category": "Casa e lettura",
+        "scope": "curriculum",
+        "pronunciation": "[te l e leˈdʒyː]",
+        "source_locator": "Milano 261, carta 770, risposta 279067.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.278771",
+      "kind": "vocabulary",
+      "position": 463,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Lü el legg el giornal",
+        "italian": "Lui legge il giornale",
+        "register": "risposta orale a questionario",
+        "category": "Casa e lettura",
+        "scope": "curriculum",
+        "pronunciation": "[ly el ledʒ el dʒurˈnaːl]",
+        "source_locator": "Milano 261, carta 768, risposta 278771.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.37820",
+      "kind": "vocabulary",
+      "position": 464,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el latt",
+        "italian": "il latte",
+        "register": "risposta orale a questionario",
+        "category": "Cucina e spesa",
+        "scope": "curriculum",
+        "pronunciation": "[el lat]",
+        "source_locator": "Milano 261, carta 1199, risposta 37820.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.39283",
+      "kind": "vocabulary",
+      "position": 465,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el büter",
+        "italian": "il burro",
+        "register": "risposta orale a questionario",
+        "category": "Cucina e spesa",
+        "scope": "curriculum",
+        "pronunciation": "[el byˈte̝ːr]",
+        "source_locator": "Milano 261, carta 1207, risposta 39283.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.39438",
+      "kind": "vocabulary",
+      "position": 466,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el büter ranc",
+        "italian": "il burro rancido",
+        "register": "risposta orale a questionario",
+        "category": "Cucina e spesa",
+        "scope": "curriculum",
+        "pronunciation": "[el byˈte̝ːr rãˑnʃ̠]",
+        "source_locator": "Milano 261, carta 1208, risposta 39438.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.93003",
+      "kind": "vocabulary",
+      "position": 467,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "la caròtola",
+        "italian": "la carota",
+        "register": "risposta orale a questionario",
+        "category": "Cucina e spesa",
+        "scope": "curriculum",
+        "pronunciation": "[la kaˈrɔtulɐ]",
+        "source_locator": "Milano 261, carta 1363, risposta 93003.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.93321",
+      "kind": "vocabulary",
+      "position": 468,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "la scigula",
+        "italian": "la cipolla",
+        "register": "risposta orale a questionario",
+        "category": "Cucina e spesa",
+        "scope": "curriculum",
+        "pronunciation": "[la ʃ̠iˈɡuˑlɐ]",
+        "source_locator": "Milano 261, carta 1368, risposta 93321.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.138406",
+      "kind": "vocabulary",
+      "position": 469,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el pèss",
+        "italian": "il pesce",
+        "register": "risposta orale a questionario",
+        "category": "Cucina e spesa",
+        "scope": "curriculum",
+        "pronunciation": "[el pɛs̠]",
+        "source_locator": "Milano 261, carta 526, risposta 138406.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.211408",
+      "kind": "vocabulary",
+      "position": 470,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el forno",
+        "italian": "il forno",
+        "register": "risposta orale a questionario",
+        "category": "Cucina e spesa",
+        "scope": "curriculum",
+        "pronunciation": "[el ˈfʊrnʊ]",
+        "source_locator": "Milano 261, carta 239, risposta 211408.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.282394",
+      "kind": "vocabulary",
+      "position": 471,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "La bottiglia l’è piena",
+        "italian": "La bottiglia è piena",
+        "register": "risposta orale a questionario",
+        "category": "Cucina e spesa",
+        "scope": "curriculum",
+        "pronunciation": "[la buˈtiʎɐ l e ˈpjɛnɐ]",
+        "source_locator": "Milano 261, carta 1334, risposta 282394.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.60181",
+      "kind": "vocabulary",
+      "position": 472,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "T’hee vendü i oeuv?",
+        "italian": "Hai venduto le uova?",
+        "register": "risposta orale a questionario",
+        "category": "Cucina e spesa",
+        "scope": "curriculum",
+        "pronunciation": "[t e venˈdyː i øːf]",
+        "source_locator": "Milano 261, carta 1145, risposta 60181.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.67624",
+      "kind": "vocabulary",
+      "position": 473,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Vendii!",
+        "italian": "Vendili!",
+        "register": "risposta orale a questionario",
+        "category": "Cucina e spesa",
+        "scope": "curriculum",
+        "pronunciation": "[ˈvendii̯]",
+        "source_locator": "Milano 261, carta 832, risposta 67624.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.168102",
+      "kind": "vocabulary",
+      "position": 474,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "L’è pesant",
+        "italian": "È pesante",
+        "register": "risposta orale a questionario",
+        "category": "Cucina e spesa",
+        "scope": "curriculum",
+        "pronunciation": "[l ɛ peˈz̠aːnt]",
+        "source_locator": "Milano 261, carta 407, risposta 168102.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.269881",
+      "kind": "vocabulary",
+      "position": 475,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Senti un fracass",
+        "italian": "Sento un rumore",
+        "register": "risposta orale a questionario",
+        "category": "Parlare e reagire",
+        "scope": "curriculum",
+        "pronunciation": "[ˈs̠enti uɱ freˈkas̠]",
+        "source_locator": "Milano 261, carta 1645, risposta 269881.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.269710",
+      "kind": "vocabulary",
+      "position": 476,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Citto!",
+        "italian": "Zitto!",
+        "register": "risposta orale a questionario",
+        "category": "Parlare e reagire",
+        "scope": "curriculum",
+        "pronunciation": "[ˈtʃitˑʊ]",
+        "source_locator": "Milano 261, carta 1644, risposta 269710.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.272198",
+      "kind": "vocabulary",
+      "position": 477,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Làssel stà!",
+        "italian": "Lascialo stare!",
+        "register": "risposta orale a questionario",
+        "category": "Parlare e reagire",
+        "scope": "curriculum",
+        "pronunciation": "[ˈlas̠el s̠ta]",
+        "source_locator": "Milano 261, carta 1657, risposta 272198.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.263391",
+      "kind": "vocabulary",
+      "position": 478,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "L’è vera",
+        "italian": "È vero",
+        "register": "risposta orale a questionario",
+        "category": "Parlare e reagire",
+        "scope": "curriculum",
+        "pronunciation": "[l ɛ ˈveˑrɐ]",
+        "source_locator": "Milano 261, carta 714, risposta 263391.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.263578",
+      "kind": "vocabulary",
+      "position": 479,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "L’è fals",
+        "italian": "È falso",
+        "register": "risposta orale a questionario",
+        "category": "Parlare e reagire",
+        "scope": "curriculum",
+        "pronunciation": "[l ɛ fals̠]",
+        "source_locator": "Milano 261, carta 715, risposta 263578.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.71115",
+      "kind": "vocabulary",
+      "position": 480,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Mì disi mai busii",
+        "italian": "Io non dico mai bugie",
+        "register": "risposta orale a questionario",
+        "category": "Parlare e reagire",
+        "scope": "curriculum",
+        "pronunciation": "[mi ˈdiz̠i mai̯ buˈz̠ii̯]",
+        "source_locator": "Milano 261, carta 713, risposta 71115.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.73287",
+      "kind": "vocabulary",
+      "position": 481,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Perché te taset?",
+        "italian": "Perché taci?",
+        "register": "risposta orale a questionario",
+        "category": "Parlare e reagire",
+        "scope": "curriculum",
+        "pronunciation": "[perˈkɛ te ˈtaz̠et]",
+        "source_locator": "Milano 261, carta 1600, risposta 73287.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.267259",
+      "kind": "vocabulary",
+      "position": 482,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Te vedet nò?",
+        "italian": "Non vedi?",
+        "register": "risposta orale a questionario",
+        "category": "Parlare e reagire",
+        "scope": "curriculum",
+        "pronunciation": "[te̞ ˈveded ͜nɔː]",
+        "source_locator": "Milano 261, carta 52, risposta 267259.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.267987",
+      "kind": "vocabulary",
+      "position": 483,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "L’è la tèrza vòlta",
+        "italian": "È la terza volta",
+        "register": "risposta orale a questionario",
+        "category": "Parlare e reagire",
+        "scope": "curriculum",
+        "pronunciation": "[l ɛ la ˈtɛrs̠ɐ ˈvɔlta]",
+        "source_locator": "Milano 261, carta 1636, risposta 267987.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.265995",
+      "kind": "vocabulary",
+      "position": 484,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "L’è un peccà",
+        "italian": "È un peccato",
+        "register": "risposta orale a questionario",
+        "category": "Parlare e reagire",
+        "scope": "curriculum",
+        "pronunciation": "[l ɛ um peˈkaː]",
+        "source_locator": "Milano 261, carta 1651_L2, risposta 265995.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.266359",
+      "kind": "vocabulary",
+      "position": 485,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Gh’è stà un queidün?",
+        "italian": "C’è stato qualcuno?",
+        "register": "risposta orale a questionario",
+        "category": "Parlare e reagire",
+        "scope": "curriculum",
+        "pronunciation": "[ɡɛ s̠ta uŋ kwei̯ˈdʏ̃ˑŋ]",
+        "source_locator": "Milano 261, carta 1632, risposta 266359.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.269538",
+      "kind": "vocabulary",
+      "position": 486,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Speté almen un’ora!",
+        "italian": "Aspettate almeno un’ora!",
+        "register": "risposta orale a questionario",
+        "category": "Parlare e reagire",
+        "scope": "curriculum",
+        "pronunciation": "[s̠peˈte alˈmeŋ un ˈʊːrɐ]",
+        "source_locator": "Milano 261, carta 1643, risposta 269538.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.63712",
+      "kind": "vocabulary",
+      "position": 487,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "Ma el custa tròpp",
+        "italian": "Ma costa troppo",
+        "register": "risposta orale a questionario",
+        "category": "Parlare e reagire",
+        "scope": "curriculum",
+        "pronunciation": "[ma ɪl ˈkus̠ta trɔp]",
+        "source_locator": "Milano 261, carta 1105, risposta 63712.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ais.271446",
+      "kind": "vocabulary",
+      "position": 488,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "L’hoo savü tròpp tard",
+        "italian": "L’ho saputo troppo tardi",
+        "register": "risposta orale a questionario",
+        "category": "Parlare e reagire",
+        "scope": "curriculum",
+        "pronunciation": "[l u s̠aˈvy trɔp taːrd̥]",
+        "source_locator": "Milano 261, carta 1652, risposta 271446.",
+        "usage_note": "Grafia didattica ricavata dalla trascrizione di Milano.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "dialogue.scena.12",
+      "kind": "dialogue",
+      "position": 12,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Un cane al parco",
+        "category": "Dialogo didattico",
+        "text": "Chiedi se il cane appartiene a chi ti sta accanto.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Che bel can! L’è tò?",
+            "italian": "Che bel cane! È tuo?"
+          },
+          {
+            "speaker": "B",
+            "milanese": "L’è pròpi inscì.",
+            "italian": "È proprio così."
+          },
+          {
+            "speaker": "A",
+            "milanese": "El sgagna?",
+            "italian": "Morde?"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.ais.63390",
+          "word.ais.63873",
+          "word.11.05.le-propi-insci",
+          "word.ais.64357"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1631, risposta 266177. Milano 261, carta 1103, risposta 63390. Milano 261, carta 1106, risposta 63873. Milano 261, carta 1109, risposta 64357."
+      }
+    },
+    {
+      "id": "dialogue.scena.13",
+      "kind": "dialogue",
+      "position": 13,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Il cane del vicino",
+        "category": "Dialogo didattico",
+        "text": "Il cane abbaia. Per prudenza invita a lasciarlo in pace.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "El can el buja.",
+            "italian": "Il cane abbaia."
+          },
+          {
+            "speaker": "B",
+            "milanese": "El sgagna?",
+            "italian": "Morde?"
+          },
+          {
+            "speaker": "A",
+            "milanese": "Làssel stà!",
+            "italian": "Lascialo stare!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.ais.53846",
+          "word.ais.64357",
+          "word.ais.272198"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1109, risposta 64357. Milano 261, carta 1099, risposta 53846. Milano 261, carta 1657, risposta 272198."
+      }
+    },
+    {
+      "id": "dialogue.scena.14",
+      "kind": "dialogue",
+      "position": 14,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Un rumore in cortile",
+        "category": "Dialogo didattico",
+        "text": "Dopo un invito al silenzio, riconosci il verso di un animale.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Citto! Senti un fracass.",
+            "italian": "Zitto! Sento un rumore."
+          },
+          {
+            "speaker": "B",
+            "milanese": "El can el buja.",
+            "italian": "Il cane abbaia."
+          },
+          {
+            "speaker": "A",
+            "milanese": "L’è vera.",
+            "italian": "È vero."
+          }
+        ],
+        "vocabulary_ids": [
+          "word.ais.269710",
+          "word.ais.269881",
+          "word.ais.53846",
+          "word.ais.263391"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1099, risposta 53846. Milano 261, carta 1645, risposta 269881. Milano 261, carta 1644, risposta 269710. Milano 261, carta 714, risposta 263391."
+      }
+    },
+    {
+      "id": "dialogue.scena.15",
+      "kind": "dialogue",
+      "position": 15,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Una caccia in cucina",
+        "category": "Dialogo didattico",
+        "text": "Ripeti il nome del gatto per correggere un equivoco.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Varda! El gatt!",
+            "italian": "Guarda! Il gatto!"
+          },
+          {
+            "speaker": "B",
+            "milanese": "El ratt?",
+            "italian": "Il topo?"
+          },
+          {
+            "speaker": "A",
+            "milanese": "El gatt!",
+            "italian": "Il gatto!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.11.03.varda",
+          "word.ais.54815",
+          "word.ais.129177"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 6, risposta 245980. Milano 261, carta 1114, risposta 54815. Milano 261, carta 444, risposta 129177."
+      }
+    },
+    {
+      "id": "dialogue.scena.16",
+      "kind": "dialogue",
+      "position": 16,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Nel pollaio",
+        "category": "Dialogo didattico",
+        "text": "Riconosci il gallo dopo averlo scambiato per una gallina.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "La gaina?",
+            "italian": "La gallina?"
+          },
+          {
+            "speaker": "B",
+            "milanese": "El gall.",
+            "italian": "Il gallo."
+          },
+          {
+            "speaker": "A",
+            "milanese": "L’è vera!",
+            "italian": "È vero!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.ais.55938",
+          "word.ais.56099",
+          "word.ais.263391"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1122, risposta 55938. Milano 261, carta 1121, risposta 56099. Milano 261, carta 714, risposta 263391."
+      }
+    },
+    {
+      "id": "dialogue.scena.17",
+      "kind": "dialogue",
+      "position": 17,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Fra i rami",
+        "category": "Dialogo didattico",
+        "text": "Individua il nido che ti stanno indicando.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Te vedet nò?",
+            "italian": "Non vedi?"
+          },
+          {
+            "speaker": "B",
+            "milanese": "El nid?",
+            "italian": "Il nido?"
+          },
+          {
+            "speaker": "A",
+            "milanese": "L’è pròpi inscì!",
+            "italian": "È proprio così!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.ais.267259",
+          "word.ais.140504",
+          "word.11.05.le-propi-insci"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1631, risposta 266177. Milano 261, carta 515, risposta 140504. Milano 261, carta 52, risposta 267259."
+      }
+    },
+    {
+      "id": "dialogue.scena.18",
+      "kind": "dialogue",
+      "position": 18,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Dove vai a passeggio",
+        "category": "Dialogo didattico",
+        "text": "Rispondi con il nome del luogo e proponi di unirti alla passeggiata.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "In due te vé?",
+            "italian": "Dove vai?"
+          },
+          {
+            "speaker": "B",
+            "milanese": "A Milàn.",
+            "italian": "A Milano."
+          },
+          {
+            "speaker": "A",
+            "milanese": "Mì vègni!",
+            "italian": "Io vengo!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.08.02.in-due-te-ve",
+          "word.08.01.a-milan",
+          "word.07.05.mi-vegni"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1695_C1, risposta 267805. Milano 261, carta 12, risposta 247021. Milano 261, carta 821, risposta 65672."
+      }
+    },
+    {
+      "id": "dialogue.scena.19",
+      "kind": "dialogue",
+      "position": 19,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Rientro dalla stalla",
+        "category": "Dialogo didattico",
+        "text": "Verifica se la mungitura è finita.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "La vacca l’è mungiüda?",
+            "italian": "La mucca è stata munta?"
+          },
+          {
+            "speaker": "B",
+            "milanese": "L’è pròpi inscì.",
+            "italian": "È proprio così."
+          },
+          {
+            "speaker": "A",
+            "milanese": "Varda! El latt!",
+            "italian": "Guarda! Il latte!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.ais.37637",
+          "word.11.05.le-propi-insci",
+          "word.11.03.varda",
+          "word.ais.37820"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 6, risposta 245980. Milano 261, carta 1631, risposta 266177. Milano 261, carta 1195, risposta 37637. Milano 261, carta 1199, risposta 37820."
+      }
+    },
+    {
+      "id": "dialogue.scena.20",
+      "kind": "dialogue",
+      "position": 20,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "I primi fiocchi",
+        "category": "Dialogo didattico",
+        "text": "Distingui l’azione dal nome della neve.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Che temp el fa?",
+            "italian": "Che tempo fa?"
+          },
+          {
+            "speaker": "B",
+            "milanese": "Fiòca!",
+            "italian": "Nevica!"
+          },
+          {
+            "speaker": "A",
+            "milanese": "Varda! La fiòca!",
+            "italian": "Guarda! La neve!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.11.03.che-temp-el-fa",
+          "word.ais.159674",
+          "word.11.03.varda",
+          "word.ais.162430"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 363, risposta 147362. Milano 261, carta 6, risposta 245980. Milano 261, carta 377, risposta 159674. Milano 261, carta 378, risposta 162430."
+      }
+    },
+    {
+      "id": "dialogue.scena.21",
+      "kind": "dialogue",
+      "position": 21,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Pioggia o neve",
+        "category": "Dialogo didattico",
+        "text": "Correggi una previsione e mostra dispiacere.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Pioeuf?",
+            "italian": "Piove?"
+          },
+          {
+            "speaker": "B",
+            "milanese": "Fiòca.",
+            "italian": "Nevica."
+          },
+          {
+            "speaker": "A",
+            "milanese": "L’è un peccà!",
+            "italian": "È un peccato!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.11.03.pioeuf",
+          "word.ais.159674",
+          "word.ais.265995"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 366, risposta 153093. Milano 261, carta 377, risposta 159674. Milano 261, carta 1651_L2, risposta 265995."
+      }
+    },
+    {
+      "id": "dialogue.scena.22",
+      "kind": "dialogue",
+      "position": 22,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Dopo l’acquazzone",
+        "category": "Dialogo didattico",
+        "text": "I piedi bagnati spiegano che cosa è successo.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "L’è piovü?",
+            "italian": "È piovuto?"
+          },
+          {
+            "speaker": "B",
+            "milanese": "Gh’hoo i pè masarà!",
+            "italian": "Ho i piedi fradici!"
+          },
+          {
+            "speaker": "A",
+            "milanese": "Sètes giò!",
+            "italian": "Siediti!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.ais.153300",
+          "word.ais.154569",
+          "word.ais.265628"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 367, risposta 153300. Milano 261, carta 1677, risposta 154569. Milano 261, carta 663, risposta 265628."
+      }
+    },
+    {
+      "id": "dialogue.scena.23",
+      "kind": "dialogue",
+      "position": 23,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Un lampo nel cielo",
+        "category": "Dialogo didattico",
+        "text": "Passa dal lampo al rumore del tuono.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Hoo vist la saetta!",
+            "italian": "Ho visto il fulmine!"
+          },
+          {
+            "speaker": "B",
+            "milanese": "Senti un fracass.",
+            "italian": "Sento un rumore."
+          },
+          {
+            "speaker": "A",
+            "milanese": "El tròna!",
+            "italian": "Tuona!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.10.01.hoo-vist",
+          "word.ais.156034",
+          "word.ais.269881",
+          "word.ais.156925"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 390, risposta 155398. Milano 261, carta 393, risposta 156034. Milano 261, carta 396, risposta 156925. Milano 261, carta 1645, risposta 269881."
+      }
+    },
+    {
+      "id": "dialogue.scena.24",
+      "kind": "dialogue",
+      "position": 24,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Dalla finestra di sera",
+        "category": "Dialogo didattico",
+        "text": "Richiama l’attenzione sulla luna.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Varda!",
+            "italian": "Guarda!"
+          },
+          {
+            "speaker": "B",
+            "milanese": "La lüna?",
+            "italian": "La luna?"
+          },
+          {
+            "speaker": "A",
+            "milanese": "L’è pròpi inscì!",
+            "italian": "È proprio così!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.11.03.varda",
+          "word.ais.146722",
+          "word.11.05.le-propi-insci"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 6, risposta 245980. Milano 261, carta 1631, risposta 266177. Milano 261, carta 361, risposta 146722."
+      }
+    },
+    {
+      "id": "dialogue.scena.25",
+      "kind": "dialogue",
+      "position": 25,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Una raffica",
+        "category": "Dialogo didattico",
+        "text": "Proponi una spiegazione per il rumore.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Senti un fracass!",
+            "italian": "Sento un rumore!"
+          },
+          {
+            "speaker": "B",
+            "milanese": "El vent?",
+            "italian": "Il vento?"
+          },
+          {
+            "speaker": "A",
+            "milanese": "L’è pròpi inscì.",
+            "italian": "È proprio così."
+          }
+        ],
+        "vocabulary_ids": [
+          "word.ais.269881",
+          "word.ais.159456",
+          "word.11.05.le-propi-insci"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1631, risposta 266177. Milano 261, carta 399, risposta 159456. Milano 261, carta 1645, risposta 269881."
+      }
+    },
+    {
+      "id": "dialogue.scena.26",
+      "kind": "dialogue",
+      "position": 26,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "È ora di riposare",
+        "category": "Dialogo didattico",
+        "text": "Accetta il consiglio di riposarti.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Gh’hoo sogn.",
+            "italian": "Ho sonno."
+          },
+          {
+            "speaker": "B",
+            "milanese": "Ripòset!",
+            "italian": "Riposati!"
+          },
+          {
+            "speaker": "A",
+            "milanese": "Vulentera!",
+            "italian": "Volentieri!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.ais.234715",
+          "word.ais.234876",
+          "word.06.09.vulentera"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1020, risposta 207026. Milano 261, carta 643, risposta 234715. Milano 261, carta 644, risposta 234876."
+      }
+    },
+    {
+      "id": "dialogue.scena.27",
+      "kind": "dialogue",
+      "position": 27,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Un risveglio difficile",
+        "category": "Dialogo didattico",
+        "text": "Uno vuole svegliare un amico, l’altro preferisce lasciarlo dormire.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Desédel!",
+            "italian": "Sveglialo!"
+          },
+          {
+            "speaker": "B",
+            "milanese": "Làssel stà!",
+            "italian": "Lascialo stare!"
+          },
+          {
+            "speaker": "A",
+            "milanese": "El gh’ha mai pressa.",
+            "italian": "Non ha mai fretta."
+          }
+        ],
+        "vocabulary_ids": [
+          "word.09.07.desedel",
+          "word.ais.272198",
+          "word.09.08.el-ghha-mai-pressa"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 657, risposta 232597. Milano 261, carta 1606, risposta 74747. Milano 261, carta 1657, risposta 272198."
+      }
+    },
+    {
+      "id": "dialogue.scena.28",
+      "kind": "dialogue",
+      "position": 28,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Sto poco bene",
+        "category": "Dialogo didattico",
+        "text": "Offri un posto a chi ha la febbre.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Gh’hoo la fever.",
+            "italian": "Ho la febbre."
+          },
+          {
+            "speaker": "B",
+            "milanese": "Sètes giò!",
+            "italian": "Siediti!"
+          },
+          {
+            "speaker": "A",
+            "milanese": "Vulentera.",
+            "italian": "Volentieri."
+          }
+        ],
+        "vocabulary_ids": [
+          "word.ais.254647",
+          "word.ais.265628",
+          "word.06.09.vulentera"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1020, risposta 207026. Milano 261, carta 697, risposta 254647. Milano 261, carta 663, risposta 265628."
+      }
+    },
+    {
+      "id": "dialogue.scena.29",
+      "kind": "dialogue",
+      "position": 29,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "La mano da tenere ferma",
+        "category": "Dialogo didattico",
+        "text": "Chiarisci quale mano deve restare ferma.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Tegn fermo!",
+            "italian": "Tieni fermo!"
+          },
+          {
+            "speaker": "B",
+            "milanese": "La man mansina?",
+            "italian": "La mano sinistra?"
+          },
+          {
+            "speaker": "A",
+            "milanese": "La man dèstra!",
+            "italian": "La mano destra!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.ais.184661",
+          "word.ais.20600",
+          "word.ais.20761"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1620, risposta 184661. Milano 261, carta 148, risposta 20761. Milano 261, carta 149, risposta 20600."
+      }
+    },
+    {
+      "id": "dialogue.scena.30",
+      "kind": "dialogue",
+      "position": 30,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Un piede sul gradino",
+        "category": "Dialogo didattico",
+        "text": "Qualcuno muove il piede mentre gli allacci una scarpa.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Moeuves nò!",
+            "italian": "Non muoverti!"
+          },
+          {
+            "speaker": "B",
+            "milanese": "El pè?",
+            "italian": "Il piede?"
+          },
+          {
+            "speaker": "A",
+            "milanese": "Tegn fermo el pè!",
+            "italian": "Tieni fermo il piede!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.ais.270207",
+          "word.ais.23523",
+          "word.ais.184661"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1647, risposta 270207. Milano 261, carta 1620, risposta 184661. Milano 261, carta 163, risposta 23523."
+      }
+    },
+    {
+      "id": "dialogue.scena.31",
+      "kind": "dialogue",
+      "position": 31,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Una scala da reggere",
+        "category": "Dialogo didattico",
+        "text": "Conferma quale oggetto tenere e avverti del pericolo.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Tegn fermo!",
+            "italian": "Tieni fermo!"
+          },
+          {
+            "speaker": "B",
+            "milanese": "La scala?",
+            "italian": "La scala?"
+          },
+          {
+            "speaker": "A",
+            "milanese": "L’è pròpi inscì, burla minga giò!",
+            "italian": "È proprio così, non cadere!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.ais.184661",
+          "word.ais.177916",
+          "word.11.05.le-propi-insci",
+          "word.ais.185086"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1631, risposta 266177. Milano 261, carta 1620, risposta 184661. Milano 261, carta 872, risposta 177916. Milano 261, carta 1621, risposta 185086."
+      }
+    },
+    {
+      "id": "dialogue.scena.32",
+      "kind": "dialogue",
+      "position": 32,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Scendere in gruppo",
+        "category": "Dialogo didattico",
+        "text": "Dai indicazioni a più persone sulle scale.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Andì giò là!",
+            "italian": "Scendete laggiù!"
+          },
+          {
+            "speaker": "B",
+            "milanese": "I basèi?",
+            "italian": "I gradini?"
+          },
+          {
+            "speaker": "A",
+            "milanese": "Burlé minga giò!",
+            "italian": "Non cadete!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.08.06.andi-gio-la",
+          "word.08.06.i-basei",
+          "word.ais.185300"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1611, risposta 75548. Milano 261, carta 873, risposta 178128. Milano 261, carta 1621, risposta 185300."
+      }
+    },
+    {
+      "id": "dialogue.scena.33",
+      "kind": "dialogue",
+      "position": 33,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Ospiti alla porta",
+        "category": "Dialogo didattico",
+        "text": "Accogli un gruppo e invitalo a sedersi.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Scolta! Pìchen!",
+            "italian": "Ascolta! Bussano!"
+          },
+          {
+            "speaker": "B",
+            "milanese": "Dervì la porta!",
+            "italian": "Aprite la porta!"
+          },
+          {
+            "speaker": "A",
+            "milanese": "Setèves giò tücc!",
+            "italian": "Sedetevi tutti!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.11.01.scolta-pichen",
+          "word.ais.186568",
+          "word.ais.265811"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1625, risposta 185940. Milano 261, carta 1626, risposta 186568. Milano 261, carta 664, risposta 265811."
+      }
+    },
+    {
+      "id": "dialogue.scena.34",
+      "kind": "dialogue",
+      "position": 34,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Un libro in prestito",
+        "category": "Dialogo didattico",
+        "text": "Prima chiedi di chi è il libro, poi se è stato letto.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "El liber, l’è tò?",
+            "italian": "Il libro, è tuo?"
+          },
+          {
+            "speaker": "B",
+            "milanese": "L’è pròpi inscì.",
+            "italian": "È proprio così."
+          },
+          {
+            "speaker": "A",
+            "milanese": "Te l’hee legiü?",
+            "italian": "L’hai letto?"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.ais.277884",
+          "word.ais.63873",
+          "word.11.05.le-propi-insci",
+          "word.ais.279067"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1631, risposta 266177. Milano 261, carta 1106, risposta 63873. Milano 261, carta 763, risposta 277884. Milano 261, carta 770, risposta 279067."
+      }
+    },
+    {
+      "id": "dialogue.scena.35",
+      "kind": "dialogue",
+      "position": 35,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Una lettura interrotta",
+        "category": "Dialogo didattico",
+        "text": "Qualcuno crede che il lettore si sia addormentato.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Desédel!",
+            "italian": "Sveglialo!"
+          },
+          {
+            "speaker": "B",
+            "milanese": "Lü el legg el giornal!",
+            "italian": "Lui legge il giornale!"
+          },
+          {
+            "speaker": "A",
+            "milanese": "L’è vera!",
+            "italian": "È vero!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.09.07.desedel",
+          "word.ais.278771",
+          "word.ais.263391"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 657, risposta 232597. Milano 261, carta 768, risposta 278771. Milano 261, carta 714, risposta 263391."
+      }
+    },
+    {
+      "id": "dialogue.scena.36",
+      "kind": "dialogue",
+      "position": 36,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Il pavimento dopo i lavori",
+        "category": "Dialogo didattico",
+        "text": "Indica la polvere rimasta dopo i lavori.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Varda! El paviment!",
+            "italian": "Guarda! Il pavimento!"
+          },
+          {
+            "speaker": "B",
+            "milanese": "La polver?",
+            "italian": "La polvere?"
+          },
+          {
+            "speaker": "A",
+            "milanese": "L’è pròpi inscì.",
+            "italian": "È proprio così."
+          }
+        ],
+        "vocabulary_ids": [
+          "word.11.03.varda",
+          "word.ais.181524",
+          "word.ais.277145",
+          "word.11.05.le-propi-insci"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 6, risposta 245980. Milano 261, carta 1631, risposta 266177. Milano 261, carta 876, risposta 181524. Milano 261, carta 851, risposta 277145."
+      }
+    },
+    {
+      "id": "dialogue.scena.37",
+      "kind": "dialogue",
+      "position": 37,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Un odore in cucina",
+        "category": "Dialogo didattico",
+        "text": "Alla vista del fumo chiedi di aprire la porta.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Varda! El füm!",
+            "italian": "Guarda! Il fumo!"
+          },
+          {
+            "speaker": "B",
+            "milanese": "El forno?",
+            "italian": "Il forno?"
+          },
+          {
+            "speaker": "A",
+            "milanese": "Dèrva la porta!",
+            "italian": "Apri la porta!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.11.03.varda",
+          "word.ais.194341",
+          "word.ais.211408",
+          "word.11.01.derva-la-porta"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1626, risposta 186366. Milano 261, carta 6, risposta 245980. Milano 261, carta 928, risposta 194341. Milano 261, carta 239, risposta 211408."
+      }
+    },
+    {
+      "id": "dialogue.scena.38",
+      "kind": "dialogue",
+      "position": 38,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Alla bottega",
+        "category": "Dialogo didattico",
+        "text": "Spiega quale ingrediente manca.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "In due te vé?",
+            "italian": "Dove vai?"
+          },
+          {
+            "speaker": "B",
+            "milanese": "Voo a comprà el büter.",
+            "italian": "Vado a comprare il burro."
+          },
+          {
+            "speaker": "A",
+            "milanese": "Vègn sübit!",
+            "italian": "Vieni subito!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.08.02.in-due-te-ve",
+          "word.08.02.voo-a-compra",
+          "word.ais.39283",
+          "word.11.09.vegn-subit"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 821, risposta 65672. Milano 261, carta 822, risposta 65846. Milano 261, carta 1655, risposta 271898. Milano 261, carta 1207, risposta 39283."
+      }
+    },
+    {
+      "id": "dialogue.scena.39",
+      "kind": "dialogue",
+      "position": 39,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Burro da scartare",
+        "category": "Dialogo didattico",
+        "text": "Proponi di comprare altro burro.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Varda! El büter ranc!",
+            "italian": "Guarda! Il burro rancido!"
+          },
+          {
+            "speaker": "B",
+            "milanese": "L’è un peccà!",
+            "italian": "È un peccato!"
+          },
+          {
+            "speaker": "A",
+            "milanese": "Voo a comprà el büter.",
+            "italian": "Vado a comprare il burro."
+          }
+        ],
+        "vocabulary_ids": [
+          "word.11.03.varda",
+          "word.ais.39438",
+          "word.ais.265995",
+          "word.08.02.voo-a-compra",
+          "word.ais.39283"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 822, risposta 65846. Milano 261, carta 6, risposta 245980. Milano 261, carta 1207, risposta 39283. Milano 261, carta 1208, risposta 39438. Milano 261, carta 1651_L2, risposta 265995."
+      }
+    },
+    {
+      "id": "dialogue.scena.40",
+      "kind": "dialogue",
+      "position": 40,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Al banco della verdura",
+        "category": "Dialogo didattico",
+        "text": "Correggi il negoziante ripetendo l’ortaggio desiderato.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Mì voeuri la caròtola.",
+            "italian": "Io voglio la carota."
+          },
+          {
+            "speaker": "B",
+            "milanese": "La scigula?",
+            "italian": "La cipolla?"
+          },
+          {
+            "speaker": "A",
+            "milanese": "La caròtola!",
+            "italian": "La carota!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.07.08.mi-voeuri",
+          "word.ais.93003",
+          "word.ais.93321"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1694_C2, risposta 70081. Milano 261, carta 1363, risposta 93003. Milano 261, carta 1368, risposta 93321."
+      }
+    },
+    {
+      "id": "dialogue.scena.41",
+      "kind": "dialogue",
+      "position": 41,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Una proposta per cena",
+        "category": "Dialogo didattico",
+        "text": "Accetta il pesce solo a una condizione.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Te mangiarìet el pèss?",
+            "italian": "Mangeresti il pesce?"
+          },
+          {
+            "speaker": "B",
+            "milanese": "Se ’l füdès ben còtt, ne mangiarìa vulentera.",
+            "italian": "Se fosse ben cotto, ne mangerei volentieri."
+          },
+          {
+            "speaker": "A",
+            "milanese": "Voo a comprà el pèss.",
+            "italian": "Vado a comprare il pesce."
+          }
+        ],
+        "vocabulary_ids": [
+          "word.06.09.te-mangiariet",
+          "word.ais.138406",
+          "word.10.07.se-l-fudes-ben-cott",
+          "word.10.07.ne-mangiaria-vulentera",
+          "word.08.02.voo-a-compra"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1016, risposta 206374. Milano 261, carta 822, risposta 65846. Milano 261, carta 1018, risposta 206699. Milano 261, carta 1019, risposta 206865. Milano 261, carta 526, risposta 138406."
+      }
+    },
+    {
+      "id": "dialogue.scena.42",
+      "kind": "dialogue",
+      "position": 42,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Un bicchiere a cena",
+        "category": "Dialogo didattico",
+        "text": "Chiedi un bicchiere dopo aver scelto l’acqua.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Mì bevarìa l’acqua fresca.",
+            "italian": "Io berrei l’acqua fresca."
+          },
+          {
+            "speaker": "B",
+            "milanese": "La bottiglia l’è piena.",
+            "italian": "La bottiglia è piena."
+          },
+          {
+            "speaker": "A",
+            "milanese": "El bicér?",
+            "italian": "Il bicchiere?"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.10.06.mi-bevaria",
+          "word.06.08.lacqua-fresca",
+          "word.ais.282394",
+          "word.06.08.el-bicer"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1336, risposta 282116. Milano 261, carta 1038, risposta 152674. Milano 261, carta 1035, risposta 151205. Milano 261, carta 1334, risposta 282394."
+      }
+    },
+    {
+      "id": "dialogue.scena.43",
+      "kind": "dialogue",
+      "position": 43,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Una vendita al mercato",
+        "category": "Dialogo didattico",
+        "text": "La notizia del mercato è arrivata tardi per vendere le uova.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "T’hee vendü i oeuv?",
+            "italian": "Hai venduto le uova?"
+          },
+          {
+            "speaker": "B",
+            "milanese": "L’hoo savü tròpp tard.",
+            "italian": "L’ho saputo troppo tardi."
+          },
+          {
+            "speaker": "A",
+            "milanese": "L’è un peccà!",
+            "italian": "È un peccato!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.ais.60181",
+          "word.ais.271446",
+          "word.ais.265995"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1145, risposta 60181. Milano 261, carta 1651_L2, risposta 265995. Milano 261, carta 1652, risposta 271446."
+      }
+    },
+    {
+      "id": "dialogue.scena.44",
+      "kind": "dialogue",
+      "position": 44,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Un carico da sollevare",
+        "category": "Dialogo didattico",
+        "text": "Chiedi aiuto mentre reggi un peso.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "L’è pesant!",
+            "italian": "È pesante!"
+          },
+          {
+            "speaker": "B",
+            "milanese": "Tegn fermo!",
+            "italian": "Tieni fermo!"
+          },
+          {
+            "speaker": "A",
+            "milanese": "Vègn sübit!",
+            "italian": "Vieni subito!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.ais.168102",
+          "word.ais.184661",
+          "word.11.09.vegn-subit"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1655, risposta 271898. Milano 261, carta 1620, risposta 184661. Milano 261, carta 407, risposta 168102."
+      }
+    },
+    {
+      "id": "dialogue.scena.45",
+      "kind": "dialogue",
+      "position": 45,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Il prezzo del cappello",
+        "category": "Dialogo didattico",
+        "text": "Distingui un prezzo alto da un prezzo eccessivo.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Un capèll de fèlter?",
+            "italian": "Un cappello di feltro?"
+          },
+          {
+            "speaker": "B",
+            "milanese": "L’è car.",
+            "italian": "È caro."
+          },
+          {
+            "speaker": "A",
+            "milanese": "Ma el custa tròpp!",
+            "italian": "Ma costa troppo!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.05.09.un-capell-de-felter",
+          "word.11.06.le-car",
+          "word.ais.63712"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1561, risposta 238344. Milano 261, carta 842, risposta 69260. Milano 261, carta 1105, risposta 63712."
+      }
+    },
+    {
+      "id": "dialogue.scena.46",
+      "kind": "dialogue",
+      "position": 46,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Una confidenza",
+        "category": "Dialogo didattico",
+        "text": "Ripeti quello che hai detto a chi è rimasto in silenzio.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Perché te taset?",
+            "italian": "Perché taci?"
+          },
+          {
+            "speaker": "B",
+            "milanese": "Capissi minga.",
+            "italian": "Non capisco."
+          },
+          {
+            "speaker": "A",
+            "milanese": "El disi ancamò.",
+            "italian": "Lo dico di nuovo."
+          }
+        ],
+        "vocabulary_ids": [
+          "word.ais.73287",
+          "word.11.02.capissi-minga",
+          "word.10.10.el-disi-ancamo"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1601, risposta 73457. Milano 261, carta 1658, risposta 272516. Milano 261, carta 1600, risposta 73287."
+      }
+    },
+    {
+      "id": "dialogue.scena.47",
+      "kind": "dialogue",
+      "position": 47,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Una versione contestata",
+        "category": "Dialogo didattico",
+        "text": "Chi parla difende la propria sincerità.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "L’è fals!",
+            "italian": "È falso!"
+          },
+          {
+            "speaker": "B",
+            "milanese": "Mì disi mai busii!",
+            "italian": "Io non dico mai bugie!"
+          },
+          {
+            "speaker": "A",
+            "milanese": "El disi ancamò, l’è fals!",
+            "italian": "Lo dico di nuovo, è falso!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.ais.263578",
+          "word.ais.71115",
+          "word.10.10.el-disi-ancamo"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1601, risposta 73457. Milano 261, carta 715, risposta 263578. Milano 261, carta 713, risposta 71115."
+      }
+    },
+    {
+      "id": "dialogue.scena.48",
+      "kind": "dialogue",
+      "position": 48,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Una spiegazione ripetuta",
+        "category": "Dialogo didattico",
+        "text": "Segnala quante volte hai già spiegato una cosa.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "L’è la tèrza vòlta!",
+            "italian": "È la terza volta!"
+          },
+          {
+            "speaker": "B",
+            "milanese": "Capissi minga.",
+            "italian": "Non capisco."
+          },
+          {
+            "speaker": "A",
+            "milanese": "El disi ancamò.",
+            "italian": "Lo dico di nuovo."
+          }
+        ],
+        "vocabulary_ids": [
+          "word.ais.267987",
+          "word.11.02.capissi-minga",
+          "word.10.10.el-disi-ancamo"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1601, risposta 73457. Milano 261, carta 1658, risposta 272516. Milano 261, carta 1636, risposta 267987."
+      }
+    },
+    {
+      "id": "dialogue.scena.49",
+      "kind": "dialogue",
+      "position": 49,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Arrivano gli ospiti",
+        "category": "Dialogo didattico",
+        "text": "I visitatori sono appena arrivati. Invitali a sedersi.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Gh’è stà un queidün?",
+            "italian": "C’è stato qualcuno?"
+          },
+          {
+            "speaker": "B",
+            "milanese": "Sèmm rivà de pòch.",
+            "italian": "Siamo arrivati poco fa."
+          },
+          {
+            "speaker": "A",
+            "milanese": "Setèves giò tücc!",
+            "italian": "Sedetevi tutti!"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.ais.266359",
+          "word.09.08.semm-riva-de-poch",
+          "word.ais.265811"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1646, risposta 270047. Milano 261, carta 664, risposta 265811. Milano 261, carta 1632, risposta 266359."
+      }
+    },
+    {
+      "id": "dialogue.scena.50",
+      "kind": "dialogue",
+      "position": 50,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Troppa fretta",
+        "category": "Dialogo didattico",
+        "text": "Ripeti con sorpresa la durata dell’attesa.",
+        "lines": [
+          {
+            "speaker": "A",
+            "milanese": "Disciuléves!",
+            "italian": "Spicciatevi!"
+          },
+          {
+            "speaker": "B",
+            "milanese": "Speté almen un’ora!",
+            "italian": "Aspettate almeno un’ora!"
+          },
+          {
+            "speaker": "A",
+            "milanese": "Speté almen un’ora?",
+            "italian": "Aspettate almeno un’ora?"
+          }
+        ],
+        "vocabulary_ids": [
+          "word.09.08.disciuleves",
+          "word.ais.269538"
+        ],
+        "source_locator": "Scambio originale. Milano 261, carta 1608, risposta 75055. Milano 261, carta 1643, risposta 269538."
+      }
     }
   ]
 }
