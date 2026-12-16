@@ -210,6 +210,13 @@ Il filtro per lingua `language:lmo OR language:Lombard` ha restituito solo
 già escluso per la varietà linguistica. Resta da verificare un esempio
 accessibile di conversazione spontanea nel milanese di oggi.
 
+La ricerca audio e video su Internet Archive per «Milano» e «dialetto»
+insieme a «intervista», «conversazione» o «testimonianza» ha restituito
+[Jets d’eau](https://archive.org/details/20080221jetsdeau.lanalisidellacqua.berninibaconhitchcock_202002)
+e [La Non-Scuola](https://archive.org/details/20080201incontrolanonscuola_202002).
+Le due schede DamsLab riportano lo stesso brano descrittivo sul dialetto.
+Nessuna delle due identifica un passaggio di conversazione spontanea in milanese.
+
 ### Lezioni della prima unità
 
 1. **Leggere oeu e sci** introduce quattro parole e le relative indicazioni
@@ -322,8 +329,8 @@ un questionario.
 
 ### Terza unità — Numeri, giorni, mesi e orari
 
-La prima lezione si sblocca dopo il test della seconda unità. Entrambe
-le lezioni hanno dieci esercizi e usano grafie didattiche ricavate dalle
+La prima lezione si sblocca dopo il test della seconda unità. Le quattro
+lezioni hanno dieci esercizi e usano grafie didattiche ricavate dalle
 risposte del punto Milano 261 di *AIS, reloaded*.
 
 1. **Contare fino a due** presenta la carta 284, risposte 250813
@@ -338,6 +345,23 @@ risposte del punto Milano 261 di *AIS, reloaded*.
    La riga 251224 (`triː , trɛː`) registra due forme per tre, la 251432
    (`ˈkwater`) registra quattro. La lista da sola non stabilisce quando
    scegliere *tri* o *trè*. Le sequenze di conteggio sono esercizi originali.
+3. **Da cinque a sette** introduce *cinch* e *sés* dalla carta 286
+   (251647, `tʃɪ̃ːŋk` e 251856, `s̠eːs̠`) e *sètt* dalla carta 287
+   (252065, `s̠ɛt`). Il confronto fra le due e aiuta a distinguere sei e sette.
+4. **Da otto a dieci** completa la carta 287 con *vòtt* (252273, `vɔt`)
+   e usa la carta 288 per *noeuf* (252472, `nø̞ːf̬`) e *dés* (252678, `deːs̠`).
+   La carta 1265 (103280, `vɔt di fa`) documenta «otto giorni fa»,
+   reso nella lezione come *vòtt dì fa*.
+
+Le voci lombarde del Wikizionario per
+[cinch](https://it.wiktionary.org/w/index.php?oldid=4279097),
+[ses](https://it.wiktionary.org/w/index.php?oldid=3441156),
+[sett](https://it.wiktionary.org/w/index.php?oldid=3097727),
+[vott](https://it.wiktionary.org/w/index.php?oldid=3158331) e
+[des](https://it.wiktionary.org/w/index.php?oldid=4270256)
+offrono un riscontro scritto. Per le ultime quattro parole si riportano
+gli accenti della sillabazione. Per *noeuf* la grafia didattica deriva
+dalla trascrizione AIS e resta da confrontare con una fonte scritta indipendente.
 
 ### Consultazione effettiva
 
@@ -372,10 +396,10 @@ validata.
 | Contenuto | Incluso | Obiettivo richiesto |
 | --- | ---: | ---: |
 | Voci di riferimento storico | 50 (44 Cherubini, 2 formule da Porta e 4 espressioni da Tessa) | Non sostituiscono il lessico del corso |
-| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 37 | 1.000 |
+| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 43 | 1.000 |
 | Unità didattiche nel catalogo | 2 complete e 1 parziale | 12 |
-| Lezioni complete nei contenuti pilota | 22 | 120 |
-| Esercizi didattici e quesiti di verifica | 244 (220 di lezione e 24 dei test) | 1.500 |
+| Lezioni complete nei contenuti pilota | 24 | 120 |
+| Esercizi didattici e quesiti di verifica | 264 (240 di lezione e 24 dei test) | 1.500 |
 | Test di unità | 2 | 12 |
 | Schede grammaticali | 1 | 40 |
 | Modi di dire e proverbi | 0 | 100 |
@@ -435,7 +459,7 @@ in questi conteggi. Non copiarli nel catalogo o in produzione.
 Il catalogo è `resources/content/milanese/course.json`. Le 12 unità desiderate
 sono elencate nel piano editoriale nei metadati. Il catalogo contiene i
 record delle prime due unità, ciascuna con dieci lezioni e un test finale,
-e le prime due lezioni della terza unità.
+e le prime quattro lezioni della terza unità.
 Ogni record pubblicato deve avere fonte consultata e stato di verifica.
 Le lezioni includono teoria, obiettivo, pronuncia, esempi, vocaboli e
 10–15 esercizi. Il test usa la stessa correzione e ha un’introduzione con
@@ -517,9 +541,9 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 - In Chromium con viewport mobile e database SQLite isolato, verificati
   accesso, percorso, correzione della terza lezione dell’unità 2 e sblocco
   della quarta. Le schermate di prova usano un profilo sintetico.
-- PHPUnit passa con 53 test e 980 asserzioni. Il test delle lezioni pilota usa
-  l’API del corso, verifica lo sblocco sequenziale e completa 22 lezioni e i due test finali, per 244 quesiti.
+- PHPUnit passa con 53 test e 1.032 asserzioni. Il test delle lezioni pilota usa
+  l’API del corso, verifica lo sblocco sequenziale e completa 24 lezioni e i due test finali, per 264 quesiti.
 - `milanese:verify-course` restituisce il codice 1 previsto per il corso
   incompleto. Le prime due unità superano il controllo di struttura.
-  Alla terza mancano otto lezioni e il test finale.
-  Nel corso restano 98 lezioni e 10 test finali.
+  Alla terza mancano sei lezioni e il test finale.
+  Nel corso restano 96 lezioni e 10 test finali.

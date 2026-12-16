@@ -9998,6 +9998,837 @@
           "word.du"
         ]
       }
+    },
+    {
+      "id": "word.cinch",
+      "kind": "vocabulary",
+      "position": 88,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "cinch",
+        "italian": "cinque",
+        "category": "numerale",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[tʃɪ̃ːŋk]",
+        "source_locator": "Milano 261, carta 286, risposta 251647.",
+        "usage_note": "Grafia didattica. Il suono finale è [k].",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.ses",
+      "kind": "vocabulary",
+      "position": 89,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "sés",
+        "italian": "sei",
+        "category": "numerale",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[s̠eːs̠]",
+        "source_locator": "Milano 261, carta 286, risposta 251856.",
+        "usage_note": "Grafia didattica. La e è chiusa e lunga.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.sett",
+      "kind": "vocabulary",
+      "position": 90,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "sètt",
+        "italian": "sette",
+        "category": "numerale",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[s̠ɛt]",
+        "source_locator": "Milano 261, carta 287, risposta 252065.",
+        "usage_note": "Grafia didattica. La e è aperta.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.vott",
+      "kind": "vocabulary",
+      "position": 91,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "vòtt",
+        "italian": "otto",
+        "category": "numerale",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[vɔt]",
+        "source_locator": "Milano 261, carta 287, risposta 252273 e carta 1265, risposta 103280.",
+        "usage_note": "Grafia didattica. In vòtt dì fa, «otto giorni fa».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.noeuf",
+      "kind": "vocabulary",
+      "position": 92,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "noeuf",
+        "italian": "nove",
+        "category": "numerale",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[nø̞ːf̬]",
+        "source_locator": "Milano 261, carta 288, risposta 252472.",
+        "usage_note": "Grafia didattica. Oeu rappresenta una sola vocale.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.des",
+      "kind": "vocabulary",
+      "position": 93,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "dés",
+        "italian": "dieci",
+        "category": "numerale",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[deːs̠]",
+        "source_locator": "Milano 261, carta 288, risposta 252678.",
+        "usage_note": "Grafia didattica. La vocale è lunga come in sés.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "lesson.03.da-cinque-a-sette",
+      "kind": "lesson",
+      "position": 25,
+      "published": true,
+      "parent_id": "unit.03",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Da cinque a sette",
+        "objective": "Conta oltre il quattro e distingui sei da sette.",
+        "theory": "Dopo quater vengono cinch, sés e sètt. Le ultime due parole iniziano con lo stesso suono. Per distinguerle, ascolta la vocale mentre le pronunci e fai attenzione a come finiscono. Le grafie didattiche seguono le carte 286 e 287 di Milano.",
+        "examples": [
+          {
+            "milanese": "cinch, sés, sètt",
+            "italian": "cinque, sei, sette"
+          },
+          {
+            "milanese": "sètt, sés, cinch",
+            "italian": "sette, sei, cinque"
+          }
+        ],
+        "pronunciation": "Cinch [tʃɪ̃ːŋk] inizia come «cibo» e termina con [k]. Sés [s̠eːs̠] ha una e chiusa e lunga. Sètt [s̠ɛt] ha una e aperta e termina con [t].",
+        "summary": "Cinch vale 5. Per distinguere 6 da 7 ricorda la s finale di sés e la t finale di sètt.",
+        "vocabulary_ids": [
+          "word.cinch",
+          "word.ses",
+          "word.sett",
+          "word.quater"
+        ],
+        "exercise_ids": [
+          "lesson.03.da-cinque-a-sette.01",
+          "lesson.03.da-cinque-a-sette.02",
+          "lesson.03.da-cinque-a-sette.03",
+          "lesson.03.da-cinque-a-sette.04",
+          "lesson.03.da-cinque-a-sette.05",
+          "lesson.03.da-cinque-a-sette.06",
+          "lesson.03.da-cinque-a-sette.07",
+          "lesson.03.da-cinque-a-sette.08",
+          "lesson.03.da-cinque-a-sette.09",
+          "lesson.03.da-cinque-a-sette.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-cinque-a-sette.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.03.da-cinque-a-sette",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale numero viene subito dopo quater?",
+        "answers": [
+          "cinch"
+        ],
+        "explanation": "Quater vale quattro e cinch vale cinque.",
+        "vocabulary_ids": [
+          "word.cinch",
+          "word.ses",
+          "word.sett",
+          "word.quater"
+        ],
+        "options": [
+          "sètt",
+          "cinch",
+          "sés"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-cinque-a-sette.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.03.da-cinque-a-sette",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina le parole alle cifre.",
+        "answers": [
+          {
+            "cinch": "5",
+            "sètt": "7",
+            "sés": "6"
+          }
+        ],
+        "explanation": "Cinch vale cinque, sètt sette e sés sei.",
+        "vocabulary_ids": [
+          "word.cinch",
+          "word.ses",
+          "word.sett",
+          "word.quater"
+        ],
+        "pairs": [
+          {
+            "left": "cinch"
+          },
+          {
+            "left": "sètt"
+          },
+          {
+            "left": "sés"
+          }
+        ],
+        "right_options": [
+          "6",
+          "7",
+          "5"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-cinque-a-sette.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.03.da-cinque-a-sette",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale numero termina con il suono [k]?",
+        "answers": [
+          "cinch"
+        ],
+        "explanation": "Il gruppo finale nch corrisponde a [ŋk].",
+        "vocabulary_ids": [
+          "word.cinch",
+          "word.ses",
+          "word.sett",
+          "word.quater"
+        ],
+        "options": [
+          "cinch",
+          "sés",
+          "sètt"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-cinque-a-sette.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.03.da-cinque-a-sette",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa il conteggio in milanese. Cinch, ___, sètt.",
+        "answers": [
+          "sés",
+          "ses"
+        ],
+        "explanation": "Tra cinque e sette viene sei.",
+        "vocabulary_ids": [
+          "word.cinch",
+          "word.ses",
+          "word.sett",
+          "word.quater"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-cinque-a-sette.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.03.da-cinque-a-sette",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Metti in ordine crescente partendo da quattro.",
+        "answers": [
+          "quater cinch sés sètt"
+        ],
+        "explanation": "Ogni passo aggiunge una unità.",
+        "vocabulary_ids": [
+          "word.cinch",
+          "word.ses",
+          "word.sett",
+          "word.quater"
+        ],
+        "tokens": [
+          "sés",
+          "quater",
+          "sètt",
+          "cinch"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-cinque-a-sette.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.03.da-cinque-a-sette",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci sètt in italiano in lettere.",
+        "answers": [
+          "sette"
+        ],
+        "explanation": "La prima risposta della carta 287 indica sette.",
+        "vocabulary_ids": [
+          "word.cinch",
+          "word.ses",
+          "word.sett",
+          "word.quater"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-cinque-a-sette.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.03.da-cinque-a-sette",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale numero ha la e chiusa e lunga?",
+        "answers": [
+          "sés"
+        ],
+        "explanation": "Il segno [eː] indica una e chiusa lunga.",
+        "vocabulary_ids": [
+          "word.cinch",
+          "word.ses",
+          "word.sett",
+          "word.quater"
+        ],
+        "options": [
+          "sètt",
+          "cinch",
+          "sés"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-cinque-a-sette.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.03.da-cinque-a-sette",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi in milanese il numero delle dita di una mano.",
+        "answers": [
+          "cinch"
+        ],
+        "explanation": "Le cinque dita corrispondono a cinch.",
+        "vocabulary_ids": [
+          "word.cinch",
+          "word.ses",
+          "word.sett",
+          "word.quater"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-cinque-a-sette.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.03.da-cinque-a-sette",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Hai sés biglietti e ne ricevi un altro. Quanti sono adesso?",
+        "answers": [
+          "sètt"
+        ],
+        "explanation": "Sei più uno fa sette.",
+        "vocabulary_ids": [
+          "word.cinch",
+          "word.ses",
+          "word.sett",
+          "word.quater"
+        ],
+        "options": [
+          "sés",
+          "sètt",
+          "cinch"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-cinque-a-sette.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.03.da-cinque-a-sette",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Conta a ritroso dal sette fino al quattro.",
+        "answers": [
+          "sètt sés cinch quater"
+        ],
+        "explanation": "Dopo sètt scendi a sés, poi a cinch e quater.",
+        "vocabulary_ids": [
+          "word.cinch",
+          "word.ses",
+          "word.sett",
+          "word.quater"
+        ],
+        "tokens": [
+          "cinch",
+          "sètt",
+          "quater",
+          "sés"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-otto-a-dieci",
+      "kind": "lesson",
+      "position": 26,
+      "published": true,
+      "parent_id": "unit.03",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Da otto a dieci",
+        "objective": "Completa il conteggio fino a dieci e indica quanto tempo è passato.",
+        "theory": "Dopo sètt vengono vòtt, noeuf e dés. Nella carta 1265 di Milano ritrovi vòtt in un’espressione di tempo. Dì significa «giorni» e fa indica che si guarda indietro a partire da oggi. La sequenza dei numeri è un esercizio in grafia didattica.",
+        "examples": [
+          {
+            "milanese": "vòtt, noeuf, dés",
+            "italian": "otto, nove, dieci"
+          },
+          {
+            "milanese": "vòtt dì fa",
+            "italian": "otto giorni fa"
+          }
+        ],
+        "pronunciation": "Vòtt [vɔt] comincia con v e ha una o aperta. In noeuf [nø̞ːf̬] le lettere oeu indicano una sola vocale lunga. Dés [deːs̠] ha la stessa vocale di sés.",
+        "summary": "Vòtt vale 8, noeuf 9 e dés 10. Vòtt dì fa colloca un evento nel passato.",
+        "vocabulary_ids": [
+          "word.vott",
+          "word.noeuf",
+          "word.des",
+          "word.sett"
+        ],
+        "exercise_ids": [
+          "lesson.03.da-otto-a-dieci.01",
+          "lesson.03.da-otto-a-dieci.02",
+          "lesson.03.da-otto-a-dieci.03",
+          "lesson.03.da-otto-a-dieci.04",
+          "lesson.03.da-otto-a-dieci.05",
+          "lesson.03.da-otto-a-dieci.06",
+          "lesson.03.da-otto-a-dieci.07",
+          "lesson.03.da-otto-a-dieci.08",
+          "lesson.03.da-otto-a-dieci.09",
+          "lesson.03.da-otto-a-dieci.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-otto-a-dieci.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.03.da-otto-a-dieci",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale numero completa la sequenza sés, sètt, …?",
+        "answers": [
+          "vòtt"
+        ],
+        "explanation": "Dopo sette viene otto.",
+        "vocabulary_ids": [
+          "word.vott",
+          "word.noeuf",
+          "word.des",
+          "word.sett"
+        ],
+        "options": [
+          "dés",
+          "noeuf",
+          "vòtt"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-otto-a-dieci.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.03.da-otto-a-dieci",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci noeuf in italiano in lettere.",
+        "answers": [
+          "nove"
+        ],
+        "explanation": "Noeuf è il numero tra otto e dieci.",
+        "vocabulary_ids": [
+          "word.vott",
+          "word.noeuf",
+          "word.des",
+          "word.sett"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-otto-a-dieci.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.03.da-otto-a-dieci",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Metti in ordine crescente gli ultimi quattro numeri da uno a dieci.",
+        "answers": [
+          "sètt vòtt noeuf dés"
+        ],
+        "explanation": "La sequenza parte da sette e termina a dieci.",
+        "vocabulary_ids": [
+          "word.vott",
+          "word.noeuf",
+          "word.des",
+          "word.sett"
+        ],
+        "tokens": [
+          "noeuf",
+          "dés",
+          "sètt",
+          "vòtt"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-otto-a-dieci.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.03.da-otto-a-dieci",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale numero ha la stessa vocale lunga di sés?",
+        "answers": [
+          "dés"
+        ],
+        "explanation": "Sés e dés contengono [eː].",
+        "vocabulary_ids": [
+          "word.vott",
+          "word.noeuf",
+          "word.des",
+          "word.sett"
+        ],
+        "options": [
+          "dés",
+          "vòtt",
+          "noeuf"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-otto-a-dieci.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.03.da-otto-a-dieci",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Un amico dice «vòtt dì fa». Quando è successo il fatto?",
+        "answers": [
+          "Otto giorni fa."
+        ],
+        "explanation": "Fa colloca l’evento nel passato.",
+        "vocabulary_ids": [
+          "word.vott",
+          "word.noeuf",
+          "word.des",
+          "word.sett"
+        ],
+        "options": [
+          "Fra otto giorni.",
+          "Otto giorni fa.",
+          "Nove giorni fa."
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-otto-a-dieci.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.03.da-otto-a-dieci",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «___ dì fa» per dire «otto giorni fa».",
+        "answers": [
+          "vòtt",
+          "vott"
+        ],
+        "explanation": "Vòtt indica quanti giorni sono passati.",
+        "vocabulary_ids": [
+          "word.vott",
+          "word.noeuf",
+          "word.des",
+          "word.sett"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-otto-a-dieci.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.03.da-otto-a-dieci",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina ogni numero alla sua cifra.",
+        "answers": [
+          {
+            "dés": "10",
+            "vòtt": "8",
+            "noeuf": "9"
+          }
+        ],
+        "explanation": "Otto si dice vòtt, nove noeuf e dieci dés.",
+        "vocabulary_ids": [
+          "word.vott",
+          "word.noeuf",
+          "word.des",
+          "word.sett"
+        ],
+        "pairs": [
+          {
+            "left": "dés"
+          },
+          {
+            "left": "vòtt"
+          },
+          {
+            "left": "noeuf"
+          }
+        ],
+        "right_options": [
+          "9",
+          "8",
+          "10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-otto-a-dieci.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.03.da-otto-a-dieci",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi «otto giorni fa».",
+        "answers": [
+          "vòtt dì fa"
+        ],
+        "explanation": "Prima il numero, poi dì e infine fa.",
+        "vocabulary_ids": [
+          "word.vott",
+          "word.noeuf",
+          "word.des",
+          "word.sett"
+        ],
+        "tokens": [
+          "fa",
+          "vòtt",
+          "dì"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-otto-a-dieci.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.03.da-otto-a-dieci",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Hai dieci posti e uno resta vuoto. Scrivi in milanese quanti sono occupati.",
+        "answers": [
+          "noeuf"
+        ],
+        "explanation": "Dieci meno uno fa nove.",
+        "vocabulary_ids": [
+          "word.vott",
+          "word.noeuf",
+          "word.des",
+          "word.sett"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-otto-a-dieci.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.03.da-otto-a-dieci",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi in milanese il numero che segue noeuf.",
+        "answers": [
+          "dés",
+          "des"
+        ],
+        "explanation": "Il conteggio si conclude con dés, dieci.",
+        "vocabulary_ids": [
+          "word.vott",
+          "word.noeuf",
+          "word.des",
+          "word.sett"
+        ]
+      }
     }
   ]
 }

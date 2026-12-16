@@ -220,8 +220,8 @@ class MilaneseLearningTest extends TestCase
         $this->assertCount(44, array_filter($historical, fn ($record) => str_starts_with($record['id'], 'historical.cherubini.')));
         $this->assertSame($counts['vocabulary'] - count($historical), $report['curriculum_counts']['vocabulary']);
         $this->assertFalse($report['ready']);
-        $this->assertSame(24, $counts['lesson']);
-        $this->assertSame(22, $report['curriculum_counts']['lesson']);
+        $this->assertSame(26, $counts['lesson']);
+        $this->assertSame(24, $report['curriculum_counts']['lesson']);
         $this->assertSame(2, $report['curriculum_counts']['unit_test']);
         $this->assertSame([
             'L’unità unit.03 deve contenere 10 lezioni complete.',
@@ -347,6 +347,15 @@ class MilaneseLearningTest extends TestCase
                 'tri', 'quattro', 'tri', ['vün', 'dü', 'tri', 'quater'], 'trè',
                 ['dü' => '2', 'trè' => '3', 'quater' => '4'],
                 'Su qua.', 'quater', ['quater', 'trè', 'dü', 'vün'], 'trè',
+            ],
+            'lesson.03.da-cinque-a-sette' => [
+                'cinch', ['cinch' => '5', 'sètt' => '7', 'sés' => '6'], 'cinch', 'sés',
+                ['quater', 'cinch', 'sés', 'sètt'], 'sette', 'sés', 'cinch', 'sètt',
+                ['sètt', 'sés', 'cinch', 'quater'],
+            ],
+            'lesson.03.da-otto-a-dieci' => [
+                'vòtt', 'nove', ['sètt', 'vòtt', 'noeuf', 'dés'], 'dés', 'Otto giorni fa.', 'vott',
+                ['dés' => '10', 'vòtt' => '8', 'noeuf' => '9'], ['vòtt', 'dì', 'fa'], 'noeuf', 'dés',
             ],
         ];
         $this->getJson(route('milanese.data'))
