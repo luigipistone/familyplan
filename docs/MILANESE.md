@@ -1,13 +1,10 @@
 # Imparèm el milanés — stato reale e prosecuzione
 
-**PR di lavoro, non pronta per il merge o per l’attivazione in produzione.**
+**Corso pilota riservato al profilo Luigi.**
 Il percorso pilota comprende **120 lezioni e 12 test finali**. Tutte le
 unità sono percorribili. Il catalogo raggiunge tutti gli obiettivi
 quantitativi e supera i controlli di struttura. Le grafie didattiche e le
 risposte ammesse richiedono ancora una revisione linguistica.
-Nessun merge/deploy o modifica di utenti/configurazioni/dati di produzione è
-stato eseguito. Il branch è `codex/imparem-milanese`.
-
 ## Accesso alle fonti e lezioni pilota
 
 Il blocco iniziale sui domini principali è superato. Dall’ambiente Cloud,
@@ -859,9 +856,12 @@ in questi conteggi. Non copiarli nel catalogo o in produzione.
   amministratore riceve 403. Il permesso non è mass-assignable e nasce disattivato.
 - Comando esplicito `milanese:grant-owner`: richiede un solo profilo attivo con il
   nome configurato, revoca altre assegnazioni di questo specifico permesso e lo
-  abilita al solo destinatario. **Non viene eseguito dal deploy né è stato
-  eseguito su dati reali.** L’attivazione sarà da valutare alla pubblicazione del
-  corso completo, senza chiedere all’utente di compilare materiali didattici.
+  abilita al solo destinatario. Al primo deploy su Plesk, riconosciuto
+  dall’assenza di `config/milanese.php` prima della copia, il sito torna
+  online prima della verifica del catalogo e dell’abilitazione. In caso
+  di profilo assente, ambiguo o inattivo il comando fallisce e il sito
+  resta online. Risolto il problema, eseguire `php artisan milanese:grant-owner`.
+  I deploy successivi conservano le revoche.
 - Tabelle: contenuti versionati, profilo di studio, progressi per contenuto,
   sessioni persistenti e attività giornaliera. Chiavi esterne/composite e indici
   compatibili con MySQL; sviluppo e test solo SQLite sintetico.
@@ -908,7 +908,7 @@ per incrementare il conteggio. Le voci storiche sono marcate
 
 `milanese:import` esegue un upsert transazionale e ritira i record rimossi senza
 cancellare progressi o contenuti referenziati. L’importazione idempotente è
-collegata al deploy dopo le migration **per una futura pubblicazione approvata**.
+collegata al deploy dopo le migration.
 Non abilita permessi. `milanese:import --check` controlla solo l’integrità dei
 record presenti e passa con il catalogo pilota e il repertorio storico. Non certifica che il
 corso sia completo.
@@ -956,8 +956,7 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 5. Verificare eventuali registrazioni autentiche e licenze prima di integrarle.
 6. Eseguire `milanese:verify-course`, test e browser su contenuti didattici reali;
    rivalutare anche statistiche per argomento, durata e calibrazione degli XP.
-7. Solo dopo revisione della PR e autorizzazione del proprietario, valutare
-   merge/deploy e abilitazione del profilo Luigi. Non eseguirli autonomamente.
+7. Verificare con il titolare del profilo la fruibilità del corso sui suoi dispositivi.
 
 ### Verifiche iniziali della piattaforma
 

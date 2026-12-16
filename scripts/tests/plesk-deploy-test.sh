@@ -42,6 +42,7 @@ fixture() {
     printf 'photo' > "$app/storage/app/public/photo.jpg"
     ln -s ../storage/app/public "$app/public/storage"
     printf 'stale' > "$app/app/Old.php"
+    touch "$release/config/milanese.php"
     printf 'new' > "$release/app/New.php"
     printf 'stale-asset' > "$app/public/build/old.js"
     tar -czf "$test_root/$1/release.tar.gz" -C "$release" .
@@ -97,6 +98,14 @@ test "$(stat -c %a "$app/app/New.php")" == 644
 rg_backup=$(find "$HOME/familyplan-deploy-backups" -name code-and-config.tar.gz -size +0c -print -quit)
 test -n "$rg_backup" && test "$(stat -c %a "$rg_backup")" == 600
 tar -tzf "$rg_backup" | grep -q '^./.env$'
+
+grep -q 'artisan milanese:verify-course' "$app/commands.log"
+grep -q 'artisan milanese:grant-owner' "$app/commands.log"
+
+fixture existing-course
+touch "$app/config/milanese.php"
+bash "$script" "$app" "$test_root/bin/php" "$archive" deploy
+if grep -q 'artisan milanese:grant-owner' "$app/commands.log"; then exit 1; fi
 
 fixture backup-failure
 if FAIL_BACKUP=1 bash "$script" "$app" "$test_root/bin/php" "$archive" deploy; then exit 1; fi

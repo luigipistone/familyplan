@@ -27,16 +27,13 @@ educativi e attività da fare con un adulto. Scena same-origin isolata dagli sti
 dell’app, Three.js self-hosted e progressi locali per utente/browser. Nessuna
 migration, input libero o chiamata a un modello AI. Vedere [MILO.md](MILO.md).
 
-## Corso milanese in sviluppo
+## Corso milanese
 
-Il branch di lavoro `codex/imparem-milanese` introduce `/impara-milanese` con Vue,
-permesso personale dedicato per Luigi, sessioni e progressi nel database. Il
-corso completo **non è pronto**: la ricerca delle fonti originali è bloccata dalla
-rete Cloud. Il catalogo attuale contiene solo 44 equivalenze storiche, distinte
-dal lessico contemporaneo. Nessun permesso è assegnato automaticamente in
-produzione. Stato, fonti effettivamente consultate e lavoro rimanente:
-[docs/MILANESE.md](MILANESE.md). Non eseguire merge/deploy di questa PR di lavoro
-senza una nuova revisione e autorizzazione del proprietario.
+Il percorso in `/impara-milanese` comprende 120 lezioni e 12 test.
+Al primo deploy su Plesk, dopo la riapertura del sito e la verifica
+del catalogo, il comando `milanese:grant-owner` abilita il solo profilo
+Luigi. I deploy successivi rispettano eventuali revoche.
+Per fonti, limiti linguistici e controlli consultare [MILANESE.md](MILANESE.md).
 
 ## Ambiente Codex Cloud
 

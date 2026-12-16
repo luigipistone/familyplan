@@ -108,6 +108,11 @@ tar --exclude=./storage --exclude=./public/media --exclude=./public/storage \
 # Delete stale application classes and hashed Vite assets only in code directories.
 # Never delete at the application root or in public: they contain persistent data.
 umask 022
+# Only the first installation grants access. Preserve later permission revocations.
+first_milanese_install=false
+if [[ ! -f config/milanese.php ]]; then
+    first_milanese_install=true
+fi
 changes_started=true
 for directory in app config routes resources vendor public/build; do
     rsync -rlt --delete "$release/$directory/" "$app/$directory/"
@@ -128,6 +133,11 @@ rsync -rlt --exclude=/.git/ --exclude=/.github/ --exclude=/.env --exclude=/.env.
 "$php" artisan familyplan:prune-automatic-backups
 "$php" artisan up
 maintenance=false
+if [[ "$first_milanese_install" == true ]]; then
+    stage='Milanese course verification and owner activation'
+    "$php" artisan milanese:verify-course
+    "$php" artisan milanese:grant-owner
+fi
 # Keep five complete rollback sets; never touch manual folders or incomplete sets.
 rollback_sets=()
 for candidate in "$HOME/familyplan-deploy-backups/"*; do
