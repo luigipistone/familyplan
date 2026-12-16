@@ -220,13 +220,12 @@ class MilaneseLearningTest extends TestCase
         $this->assertCount(44, array_filter($historical, fn ($record) => str_starts_with($record['id'], 'historical.cherubini.')));
         $this->assertSame($counts['vocabulary'] - count($historical), $report['curriculum_counts']['vocabulary']);
         $this->assertFalse($report['ready']);
-        $this->assertSame(48, $counts['lesson']);
-        $this->assertSame(44, $report['curriculum_counts']['lesson']);
-        $this->assertSame(4, $report['curriculum_counts']['unit_test']);
-        $this->assertSame([
-            'L’unità unit.05 deve contenere 10 lezioni complete.',
-            'L’unità unit.05 deve terminare con un solo test finale.',
-        ], $report['integrity']);
+        $this->assertSame(132, $counts['lesson']);
+        $this->assertSame(120, $report['curriculum_counts']['lesson']);
+        $this->assertSame(12, $report['curriculum_counts']['unit_test']);
+        $this->assertSame(12, $counts['unit']);
+        $this->assertGreaterThanOrEqual(1500, $counts['exercise']);
+        $this->assertSame([], $report['integrity']);
         foreach ($historical as $record) {
             $this->assertNotEmpty($record['body']['source_locator']);
             $this->assertNull($record['body']['audio'] ?? null);
@@ -464,9 +463,49 @@ class MilaneseLearningTest extends TestCase
                 'una', 'cadrega', 'el cassett', 'una cadrega', 'una seggiola', 'el cassètt', 'la taula',
             ],
         ];
+        // Exercise the remaining lessons with the same payload formats as the client.
+        $records = collect($importer->read()['records'])->keyBy('id');
+        foreach ($records->where('kind', 'lesson')->sortBy('position') as $id => $lesson) {
+            if (isset($lessons[$id])) {
+                continue;
+            }
+            foreach ($lesson['body']['exercise_ids'] as $exerciseId) {
+                $exercise = $records[$exerciseId]['body'];
+                $answer = $exercise['answers'][0];
+                if ($exercise['type'] === 'choice') {
+                    $this->assertContains($answer, $exercise['options']);
+                }
+                if ($exercise['type'] === 'order') {
+                    $remaining = $answer;
+                    $answer = [];
+                    $tokens = $exercise['tokens'];
+                    while ($tokens) {
+                        foreach ($tokens as $index => $token) {
+                            if ($remaining === $token || str_starts_with($remaining, $token.' ')) {
+                                $answer[] = $token;
+                                $remaining = ltrim(substr($remaining, strlen($token)));
+                                unset($tokens[$index]);
+                                continue 2;
+                            }
+                        }
+                        $this->fail($exerciseId);
+                    }
+                    $this->assertSame('', $remaining);
+                }
+                $lessons[$id][] = $answer;
+            }
+        }
+        foreach ([
+            5 => 'la nostra cüsina', 'un tuchèll de pan', 'nün sèmm', 'a Milàn',
+            'la sarta', 'hoo vist', 'Scolta! Pìchen!', 'ambrosian',
+        ] as $unit => $firstAnswer) {
+            $this->assertSame($firstAnswer, $lessons[sprintf('lesson.%02d.test-finale', $unit)][0]);
+        }
+        $steps = array_keys($lessons);
+        $this->assertCount(132, $steps);
         $this->getJson(route('milanese.data'))
             ->assertOk()
-            ->assertJsonStructure(['unit_titles' => ['unit.01', 'unit.02', 'unit.03', 'unit.04', 'unit.05']]);
+            ->assertJsonStructure(['unit_titles' => array_map(fn ($unit) => sprintf('unit.%02d', $unit), range(1, 12))]);
 
         foreach (array_slice(array_keys($lessons), 1) as $lockedLesson) {
             $this->postJson(route('milanese.start'), ['lesson_id' => $lockedLesson])->assertForbidden();
@@ -478,33 +517,9 @@ class MilaneseLearningTest extends TestCase
             if (str_ends_with($lessonId, '.test-finale')) {
                 $session->assertJsonPath('lesson.unit_test', true)->assertJsonMissingPath('lesson.vocabulary');
             }
-            if ($lessonId === 'lesson.02.test-finale') {
-                $this->postJson(route('milanese.start'), ['lesson_id' => 'lesson.03.uno-e-due'])
-                    ->assertForbidden();
-            }
-            if ($lessonId === 'lesson.03.test-finale') {
-                $this->postJson(route('milanese.start'), ['lesson_id' => 'lesson.04.genitori-e-figli'])
-                    ->assertForbidden();
-            }
-            if ($lessonId === 'lesson.04.test-finale') {
-                $this->postJson(route('milanese.start'), ['lesson_id' => 'lesson.05.casa-e-stanze'])
-                    ->assertForbidden();
-            }
-            if ($lessonId === 'lesson.04.chiedere-eta') {
-                $this->postJson(route('milanese.start'), ['lesson_id' => 'lesson.04.test-finale'])
-                    ->assertForbidden();
-            }
-            if ($lessonId === 'lesson.03.prima-fino-dopo') {
-                $this->postJson(route('milanese.start'), ['lesson_id' => 'lesson.03.test-finale'])
-                    ->assertForbidden();
-            }
-            if ($lessonId === 'lesson.02.negare-con-mai') {
-                $this->postJson(route('milanese.start'), ['lesson_id' => 'lesson.02.test-finale'])
-                    ->assertForbidden();
-            }
-            if ($lessonId === 'lesson.01.test-finale') {
-                $this->postJson(route('milanese.start'), ['lesson_id' => 'lesson.02.articoli-el-la-i'])
-                    ->assertForbidden();
+            $next = $steps[array_search($lessonId, $steps, true) + 1] ?? null;
+            if ($next !== null) {
+                $this->postJson(route('milanese.start'), ['lesson_id' => $next])->assertForbidden();
             }
             foreach ($answers as $position => $answer) {
                 $result = $this->postJson('/impara-milanese/sessioni/'.$session->json('id').'/risposte', [

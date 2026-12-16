@@ -1,9 +1,10 @@
 # Imparèm el milanés — stato reale e prosecuzione
 
 **PR di lavoro, non pronta per il merge o per l’attivazione in produzione.**
-La piattaforma è implementata e testabile; **il corso didattico richiesto non è
-completo e non è pronto all’uso**. Non sono state create 120 lezioni vuote, né
-esercizi seriali o varianti artificiali per raggiungere i numeri richiesti.
+Il percorso pilota comprende **120 lezioni e 12 test finali**. Tutte le
+unità sono percorribili. Restano da ampliare il lessico, le schede
+grammaticali, i modi di dire e i dialoghi. Le grafie didattiche e le
+risposte ammesse richiedono ancora una revisione linguistica.
 Nessun merge/deploy o modifica di utenti/configurazioni/dati di produzione è
 stato eseguito. Il branch è `codex/imparem-milanese`.
 
@@ -271,6 +272,15 @@ Una ricerca tra audio e video di Internet Archive con «Milano», uno
 fra «dialetto» e «dialetti» e almeno uno fra «cortile», «case di
 ringhiera», «osteria» e «botteghe» non ha restituito risultati nei
 metadati. Resta aperta la ricerca di una conversazione spontanea.
+
+Per cercare conversazioni sui trasporti e sulla spesa ho interrogato i
+metadati audio e video di Internet Archive con «Milano», «dialetto» o
+«dialetti» e almeno uno fra «pendolari», «tram», «ferrovieri», «tranvieri»
+e «mercati». I soli tre risultati sono opere di Delio Tessa,
+[El bel Magheta](https://archive.org/details/delio-tessa-el-bel-magheta-acg),
+[El caval de bara](https://archive.org/details/2021-06-26-tessa-delio-el-caval-de-bara-acg-pul-amplif-001)
+e [De là del mur](https://archive.org/details/delio-tessa-de-la-del-mur).
+I metadati non documentano una conversazione spontanea contemporanea.
 
 ### Lezioni della prima unità
 
@@ -544,8 +554,8 @@ non permette di stabilire quale plurale prevalga oggi nella conversazione.
 
 ### Quinta unità — Casa, oggetti e abbigliamento
 
-La prima lezione si sblocca dopo il test della quarta unità. Le quattro
-lezioni hanno dieci esercizi ciascuna. Le grafie didattiche derivano
+La prima lezione si sblocca dopo il test della quarta unità. Le prime quattro
+lezioni hanno dieci esercizi ciascuna, le altre sei ne hanno dodici. Le grafie didattiche derivano
 dalle risposte al questionario di *AIS, reloaded* per Milano 261.
 
 1. **La casa e le stanze** usa *sü la nostra cà* (carta 395, risposta
@@ -578,6 +588,135 @@ Wikizionario separa le vocali nella sillabazione. Per *cadrega* il
 Wikizionario indica una e lunga e l’AIS non ne marca la durata.
 Le altre grafie dell’unità restano da confrontare con fonti scritte
 indipendenti.
+
+5. **Davanti e dietro in camera** — Localizza un oggetto rispetto al letto o all’armadio.
+6. **Fare il bucato** — Distingui il lavaggio dal risciacquo.
+7. **Piegare e riporre** — Indica che cosa piegare e che cosa pulire.
+8. **Un bottone da riattaccare** — Scegli gli strumenti per riattaccare un bottone.
+9. **Cappelli e materiali** — Distingui i cappelli dal materiale.
+10. **Scarpe, cintura e fibbia** — Individua le parti della cintura e descrivi la cura delle scarpe.
+
+### Unità 6 — Alimentazione, cucina e ristorante
+
+1. **Il pane a tavola** — Passa da un pezzo di pane a pochi o molti pezzi.
+2. **La frutta al mercato** — Distingui le mele dal sapore e riconosci le pere.
+3. **Condire un piatto** — Scegli fra sale, pepe e olio.
+4. **Pentole e utensili** — Indica l’utensile adatto per cuocere, coprire o mescolare.
+5. **Preparare le patate** — Passa dall’infinito di bollire alla forma personale.
+6. **Crudo, cotto o bruciato** — Descrivi lo stato della carne e un errore di cottura.
+7. **Leggere un menù** — Riconosci polenta, frittata e focaccia sul menù.
+8. **Al ristorante, da bere** — Indica il bicchiere e commenta le bevande.
+9. **Accettare o declinare un assaggio** — Rispondi a un’offerta a seconda della fame.
+10. **Dopo il pasto** — Metti in sequenza lavaggio e asciugatura dei piatti.
+
+### Unità 7 — Verbi fondamentali e coniugazioni
+
+1. **Essere al presente** — Usa il presente di essere con le sei persone.
+2. **Avere e il suono di gh** — Usa il presente di avere con le sei persone.
+3. **Fare da soli e in gruppo** — Usa il presente di fare con le sei persone.
+4. **Andare, dalla partenza alla meta** — Usa il presente di andare con le sei persone.
+5. **Venire verso chi parla** — Usa il presente di venire con le sei persone.
+6. **Dare e riconoscere il destinatario** — Usa il presente di dare con le sei persone.
+7. **Dire e riferire** — Usa il presente di dire con le sei persone.
+8. **Volere e scegliere** — Usa il presente di volere con le sei persone.
+9. **Potere e disponibilità** — Usa il presente di potere con le sei persone.
+10. **Vendere al mercato** — Usa il presente di vendere con le sei persone.
+
+### Unità 8 — Milano, città, trasporti e indicazioni
+
+1. **Milano e i suoi abitanti** — Distingui la città dai nomi dei suoi abitanti.
+2. **Da dove vieni e dove vai** — Chiedi la provenienza e la destinazione.
+3. **Appuntamento in piazza** — Scegli un punto di incontro in piazza.
+4. **Vicoli e percorsi** — Riconosci tre tipi di percorso.
+5. **Qui, là e lontano** — Invita più persone ad avvicinarsi o ad allontanarsi.
+6. **Salire e scendere** — Segui indicazioni per salire o scendere.
+7. **Ruote e rotaie** — Distingui la ruota dalla rotaia e dal veicolo.
+8. **Dalla stazione al negozio** — Indica chi rimane dentro e chi è fuori.
+9. **I corsi d’acqua di Milano** — Riconosci Olona, Seveso e Lambro dai nomi milanesi.
+10. **Riconoscere una piazza dalle campane** — Collega le campane al campanile e alla chiesa.
+
+### Unità 9 — Lavoro e vita quotidiana
+
+1. **In bottega, chi fa che cosa** — Distingui chi confeziona la giacca dal capo finito.
+2. **Legno, ferro e scarpe** — Associa tre artigiani ai materiali che lavorano.
+3. **Dal grano alla farina** — Riconosci chi lavora al mulino e che cosa produce.
+4. **La giornata di lavoro** — Passa da lavorare a una frase sul mestiere di qualcuno.
+5. **La paga e il portamonete** — Distingui una moneta dal denaro in generale.
+6. **Prestiti e debiti** — Descrivi un prestito e chiedi un pagamento.
+7. **Il risveglio** — Distingui svegliarsi da svegliare qualcuno.
+8. **La fretta e il ritardo** — Invita un gruppo ad affrettarsi e indica un arrivo recente.
+9. **Fare una pausa con gli amici** — Racconta dove passi la pausa e con chi.
+10. **Il tempo libero** — Riconosci il gioco del nascondino e l’azione di indovinare.
+
+### Unità 10 — Tempi verbali e costruzioni avanzate
+
+1. **Un fatto già avvenuto** — Distingui chi ha visto qualcosa da chi ha dimenticato.
+2. **Il passato con essere** — Riconosci l’accordo del participio con il soggetto.
+3. **Due azioni contemporanee** — Collega due azioni con il corrispondente di mentre.
+4. **Abitudine e durata** — Distingui frequenza, durata e interruzione.
+5. **Guardare avanti con il futuro** — Riconosci la persona e la negazione nel futuro.
+6. **Il condizionale a tavola** — Esprimi una preferenza e chiedi che cosa mangerebbe l’altro.
+7. **Se avessi fame** — Combina la condizione e la conseguenza in un’ipotesi a tavola.
+8. **Ipotesi sul lavoro** — Collega una paga migliore a una conseguenza ipotetica.
+9. **Volontà e alternative** — Distingui chi vuole qualcosa da chi dovrebbe agire.
+10. **Dire qualcosa a qualcuno** — Cambia il destinatario di un invito a dire qualcosa.
+
+### Unità 11 — Conversazioni e situazioni reali
+
+1. **Qualcuno bussa** — Reagisci a chi bussa chiedendo di aprire.
+2. **Una frase da ripetere** — Segnala che non hai capito e riconosci la proposta di ripetere.
+3. **Guardare fuori** — Chiedi che tempo fa e se piove.
+4. **Una visita inaspettata** — Saluta e rispondi a una domanda sulla provenienza.
+5. **La scelta in negozio** — Conferma quale merce desideri.
+6. **Discutere un prezzo** — Contesta una valutazione del prezzo.
+7. **Proporre uno spuntino** — Accetta un invito e segnala quanto pane resta.
+8. **Cercare un oggetto** — Spiega dove hai già cercato un oggetto.
+9. **Aspettare o partire** — Chiedi tempo a chi vuole partire subito.
+10. **Prima di dormire** — Riconosci una domanda sul sonno e proponi di riposare.
+
+### Unità 12 — Modi di dire, proverbi, ironia e cultura milanese
+
+1. **Tre nomi della città e dei suoi abitanti** — Confronta milanese, meneghino e ambrosiano.
+2. **Il calendario milanese** — Riconosci il patrono e due feste del calendario.
+3. **Dire senza dire tutto** — Riconosci un giudizio figurato e due reazioni colloquiali.
+4. **Il brindisi di Meneghino** — Individua nel brindisi il vino, le nozze e la voce del poeta.
+5. **Improvvisare versi a tavola** — Interpreta l’immagine della briglia e l’improvvisazione poetica.
+6. **La giustizia e la ragnatela** — Spiega chi sfugge alla rete nella favola di Porta.
+7. **Proverbi della ricerca e del silenzio** — Abbina un proverbio a chi cerca, tace o insiste troppo.
+8. **Fiducia, ascolto e prudenza** — Distingui la prudenza dal rifiuto di ascoltare.
+9. **Il tempo e la pazienza** — Confronta il tempo della maturazione con quello dell’attesa.
+10. **Una chiusa per il corso** — Scegli la massima adatta a un apprendista, a una lite o a una conclusione.
+
+### Fonti e verifiche delle unità 5–12
+
+Le lezioni delle unità 6–12 propongono dodici esercizi ciascuna,
+tredici nell’unità 7 per lavorare sulle sei persone. Ogni unità termina
+con dodici quesiti. Per superare il test occorrono almeno dieci risposte
+corrette al primo tentativo.
+
+Per risalire al dato orale, seguire gli identificativi in `vocabulary_ids`
+fino a `source_locator` nel catalogo. Il riferimento indica la carta e
+la risposta di *AIS, reloaded* per Milano 261. Le tabelle dell’unità 7
+separano le forme raccolte nella stessa risposta. Le scene in città,
+le consegne e i dieci dialoghi dell’unità 11 sono costruzioni didattiche.
+Per esempio, la domanda *Te mangiarìet?* (206374), la risposta
+*Vulentera!* (207026) e l’osservazione *Gh’è pòch pan* (212359)
+provengono da tre risposte distinte. La sequenza serve a esercitare i
+turni di parola. Nessuna registrazione di questo scambio è disponibile.
+
+Nell’unità 12 le prime tre lezioni seguono ancora l’atlante. Per le
+lezioni 4–6 sono stati confrontati i passi delle *Poesie* di Carlo Porta
+[n. 14](https://it.wikisource.org/w/index.php?oldid=3745617),
+[n. 54](https://it.wikisource.org/w/index.php?oldid=3745677) e
+[n. 61](https://it.wikisource.org/w/index.php?oldid=3745685).
+Le lezioni 7–10 usano dodici passi delle sestine 2, 5, 6, 75, 76 e 140
+della [Raccolta de proverbi milanes](https://it.wikisource.org/w/index.php?oldid=3823915)
+(anonimo, 1821). I testi originali sono di pubblico dominio. Le trascrizioni
+sono dei collaboratori di Wikisource ([CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/deed.it/)).
+I brani conservano la grafia storica. Le rese italiane e le indicazioni
+di lettura sono didattiche. Queste citazioni documentano l’uso letterario
+e proverbiale dell’epoca. La loro diffusione nel parlato odierno resta da
+verificare.
 
 ### Consultazione effettiva
 
@@ -612,14 +751,14 @@ validata.
 | Contenuto | Incluso | Obiettivo richiesto |
 | --- | ---: | ---: |
 | Voci di riferimento storico | 50 (44 Cherubini, 2 formule da Porta e 4 espressioni da Tessa) | Non sostituiscono il lessico del corso |
-| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 116 | 1.000 |
-| Unità didattiche nel catalogo | 4 complete e 1 parziale | 12 |
-| Lezioni complete nei contenuti pilota | 44 | 120 |
-| Esercizi didattici e quesiti di verifica | 488 (440 di lezione e 48 dei test) | 1.500 |
-| Test di unità | 4 | 12 |
-| Schede grammaticali | 1 | 40 |
-| Modi di dire e proverbi | 0 | 100 |
-| Dialoghi | 1 | 50 |
+| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 363 | 1.000 |
+| Unità didattiche nel catalogo | 12 complete | 12 |
+| Lezioni complete nei contenuti pilota | 120 | 120 |
+| Esercizi didattici e quesiti di verifica | 1.506 (1.362 di lezione e 144 dei test) | 1.500 |
+| Test di unità | 12 | 12 |
+| Schede grammaticali | 21 | 40 |
+| Modi di dire e proverbi | 12 | 100 |
+| Dialoghi | 11 | 50 |
 | Audio autentici integrati | 0 | Solo se legalmente verificati |
 
 I dati sintetici nei test e nel database SQLite isolato del browser sono
@@ -672,10 +811,9 @@ in questi conteggi. Non copiarli nel catalogo o in produzione.
 
 ## Contenuti e importazione
 
-Il catalogo è `resources/content/milanese/course.json`. Le 12 unità desiderate
-sono elencate nel piano editoriale nei metadati. Il catalogo contiene i
-record delle prime quattro unità, ciascuna con dieci lezioni e un test finale,
-e le prime quattro lezioni della quinta unità.
+Il catalogo è `resources/content/milanese/course.json`. Il piano editoriale
+nei metadati elenca le dodici unità. Ogni unità contiene dieci lezioni
+e un test finale.
 Ogni record pubblicato deve avere fonte consultata e stato di verifica.
 Le lezioni includono teoria, obiettivo, pronuncia, esempi, vocaboli e
 10–15 esercizi. Il test usa la stessa correzione e ha un’introduzione con
@@ -724,9 +862,8 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
    edizione, pagina o lemma, URL, licenza e ambito per ogni materiale.
 2. Verificare la scelta grafica del progetto pilota con ulteriori fonti e
    mantenere esplicita la provenienza delle varianti.
-3. Completare e verificare le 120 lezioni del piano richiesto, il lessico,
-   esempi e pronuncia; produrre 1.500 esercizi non duplicati, 12 test, 40 schede,
-   100 modi di dire e 50 dialoghi. Nessun contenuto da far compilare all’utente.
+3. Aggiungere e verificare 637 voci di lessico, 19 schede grammaticali,
+   88 modi di dire o proverbi e 39 dialoghi per raggiungere gli obiettivi.
 4. Rivedere sequenza, prerequisiti, ambiguità dei distrattori, alternative corrette
    e adeguatezza al principiante. La verifica automatica non sostituisce questa
    revisione linguistica.
@@ -757,9 +894,10 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 - In Chromium con viewport mobile e database SQLite isolato, verificati
   accesso, percorso, correzione della terza lezione dell’unità 2 e sblocco
   della quarta. Le schermate di prova usano un profilo sintetico.
-- PHPUnit passa con 53 test e 1.622 asserzioni. Il test delle lezioni pilota usa
-  l’API del corso, verifica lo sblocco sequenziale e completa 44 lezioni e i quattro test finali, per 488 quesiti.
-- `milanese:verify-course` restituisce il codice 1 previsto per il corso
-  incompleto. Le prime quattro unità superano il controllo di struttura.
-  Alla quinta mancano sei lezioni e il test finale.
-  Nel corso restano 76 lezioni e 8 test finali.
+- PHPUnit passa con 53 test e 4.906 asserzioni. Il test via API percorre
+  120 lezioni e 12 verifiche, controlla i blocchi fra le tappe e risponde
+  a 1.506 quesiti. Per le nuove lezioni usa le soluzioni del catalogo e
+  controlla separatamente la prima risposta di ciascun nuovo test finale.
+  Questa prova verifica il funzionamento del percorso.
+- `milanese:verify-course` segnala zero errori di integrità e restituisce
+  codice 1 per le quattro categorie ancora sotto soglia.
