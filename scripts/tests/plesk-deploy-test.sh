@@ -102,11 +102,6 @@ tar -tzf "$rg_backup" | grep -q '^./.env$'
 grep -q 'artisan milanese:verify-course' "$app/commands.log"
 grep -q 'artisan milanese:grant-owner' "$app/commands.log"
 
-fixture existing-course
-touch "$app/config/milanese.php"
-bash "$script" "$app" "$test_root/bin/php" "$archive" deploy
-if grep -q 'artisan milanese:grant-owner' "$app/commands.log"; then exit 1; fi
-
 fixture backup-failure
 if FAIL_BACKUP=1 bash "$script" "$app" "$test_root/bin/php" "$archive" deploy; then exit 1; fi
 test -f "$app/app/Old.php" && test ! -e "$app/app/New.php"
@@ -118,4 +113,9 @@ if FAIL_MIGRATION=1 bash "$script" "$app" "$test_root/bin/php" "$archive" deploy
 test -f "$app/storage/framework/down"
 ! grep -q 'artisan up' "$app/commands.log"
 test -f "$HOME/familyplan-deploy-backups/20200101T000003Z-1/data.zip"
+fixture existing-course
+touch "$app/config/milanese.php"
+bash "$script" "$app" "$test_root/bin/php" "$archive" deploy
+if grep -q 'artisan milanese:grant-owner' "$app/commands.log"; then exit 1; fi
+
 echo 'Deploy integration checks passed.'
