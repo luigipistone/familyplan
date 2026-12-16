@@ -220,8 +220,8 @@ class MilaneseLearningTest extends TestCase
         $this->assertCount(44, array_filter($historical, fn ($record) => str_starts_with($record['id'], 'historical.cherubini.')));
         $this->assertSame($counts['vocabulary'] - count($historical), $report['curriculum_counts']['vocabulary']);
         $this->assertFalse($report['ready']);
-        $this->assertSame(37, $counts['lesson']);
-        $this->assertSame(34, $report['curriculum_counts']['lesson']);
+        $this->assertSame(39, $counts['lesson']);
+        $this->assertSame(36, $report['curriculum_counts']['lesson']);
         $this->assertSame(3, $report['curriculum_counts']['unit_test']);
         $this->assertSame([
             'L’unità unit.04 deve contenere 10 lezioni complete.',
@@ -410,6 +410,16 @@ class MilaneseLearningTest extends TestCase
             'lesson.04.cugini-e-cugine' => [
                 'mia cüsina', 'mio cugino', 'mia', 'Le mie cugine.', ['i', 'mè', 'cüsin'],
                 'le mie cugine', 'cüsina', 'mè cüsin', 'Ci sono più persone.', 'mia cüsina',
+            ],
+            'lesson.04.zii-e-zie' => [
+                'el sò ziu', 'la loro zia', 'sò',
+                ['el sò ziu' => 'Il fratello della mamma', 'la sua zia' => 'La sorella della mamma'],
+                'La u.', ['i', 'sò', 'zii'], 'Le loro zie.', 'i loro zii', 'i sò zii', 'el sò ziu',
+            ],
+            'lesson.04.nozze-e-coniugi' => [
+                'el spusalisi', 'mio marito', 'sua', ['el', 'mè', 'marì'],
+                ['el mè marì' => 'mio marito', 'la sua mié' => 'sua moglie', 'el spusalisi' => 'le nozze'],
+                'el', 'li', 'sua moglie', 'marì', 'el spusalisi',
             ],
         ];
         $this->getJson(route('milanese.data'))

@@ -15744,6 +15744,807 @@
           "word.cusina"
         ]
       }
+    },
+    {
+      "id": "word.ziu",
+      "kind": "vocabulary",
+      "position": 136,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "ziu",
+        "italian": "zio",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈz̠iˑu]",
+        "source_locator": "Milano 261, carta 19, risposta 265577.",
+        "usage_note": "Grafia didattica. In el sò ziu, «il loro zio».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.zia",
+      "kind": "vocabulary",
+      "position": 137,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "zia",
+        "italian": "zia",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈz̠iɐ]",
+        "source_locator": "Milano 261, carta 20, risposta 265758.",
+        "usage_note": "Grafia didattica. In la sua zia, «la loro zia».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.zii",
+      "kind": "vocabulary",
+      "position": 138,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "zii",
+        "italian": "zii, zie",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈz̠iˑi / z̠iˑi̯]",
+        "source_locator": "Milano 261, carta 19, risposta 265577 e carta 20, risposta 265758.",
+        "usage_note": "Grafia didattica. La grafia i sò zii riunisce due trascrizioni leggermente diverse.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.spusalisi",
+      "kind": "vocabulary",
+      "position": 139,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "spusalisi",
+        "italian": "nozze, matrimonio",
+        "category": "matrimonio",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[s̠puz̠ɐˈlis̠i]",
+        "source_locator": "Milano 261, carta 71, risposta 250326.",
+        "usage_note": "Grafia didattica. In el spusalisi, «le nozze».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.mari",
+      "kind": "vocabulary",
+      "position": 140,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "marì",
+        "italian": "marito",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[maˈri]",
+        "source_locator": "Milano 261, carta 72, risposta 243178.",
+        "usage_note": "Grafia didattica. In el mè marì, «mio marito».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.mie",
+      "kind": "vocabulary",
+      "position": 141,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "mié",
+        "italian": "moglie",
+        "category": "parentela",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[miˈe̞]",
+        "source_locator": "Milano 261, carta 73, risposta 243340.",
+        "usage_note": "Grafia didattica. In la sua mié, «sua moglie».",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "lesson.04.zii-e-zie",
+      "kind": "lesson",
+      "position": 38,
+      "published": true,
+      "parent_id": "unit.04",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Zii e zie",
+        "objective": "Indica lo zio o la zia di due persone e passa al plurale.",
+        "theory": "Anna e Luca sono fratelli. Paolo è il fratello della loro mamma. Per indicarlo dici «el sò ziu». Per la sorella della mamma dici «la sua zia». Qui sò e sua si riferiscono entrambi ad Anna e Luca. Le carte 19 e 20 di Milano danno due plurali che rendiamo con la stessa grafia didattica, i sò zii. Per tradurre in italiano serve il contesto.",
+        "examples": [
+          {
+            "milanese": "el sò ziu",
+            "italian": "il loro zio"
+          },
+          {
+            "milanese": "la sua zia",
+            "italian": "la loro zia"
+          },
+          {
+            "milanese": "i sò zii",
+            "italian": "i loro zii oppure le loro zie"
+          }
+        ],
+        "pronunciation": "In ziu [ˈz̠iˑu] e zia [ˈz̠iɐ] è accentata la i. L’iniziale è una s sonora. Per i plurali la carta 19 riporta [ˈz̠iˑi] e la 20 [z̠iˑi̯]. Nella seconda forma la i finale non crea una sillaba a sé.",
+        "summary": "Per Anna e Luca distingui el sò ziu da la sua zia. Al plurale guarda chi viene indicato.",
+        "vocabulary_ids": [
+          "word.ziu",
+          "word.zia",
+          "word.zii"
+        ],
+        "exercise_ids": [
+          "lesson.04.zii-e-zie.01",
+          "lesson.04.zii-e-zie.02",
+          "lesson.04.zii-e-zie.03",
+          "lesson.04.zii-e-zie.04",
+          "lesson.04.zii-e-zie.05",
+          "lesson.04.zii-e-zie.06",
+          "lesson.04.zii-e-zie.07",
+          "lesson.04.zii-e-zie.08",
+          "lesson.04.zii-e-zie.09",
+          "lesson.04.zii-e-zie.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.zii-e-zie.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.04.zii-e-zie",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Paolo è il fratello della mamma di Anna e Luca. Come lo indichi?",
+        "answers": [
+          "el sò ziu"
+        ],
+        "explanation": "Paolo è il loro zio.",
+        "vocabulary_ids": [
+          "word.ziu",
+          "word.zia",
+          "word.zii"
+        ],
+        "options": [
+          "la sua zia",
+          "el sò ziu",
+          "i sò zii"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.zii-e-zie.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.04.zii-e-zie",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Parli di Anna e Luca. Traduci «la sua zia» riferendoti a entrambi.",
+        "answers": [
+          "la loro zia",
+          "loro zia"
+        ],
+        "explanation": "Nella carta 20 il possessivo si riferisce a più persone.",
+        "vocabulary_ids": [
+          "word.ziu",
+          "word.zia",
+          "word.zii"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.zii-e-zie.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.04.zii-e-zie",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «el ___ ziu» per indicare il loro zio.",
+        "answers": [
+          "sò",
+          "so"
+        ],
+        "explanation": "Sò precede ziu.",
+        "vocabulary_ids": [
+          "word.ziu",
+          "word.zia",
+          "word.zii"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.zii-e-zie.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.04.zii-e-zie",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina le espressioni alle persone nella famiglia di Anna e Luca.",
+        "answers": [
+          {
+            "el sò ziu": "Il fratello della mamma",
+            "la sua zia": "La sorella della mamma"
+          }
+        ],
+        "explanation": "Il singolare distingue ziu da zia.",
+        "vocabulary_ids": [
+          "word.ziu",
+          "word.zia",
+          "word.zii"
+        ],
+        "pairs": [
+          {
+            "left": "el sò ziu"
+          },
+          {
+            "left": "la sua zia"
+          }
+        ],
+        "right_options": [
+          "La sorella della mamma",
+          "Il fratello della mamma"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.zii-e-zie.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.04.zii-e-zie",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale vocale distingue la fine di ziu da quella di zia?",
+        "answers": [
+          "La u."
+        ],
+        "explanation": "Ziu termina in u e zia in a.",
+        "vocabulary_ids": [
+          "word.ziu",
+          "word.zia",
+          "word.zii"
+        ],
+        "options": [
+          "La i.",
+          "La e.",
+          "La u."
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.zii-e-zie.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.04.zii-e-zie",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi «le loro zie» secondo la grafia della lezione.",
+        "answers": [
+          "i sò zii"
+        ],
+        "explanation": "Al plurale si usa i davanti a sò.",
+        "vocabulary_ids": [
+          "word.ziu",
+          "word.zia",
+          "word.zii"
+        ],
+        "tokens": [
+          "zii",
+          "i",
+          "sò"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.zii-e-zie.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.04.zii-e-zie",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Nella foto ci sono le due sorelle del papà di Anna e Luca. Come traduci «i sò zii»?",
+        "answers": [
+          "Le loro zie."
+        ],
+        "explanation": "Sono due sorelle del padre, quindi due zie.",
+        "vocabulary_ids": [
+          "word.ziu",
+          "word.zia",
+          "word.zii"
+        ],
+        "options": [
+          "Il loro zio.",
+          "La loro zia.",
+          "Le loro zie."
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.zii-e-zie.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.04.zii-e-zie",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «i sò zii» riferito ad Anna e Luca. Senza la foto sono possibili due letture.",
+        "answers": [
+          "i loro zii",
+          "le loro zie",
+          "loro zii",
+          "loro zie"
+        ],
+        "explanation": "La grafia della lezione vale per entrambi i plurali.",
+        "vocabulary_ids": [
+          "word.ziu",
+          "word.zia",
+          "word.zii"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.zii-e-zie.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.04.zii-e-zie",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Riscrivi «la sua zia» al plurale nella grafia della lezione.",
+        "answers": [
+          "i sò zii",
+          "i so zii"
+        ],
+        "explanation": "La diventa i e sua diventa sò.",
+        "vocabulary_ids": [
+          "word.ziu",
+          "word.zia",
+          "word.zii"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.zii-e-zie.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.04.zii-e-zie",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Indichi un solo zio di Anna e Luca. Scrivi «il loro zio» secondo il modello.",
+        "answers": [
+          "el sò ziu",
+          "el so ziu"
+        ],
+        "explanation": "Al singolare tornano el e ziu.",
+        "vocabulary_ids": [
+          "word.ziu",
+          "word.zia",
+          "word.zii"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.nozze-e-coniugi",
+      "kind": "lesson",
+      "position": 39,
+      "published": true,
+      "parent_id": "unit.04",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Le nozze e i coniugi",
+        "objective": "Distingui il nome della cerimonia dai nomi dei coniugi.",
+        "theory": "Giulia e Carlo sfogliano le foto del loro matrimonio. La didascalia «el spusalisi» indica le nozze. Giulia presenta Carlo con «el mè marì». Un amico indica Giulia e dice «la sua mié», riferendosi alla moglie di Carlo. Nella carta 71 di Milano a «le nozze» corrisponde un gruppo con articolo singolare. Le grafie sono didattiche.",
+        "examples": [
+          {
+            "milanese": "el spusalisi",
+            "italian": "le nozze"
+          },
+          {
+            "milanese": "el mè marì",
+            "italian": "mio marito"
+          },
+          {
+            "milanese": "la sua mié",
+            "italian": "sua moglie"
+          }
+        ],
+        "pronunciation": "In spusalisi [s̠puz̠ɐˈlis̠i] è accentata la sillaba li. Marì [maˈri] termina con una i accentata. In mié [miˈe̞] la vocale accentata è la e finale.",
+        "summary": "El spusalisi indica l’evento. El mè marì e la sua mié indicano le persone.",
+        "vocabulary_ids": [
+          "word.spusalisi",
+          "word.mari",
+          "word.mie"
+        ],
+        "exercise_ids": [
+          "lesson.04.nozze-e-coniugi.01",
+          "lesson.04.nozze-e-coniugi.02",
+          "lesson.04.nozze-e-coniugi.03",
+          "lesson.04.nozze-e-coniugi.04",
+          "lesson.04.nozze-e-coniugi.05",
+          "lesson.04.nozze-e-coniugi.06",
+          "lesson.04.nozze-e-coniugi.07",
+          "lesson.04.nozze-e-coniugi.08",
+          "lesson.04.nozze-e-coniugi.09",
+          "lesson.04.nozze-e-coniugi.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.nozze-e-coniugi.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.04.nozze-e-coniugi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale didascalia indica la cerimonia?",
+        "answers": [
+          "el spusalisi"
+        ],
+        "explanation": "Spusalisi indica il matrimonio.",
+        "vocabulary_ids": [
+          "word.spusalisi",
+          "word.mari",
+          "word.mie"
+        ],
+        "options": [
+          "el spusalisi",
+          "el mè marì",
+          "la sua mié"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.nozze-e-coniugi.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.04.nozze-e-coniugi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «el mè marì».",
+        "answers": [
+          "mio marito",
+          "il mio marito"
+        ],
+        "explanation": "Mè si riferisce alla persona che parla.",
+        "vocabulary_ids": [
+          "word.spusalisi",
+          "word.mari",
+          "word.mie"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.nozze-e-coniugi.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.04.nozze-e-coniugi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «la ___ mié» per dire «sua moglie».",
+        "answers": [
+          "sua"
+        ],
+        "explanation": "La carta 73 riporta sua prima di mié.",
+        "vocabulary_ids": [
+          "word.spusalisi",
+          "word.mari",
+          "word.mie"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.nozze-e-coniugi.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.04.nozze-e-coniugi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi le parole con cui Giulia presenta Carlo come suo marito.",
+        "answers": [
+          "el mè marì"
+        ],
+        "explanation": "El precede il possessivo mè.",
+        "vocabulary_ids": [
+          "word.spusalisi",
+          "word.mari",
+          "word.mie"
+        ],
+        "tokens": [
+          "marì",
+          "el",
+          "mè"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.nozze-e-coniugi.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.04.nozze-e-coniugi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina le espressioni ai significati italiani.",
+        "answers": [
+          {
+            "el mè marì": "mio marito",
+            "la sua mié": "sua moglie",
+            "el spusalisi": "le nozze"
+          }
+        ],
+        "explanation": "Marì e mié indicano i coniugi, spusalisi la cerimonia.",
+        "vocabulary_ids": [
+          "word.spusalisi",
+          "word.mari",
+          "word.mie"
+        ],
+        "pairs": [
+          {
+            "left": "el mè marì"
+          },
+          {
+            "left": "la sua mié"
+          },
+          {
+            "left": "el spusalisi"
+          }
+        ],
+        "right_options": [
+          "le nozze",
+          "sua moglie",
+          "mio marito"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.nozze-e-coniugi.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.04.nozze-e-coniugi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale articolo apre la risposta milanese per «le nozze»?",
+        "answers": [
+          "el"
+        ],
+        "explanation": "La carta 71 usa il singolare el.",
+        "vocabulary_ids": [
+          "word.spusalisi",
+          "word.mari",
+          "word.mie"
+        ],
+        "options": [
+          "i",
+          "el",
+          "la"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.nozze-e-coniugi.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.04.nozze-e-coniugi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale sillaba porta l’accento in spusalisi?",
+        "answers": [
+          "li"
+        ],
+        "explanation": "Il segno di accento nella trascrizione precede li.",
+        "vocabulary_ids": [
+          "word.spusalisi",
+          "word.mari",
+          "word.mie"
+        ],
+        "options": [
+          "sa",
+          "si",
+          "li"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.nozze-e-coniugi.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.04.nozze-e-coniugi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «la sua mié».",
+        "answers": [
+          "sua moglie",
+          "la sua moglie"
+        ],
+        "explanation": "Mié significa moglie.",
+        "vocabulary_ids": [
+          "word.spusalisi",
+          "word.mari",
+          "word.mie"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.nozze-e-coniugi.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.04.nozze-e-coniugi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi la sola parola per «marito».",
+        "answers": [
+          "marì",
+          "mari"
+        ],
+        "explanation": "Marì ha la i finale accentata.",
+        "vocabulary_ids": [
+          "word.spusalisi",
+          "word.mari",
+          "word.mie"
+        ]
+      }
+    },
+    {
+      "id": "lesson.04.nozze-e-coniugi.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.04.nozze-e-coniugi",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi «le nozze» in milanese con l’articolo della lezione.",
+        "answers": [
+          "el spusalisi"
+        ],
+        "explanation": "In milanese il gruppo inizia con el.",
+        "vocabulary_ids": [
+          "word.spusalisi",
+          "word.mari",
+          "word.mie"
+        ]
+      }
     }
   ]
 }
