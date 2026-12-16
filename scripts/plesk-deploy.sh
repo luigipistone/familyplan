@@ -60,7 +60,25 @@ stage='deployment (see failing line)'
 # Serialize deployments on the server, including runs from other clients.
 exec 9>storage/framework/familyplan-deploy.lock
 flock -n 9 || { echo 'Another deployment is running.' >&2; exit 1; }
-test ! -f storage/framework/down || { echo 'Application already in maintenance.' >&2; exit 1; }
+# Recover only the interrupted first Milanese release, with its rollback set intact.
+resume_milanese=false
+if [[ -f storage/framework/down ]]; then
+    prior="$HOME/familyplan-deploy-backups/20261216T132035Z-2801226"
+    migration=database/migrations/2026_11_11_000100_create_milanese_learning_tables.php
+    [[ -s "$prior/data.zip" && -s "$prior/code-and-config.tar.gz" && -f "$migration" ]] || exit 1
+    [[ "$(sha256sum "$migration" | cut -d' ' -f1)" == 56bb79c237a55396d3255a7c20bc2b68605971cab32fa793503c52c09896da4d ]] || exit 1
+    "$php" -r '
+    require "vendor/autoload.php";
+    $app = require "bootstrap/app.php";
+    $app->make(Illuminate\Contracts\Console\Kernel::class)->bootstrap();
+    $schema = Illuminate\Support\Facades\DB::connection()->getSchemaBuilder();
+    if (!$schema->hasColumn("users", "can_learn_milanese")
+        || !$schema->hasTable("milanese_progress")
+        || $schema->hasTable("milanese_sessions")
+        || $schema->hasTable("milanese_activity")) exit(1);
+    '
+    resume_milanese=true
+fi
 release=$(mktemp -d "${archive%/*}/release.XXXXXXXX")
 umask 022
 tar -xzf "$archive" -C "$release"
@@ -76,7 +94,7 @@ changes_started=false
 finish() {
     result=$?
     if (( result != 0 )) && [[ "$maintenance" == true ]]; then
-        if [[ "$changes_started" == false ]]; then
+        if [[ "$changes_started" == false && "$resume_milanese" == false ]]; then
             "$php" artisan up || true
             echo 'Deploy stopped before code changes; requested maintenance removal.' >&2
         else
@@ -86,7 +104,7 @@ finish() {
     fi
 }
 trap finish EXIT
-"$php" artisan down --retry=60
+if [[ "$resume_milanese" == false ]]; then "$php" artisan down --retry=60; fi
 maintenance=true
 
 # Use the existing application's backup implementation before replacing any code.
@@ -110,7 +128,7 @@ tar --exclude=./storage --exclude=./public/media --exclude=./public/storage \
 umask 022
 # Only the first installation grants access. Preserve later permission revocations.
 first_milanese_install=false
-if [[ ! -f config/milanese.php ]]; then
+if [[ "$resume_milanese" == true || ! -f config/milanese.php ]]; then
     first_milanese_install=true
 fi
 changes_started=true
