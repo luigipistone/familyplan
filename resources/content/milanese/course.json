@@ -11814,6 +11814,1051 @@
           "lünedì"
         ]
       }
+    },
+    {
+      "id": "word.genar",
+      "kind": "vocabulary",
+      "position": 104,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "genar",
+        "italian": "gennaio",
+        "category": "mese",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[dʒeˈnaːr]",
+        "source_locator": "Milano 261, carta 316, risposta 258051.",
+        "usage_note": "Grafia didattica. Nel calendario segue dicember e precede febrar.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.febrar",
+      "kind": "vocabulary",
+      "position": 105,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "febrar",
+        "italian": "febbraio",
+        "category": "mese",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[feˈbraːr]",
+        "source_locator": "Milano 261, carta 317, risposta 258236.",
+        "usage_note": "Grafia didattica. Nel calendario segue genar e precede marz.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.marz",
+      "kind": "vocabulary",
+      "position": 106,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "marz",
+        "italian": "marzo",
+        "category": "mese",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[mɑːrs̠]",
+        "source_locator": "Milano 261, carta 318, risposta 258418.",
+        "usage_note": "Grafia didattica. Nel calendario segue febrar e precede april.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.april",
+      "kind": "vocabulary",
+      "position": 107,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "april",
+        "italian": "aprile",
+        "category": "mese",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ɑˈpriːl]",
+        "source_locator": "Milano 261, carta 319, risposta 258602.",
+        "usage_note": "Grafia didattica. Nel calendario segue marz e precede magg.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.magg",
+      "kind": "vocabulary",
+      "position": 108,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "magg",
+        "italian": "maggio",
+        "category": "mese",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[maˑtʃ]",
+        "source_locator": "Milano 261, carta 320, risposta 258778.",
+        "usage_note": "Grafia didattica. Nel calendario segue april e precede giügn.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.giugn",
+      "kind": "vocabulary",
+      "position": 109,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "giügn",
+        "italian": "giugno",
+        "category": "mese",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[dʒyːɲ]",
+        "source_locator": "Milano 261, carta 321, risposta 258961.",
+        "usage_note": "Grafia didattica. Nel calendario segue magg e precede lüi.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.lui",
+      "kind": "vocabulary",
+      "position": 110,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "lüi",
+        "italian": "luglio",
+        "category": "mese",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[lyˑi̯]",
+        "source_locator": "Milano 261, carta 322, risposta 259146.",
+        "usage_note": "Grafia didattica. Nel calendario segue giügn e precede agust.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.agust",
+      "kind": "vocabulary",
+      "position": 111,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "agust",
+        "italian": "agosto",
+        "category": "mese",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ɑˈɡus̠t]",
+        "source_locator": "Milano 261, carta 323, risposta 259331.",
+        "usage_note": "Grafia didattica. Nel calendario segue lüi e precede setember.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.setember",
+      "kind": "vocabulary",
+      "position": 112,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "setember",
+        "italian": "settembre",
+        "category": "mese",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[s̠eˈtembe̞r]",
+        "source_locator": "Milano 261, carta 324, risposta 259509.",
+        "usage_note": "Grafia didattica. Nel calendario segue agust e precede utuber.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.utuber",
+      "kind": "vocabulary",
+      "position": 113,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "utuber",
+        "italian": "ottobre",
+        "category": "mese",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[uˈtube̞r]",
+        "source_locator": "Milano 261, carta 325, risposta 259690.",
+        "usage_note": "Grafia didattica. Nel calendario segue setember e precede nuember.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.nuember",
+      "kind": "vocabulary",
+      "position": 114,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "nuember",
+        "italian": "novembre",
+        "category": "mese",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[nuˈembe̞r]",
+        "source_locator": "Milano 261, carta 326, risposta 259862.",
+        "usage_note": "Grafia didattica. Nel calendario segue utuber e precede dicember.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.dicember",
+      "kind": "vocabulary",
+      "position": 115,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "dicember",
+        "italian": "dicembre",
+        "category": "mese",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[diˈtʃembe̞r]",
+        "source_locator": "Milano 261, carta 327, risposta 260047.",
+        "usage_note": "Grafia didattica. Nel calendario segue nuember e precede genar.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "lesson.03.da-gennaio-a-giugno",
+      "kind": "lesson",
+      "position": 29,
+      "published": true,
+      "parent_id": "unit.03",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Da gennaio a giugno",
+        "objective": "Leggi le date dei primi sei mesi e sposta un appuntamento da un mese al successivo.",
+        "theory": "Dividi la prima metà dell’anno in due gruppi di tre mesi. Genar e febrar terminano entrambi in ar. Marz chiude il primo trimestre. Il secondo comincia con april e finisce con giügn. In una data scritta come 12/05 il secondo numero indica il mese, quindi 05 corrisponde a magg. Le grafie didattiche seguono le carte milanesi 316–321.",
+        "examples": [
+          {
+            "milanese": "genar, febrar, marz",
+            "italian": "gennaio, febbraio, marzo"
+          },
+          {
+            "milanese": "april, magg, giügn",
+            "italian": "aprile, maggio, giugno"
+          }
+        ],
+        "pronunciation": "In genar e febrar la a è lunga e accentata. Marz termina con un suono simile alla s di «sole». Magg [maˑtʃ] finisce con il suono iniziale di «ciao». In giügn [dʒyːɲ] tieni le labbra arrotondate per la ü.",
+        "summary": "Genar apre l’anno, marz chiude il primo trimestre e giügn conclude il primo semestre.",
+        "vocabulary_ids": [
+          "word.genar",
+          "word.febrar",
+          "word.marz",
+          "word.april",
+          "word.magg",
+          "word.giugn"
+        ],
+        "exercise_ids": [
+          "lesson.03.da-gennaio-a-giugno.01",
+          "lesson.03.da-gennaio-a-giugno.02",
+          "lesson.03.da-gennaio-a-giugno.03",
+          "lesson.03.da-gennaio-a-giugno.04",
+          "lesson.03.da-gennaio-a-giugno.05",
+          "lesson.03.da-gennaio-a-giugno.06",
+          "lesson.03.da-gennaio-a-giugno.07",
+          "lesson.03.da-gennaio-a-giugno.08",
+          "lesson.03.da-gennaio-a-giugno.09",
+          "lesson.03.da-gennaio-a-giugno.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-gennaio-a-giugno.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.03.da-gennaio-a-giugno",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina i primi tre mesi ai nomi italiani.",
+        "answers": [
+          {
+            "genar": "gennaio",
+            "marz": "marzo",
+            "febrar": "febbraio"
+          }
+        ],
+        "explanation": "Genar è il primo mese, febrar il secondo e marz il terzo.",
+        "vocabulary_ids": [
+          "word.genar",
+          "word.febrar",
+          "word.marz",
+          "word.april",
+          "word.magg",
+          "word.giugn"
+        ],
+        "pairs": [
+          {
+            "left": "genar"
+          },
+          {
+            "left": "marz"
+          },
+          {
+            "left": "febrar"
+          }
+        ],
+        "right_options": [
+          "febbraio",
+          "marzo",
+          "gennaio"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-gennaio-a-giugno.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.03.da-gennaio-a-giugno",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale mese trovi su un biglietto datato 18/02?",
+        "answers": [
+          "febrar"
+        ],
+        "explanation": "02 è il secondo mese.",
+        "vocabulary_ids": [
+          "word.genar",
+          "word.febrar",
+          "word.marz",
+          "word.april",
+          "word.magg",
+          "word.giugn"
+        ],
+        "options": [
+          "genar",
+          "febrar",
+          "april"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-gennaio-a-giugno.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.03.da-gennaio-a-giugno",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Scrivi in italiano il mese indicato da giügn.",
+        "answers": [
+          "giugno"
+        ],
+        "explanation": "Giügn è il sesto mese.",
+        "vocabulary_ids": [
+          "word.genar",
+          "word.febrar",
+          "word.marz",
+          "word.april",
+          "word.magg",
+          "word.giugn"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-gennaio-a-giugno.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.03.da-gennaio-a-giugno",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ordina i mesi da marzo a giugno.",
+        "answers": [
+          "marz april magg giügn"
+        ],
+        "explanation": "Dopo marz inizia il secondo trimestre.",
+        "vocabulary_ids": [
+          "word.genar",
+          "word.febrar",
+          "word.marz",
+          "word.april",
+          "word.magg",
+          "word.giugn"
+        ],
+        "tokens": [
+          "magg",
+          "giügn",
+          "marz",
+          "april"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-gennaio-a-giugno.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.03.da-gennaio-a-giugno",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale mese termina con il suono iniziale di «ciao»?",
+        "answers": [
+          "magg"
+        ],
+        "explanation": "La trascrizione di magg termina in [tʃ].",
+        "vocabulary_ids": [
+          "word.genar",
+          "word.febrar",
+          "word.marz",
+          "word.april",
+          "word.magg",
+          "word.giugn"
+        ],
+        "options": [
+          "magg",
+          "marz",
+          "giügn"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-gennaio-a-giugno.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.03.da-gennaio-a-giugno",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa la sequenza in milanese. Marz, ___, magg.",
+        "answers": [
+          "april"
+        ],
+        "explanation": "Tra marzo e maggio viene aprile.",
+        "vocabulary_ids": [
+          "word.genar",
+          "word.febrar",
+          "word.marz",
+          "word.april",
+          "word.magg",
+          "word.giugn"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-gennaio-a-giugno.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.03.da-gennaio-a-giugno",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Un incontro previsto per il 10 di april viene anticipato di un mese. In quale mese si terrà?",
+        "answers": [
+          "marz"
+        ],
+        "explanation": "Un mese prima di aprile è marzo.",
+        "vocabulary_ids": [
+          "word.genar",
+          "word.febrar",
+          "word.marz",
+          "word.april",
+          "word.magg",
+          "word.giugn"
+        ],
+        "options": [
+          "febrar",
+          "magg",
+          "marz"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-gennaio-a-giugno.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.03.da-gennaio-a-giugno",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi in milanese il nome del mese nella data 03/01.",
+        "answers": [
+          "genar"
+        ],
+        "explanation": "01 indica gennaio.",
+        "vocabulary_ids": [
+          "word.genar",
+          "word.febrar",
+          "word.marz",
+          "word.april",
+          "word.magg",
+          "word.giugn"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-gennaio-a-giugno.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.03.da-gennaio-a-giugno",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina ogni mese al numero con cui compare in una data.",
+        "answers": [
+          {
+            "giügn": "06",
+            "april": "04",
+            "magg": "05"
+          }
+        ],
+        "explanation": "Il secondo trimestre comprende i mesi 04, 05 e 06.",
+        "vocabulary_ids": [
+          "word.genar",
+          "word.febrar",
+          "word.marz",
+          "word.april",
+          "word.magg",
+          "word.giugn"
+        ],
+        "pairs": [
+          {
+            "left": "giügn"
+          },
+          {
+            "left": "april"
+          },
+          {
+            "left": "magg"
+          }
+        ],
+        "right_options": [
+          "05",
+          "04",
+          "06"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-gennaio-a-giugno.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.03.da-gennaio-a-giugno",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi in milanese il mese che segue april.",
+        "answers": [
+          "magg"
+        ],
+        "explanation": "Il quinto mese è maggio.",
+        "vocabulary_ids": [
+          "word.genar",
+          "word.febrar",
+          "word.marz",
+          "word.april",
+          "word.magg",
+          "word.giugn"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-luglio-a-dicembre",
+      "kind": "lesson",
+      "position": 30,
+      "published": true,
+      "parent_id": "unit.03",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Da luglio a dicembre",
+        "objective": "Riconosci le date del secondo semestre e orientati al cambio d’anno.",
+        "theory": "Dopo giügn viene lüi. Con agust e setember completi il terzo trimestre. Per distinguere gli ultimi tre mesi guarda come iniziano le parole. Utuber comincia con u, nuember con nu e dicember con di. Dopo dicember il calendario riparte da genar. Le grafie didattiche riprendono le carte milanesi 322–327.",
+        "examples": [
+          {
+            "milanese": "lüi, agust, setember",
+            "italian": "luglio, agosto, settembre"
+          },
+          {
+            "milanese": "utuber, nuember, dicember",
+            "italian": "ottobre, novembre, dicembre"
+          },
+          {
+            "milanese": "dicember, genar",
+            "italian": "dicembre, gennaio"
+          }
+        ],
+        "pronunciation": "Lüi [lyˑi̯] si pronuncia in una sola sillaba. In agust [ɑˈɡus̠t] l’accento cade sulla u. In nuember [nuˈembe̞r] passa dalla u alla e accentata senza inserire una v.",
+        "summary": "Lüi apre il secondo semestre. Setember è il nono mese e dicember precede il nuovo anno.",
+        "vocabulary_ids": [
+          "word.lui",
+          "word.agust",
+          "word.setember",
+          "word.utuber",
+          "word.nuember",
+          "word.dicember",
+          "word.genar",
+          "word.giugn"
+        ],
+        "exercise_ids": [
+          "lesson.03.da-luglio-a-dicembre.01",
+          "lesson.03.da-luglio-a-dicembre.02",
+          "lesson.03.da-luglio-a-dicembre.03",
+          "lesson.03.da-luglio-a-dicembre.04",
+          "lesson.03.da-luglio-a-dicembre.05",
+          "lesson.03.da-luglio-a-dicembre.06",
+          "lesson.03.da-luglio-a-dicembre.07",
+          "lesson.03.da-luglio-a-dicembre.08",
+          "lesson.03.da-luglio-a-dicembre.09",
+          "lesson.03.da-luglio-a-dicembre.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-luglio-a-dicembre.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.03.da-luglio-a-dicembre",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale mese viene subito dopo giügn?",
+        "answers": [
+          "lüi"
+        ],
+        "explanation": "Luglio apre la seconda metà dell’anno.",
+        "vocabulary_ids": [
+          "word.lui",
+          "word.agust",
+          "word.setember",
+          "word.utuber",
+          "word.nuember",
+          "word.dicember",
+          "word.genar",
+          "word.giugn"
+        ],
+        "options": [
+          "agust",
+          "lüi",
+          "setember"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-luglio-a-dicembre.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.03.da-luglio-a-dicembre",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina i mesi estivi e di inizio autunno alle date corrispondenti.",
+        "answers": [
+          {
+            "lüi": "12/07",
+            "agust": "12/08",
+            "setember": "12/09"
+          }
+        ],
+        "explanation": "Nelle tre date cambia solo il mese.",
+        "vocabulary_ids": [
+          "word.lui",
+          "word.agust",
+          "word.setember",
+          "word.utuber",
+          "word.nuember",
+          "word.dicember",
+          "word.genar",
+          "word.giugn"
+        ],
+        "pairs": [
+          {
+            "left": "lüi"
+          },
+          {
+            "left": "agust"
+          },
+          {
+            "left": "setember"
+          }
+        ],
+        "right_options": [
+          "12/09",
+          "12/08",
+          "12/07"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-luglio-a-dicembre.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.03.da-luglio-a-dicembre",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Scrivi in italiano il nome del mese utuber.",
+        "answers": [
+          "ottobre"
+        ],
+        "explanation": "Utuber è il decimo mese.",
+        "vocabulary_ids": [
+          "word.lui",
+          "word.agust",
+          "word.setember",
+          "word.utuber",
+          "word.nuember",
+          "word.dicember",
+          "word.genar",
+          "word.giugn"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-luglio-a-dicembre.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.03.da-luglio-a-dicembre",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Riordina i mesi da settembre a dicembre.",
+        "answers": [
+          "setember utuber nuember dicember"
+        ],
+        "explanation": "Sono i mesi dal nono al dodicesimo.",
+        "vocabulary_ids": [
+          "word.lui",
+          "word.agust",
+          "word.setember",
+          "word.utuber",
+          "word.nuember",
+          "word.dicember",
+          "word.genar",
+          "word.giugn"
+        ],
+        "tokens": [
+          "nuember",
+          "dicember",
+          "setember",
+          "utuber"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-luglio-a-dicembre.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.03.da-luglio-a-dicembre",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "In quale nome passi dalla u alla e accentata senza una v?",
+        "answers": [
+          "nuember"
+        ],
+        "explanation": "La carta 326 riporta [nuˈembe̞r].",
+        "vocabulary_ids": [
+          "word.lui",
+          "word.agust",
+          "word.setember",
+          "word.utuber",
+          "word.nuember",
+          "word.dicember",
+          "word.genar",
+          "word.giugn"
+        ],
+        "options": [
+          "utuber",
+          "nuember",
+          "setember"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-luglio-a-dicembre.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.03.da-luglio-a-dicembre",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa in milanese. Lüi, ___, setember.",
+        "answers": [
+          "agust"
+        ],
+        "explanation": "Agosto è tra luglio e settembre.",
+        "vocabulary_ids": [
+          "word.lui",
+          "word.agust",
+          "word.setember",
+          "word.utuber",
+          "word.nuember",
+          "word.dicember",
+          "word.genar",
+          "word.giugn"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-luglio-a-dicembre.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.03.da-luglio-a-dicembre",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "La visita è fissata per il 04/12. Scrivi il mese in milanese.",
+        "answers": [
+          "dicember"
+        ],
+        "explanation": "12 indica dicembre.",
+        "vocabulary_ids": [
+          "word.lui",
+          "word.agust",
+          "word.setember",
+          "word.utuber",
+          "word.nuember",
+          "word.dicember",
+          "word.genar",
+          "word.giugn"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-luglio-a-dicembre.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.03.da-luglio-a-dicembre",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Un corso comincia il 5 di setember. La seconda lezione si tiene due mesi dopo. In che mese?",
+        "answers": [
+          "nuember"
+        ],
+        "explanation": "Da settembre si passa a ottobre e poi a novembre.",
+        "vocabulary_ids": [
+          "word.lui",
+          "word.agust",
+          "word.setember",
+          "word.utuber",
+          "word.nuember",
+          "word.dicember",
+          "word.genar",
+          "word.giugn"
+        ],
+        "options": [
+          "utuber",
+          "dicember",
+          "nuember"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-luglio-a-dicembre.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.03.da-luglio-a-dicembre",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ordina tre mesi consecutivi a partire da novembre.",
+        "answers": [
+          "nuember dicember genar"
+        ],
+        "explanation": "Dopo dicembre si torna a gennaio.",
+        "vocabulary_ids": [
+          "word.lui",
+          "word.agust",
+          "word.setember",
+          "word.utuber",
+          "word.nuember",
+          "word.dicember",
+          "word.genar",
+          "word.giugn"
+        ],
+        "tokens": [
+          "genar",
+          "nuember",
+          "dicember"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.da-luglio-a-dicembre.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.03.da-luglio-a-dicembre",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Oggi è il 31 di dicember. Scrivi in milanese il mese in cui cade dumàn.",
+        "answers": [
+          "genar"
+        ],
+        "explanation": "Domani sarà il primo gennaio.",
+        "vocabulary_ids": [
+          "word.lui",
+          "word.agust",
+          "word.setember",
+          "word.utuber",
+          "word.nuember",
+          "word.dicember",
+          "word.genar",
+          "word.giugn"
+        ]
+      }
     }
   ]
 }

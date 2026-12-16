@@ -220,8 +220,8 @@ class MilaneseLearningTest extends TestCase
         $this->assertCount(44, array_filter($historical, fn ($record) => str_starts_with($record['id'], 'historical.cherubini.')));
         $this->assertSame($counts['vocabulary'] - count($historical), $report['curriculum_counts']['vocabulary']);
         $this->assertFalse($report['ready']);
-        $this->assertSame(28, $counts['lesson']);
-        $this->assertSame(26, $report['curriculum_counts']['lesson']);
+        $this->assertSame(30, $counts['lesson']);
+        $this->assertSame(28, $report['curriculum_counts']['lesson']);
         $this->assertSame(2, $report['curriculum_counts']['unit_test']);
         $this->assertSame([
             'L’unità unit.03 deve contenere 10 lezioni complete.',
@@ -365,6 +365,16 @@ class MilaneseLearningTest extends TestCase
                 ['lünedì' => 'lunedì', 'martedì' => 'martedì', 'merculdì' => 'mercoledì'],
                 'giuedì', 'sabato', ['martedì', 'merculdì', 'giuedì', 'venerdì'],
                 'sabet', 'dumènica', 'sabet', 'lünedì', 'sabet', ['sabet', 'dumènica', 'lünedì', 'martedì'],
+            ],
+            'lesson.03.da-gennaio-a-giugno' => [
+                ['genar' => 'gennaio', 'marz' => 'marzo', 'febrar' => 'febbraio'],
+                'febrar', 'giugno', ['marz', 'april', 'magg', 'giügn'], 'magg', 'april', 'marz', 'genar',
+                ['giügn' => '06', 'april' => '04', 'magg' => '05'], 'magg',
+            ],
+            'lesson.03.da-luglio-a-dicembre' => [
+                'lüi', ['lüi' => '12/07', 'agust' => '12/08', 'setember' => '12/09'],
+                'ottobre', ['setember', 'utuber', 'nuember', 'dicember'], 'nuember',
+                'agust', 'dicember', 'nuember', ['nuember', 'dicember', 'genar'], 'genar',
             ],
         ];
         $this->getJson(route('milanese.data'))

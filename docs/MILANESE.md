@@ -222,6 +222,13 @@ almeno una delle espressioni «storia orale», «memoria orale» o «intervista
 in dialetto» ha restituito zero risultati. La ricerca di conversazioni
 spontanee resta aperta.
 
+Su Internet Archive ho incrociato «dialetto milanese», «in milanese» e
+«meneghino» con termini come «dialogo», «chiacchierata» e «parlato».
+I due risultati, [El viagg de Fra Condut](https://archive.org/details/2024-03-15-carlo-porta-fra-condut-el-viag-acg-voce-pulito-001)
+e [Primavera](https://archive.org/details/delio-tessa-primavera), sono
+letture di Porta e Tessa già esaminate. Nessuno dei due documenta una
+conversazione spontanea.
+
 ### Lezioni della prima unità
 
 1. **Leggere oeu e sci** introduce quattro parole e le relative indicazioni
@@ -334,7 +341,7 @@ un questionario.
 
 ### Terza unità — Numeri, giorni, mesi e orari
 
-La prima lezione si sblocca dopo il test della seconda unità. Le sei
+La prima lezione si sblocca dopo il test della seconda unità. Le otto
 lezioni hanno dieci esercizi e usano grafie didattiche ricavate dalle
 risposte del punto Milano 261 di *AIS, reloaded*.
 
@@ -365,6 +372,26 @@ risposte del punto Milano 261 di *AIS, reloaded*.
    261697 (`mɛ̝rkulˈdi`), 261876 (`dʒuɛˈdiˑ`), 262061 (`venɛ̝rˈdiˑ`),
    262243 (`ˈs̠aːbe̝t`) e 262430 (`duˈmɛnɪ̃kɐ`). Gli esercizi collegano
    i giorni agli avverbi della lezione precedente.
+7. **Da gennaio a giugno** usa le carte 316–321 di Milano, in ordine
+   *genar* (258051, `dʒeˈnaːr`), *febrar* (258236, `feˈbraːr`),
+   *marz* (258418, `mɑːrs̠`), *april* (258602, `ɑˈpriːl`),
+   *magg* (258778, `maˑtʃ`) e *giügn* (258961, `dʒyːɲ`).
+8. **Da luglio a dicembre** usa le carte 322–327, in ordine
+   *lüi* (259146, `lyˑi̯`), *agust* (259331, `ɑˈɡus̠t`),
+   *setember* (259509, `s̠eˈtembe̞r`), *utuber* (259690, `uˈtube̞r`),
+   *nuember* (259862, `nuˈembe̞r`) e *dicember* (260047, `diˈtʃembe̞r`).
+   Le date e gli spostamenti di appuntamenti sono esercizi originali.
+
+Le voci lombarde del Wikizionario offrono riscontri scritti per
+[genar](https://it.wiktionary.org/w/index.php?oldid=2939441),
+[febrar](https://it.wiktionary.org/w/index.php?oldid=2927754),
+[marz](https://it.wiktionary.org/w/index.php?oldid=2995299),
+[april](https://it.wiktionary.org/w/index.php?oldid=3808258),
+[giügn](https://it.wiktionary.org/w/index.php?oldid=2942217),
+[lüi](https://it.wiktionary.org/w/index.php?oldid=2365453) e
+[agust](https://it.wiktionary.org/w/index.php?oldid=2818663).
+Per gli altri cinque mesi resta da confrontare la grafia didattica
+con una fonte scritta indipendente.
 
 Le voci lombarde [ier](https://it.wiktionary.org/w/index.php?oldid=2949291),
 [lünedì](https://it.wiktionary.org/w/index.php?oldid=3804754) e
@@ -417,10 +444,10 @@ validata.
 | Contenuto | Incluso | Obiettivo richiesto |
 | --- | ---: | ---: |
 | Voci di riferimento storico | 50 (44 Cherubini, 2 formule da Porta e 4 espressioni da Tessa) | Non sostituiscono il lessico del corso |
-| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 53 | 1.000 |
+| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 65 | 1.000 |
 | Unità didattiche nel catalogo | 2 complete e 1 parziale | 12 |
-| Lezioni complete nei contenuti pilota | 26 | 120 |
-| Esercizi didattici e quesiti di verifica | 284 (260 di lezione e 24 dei test) | 1.500 |
+| Lezioni complete nei contenuti pilota | 28 | 120 |
+| Esercizi didattici e quesiti di verifica | 304 (280 di lezione e 24 dei test) | 1.500 |
 | Test di unità | 2 | 12 |
 | Schede grammaticali | 1 | 40 |
 | Modi di dire e proverbi | 0 | 100 |
@@ -480,7 +507,7 @@ in questi conteggi. Non copiarli nel catalogo o in produzione.
 Il catalogo è `resources/content/milanese/course.json`. Le 12 unità desiderate
 sono elencate nel piano editoriale nei metadati. Il catalogo contiene i
 record delle prime due unità, ciascuna con dieci lezioni e un test finale,
-e le prime sei lezioni della terza unità.
+e le prime otto lezioni della terza unità.
 Ogni record pubblicato deve avere fonte consultata e stato di verifica.
 Le lezioni includono teoria, obiettivo, pronuncia, esempi, vocaboli e
 10–15 esercizi. Il test usa la stessa correzione e ha un’introduzione con
@@ -562,9 +589,9 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 - In Chromium con viewport mobile e database SQLite isolato, verificati
   accesso, percorso, correzione della terza lezione dell’unità 2 e sblocco
   della quarta. Le schermate di prova usano un profilo sintetico.
-- PHPUnit passa con 53 test e 1.084 asserzioni. Il test delle lezioni pilota usa
-  l’API del corso, verifica lo sblocco sequenziale e completa 26 lezioni e i due test finali, per 284 quesiti.
+- PHPUnit passa con 53 test e 1.136 asserzioni. Il test delle lezioni pilota usa
+  l’API del corso, verifica lo sblocco sequenziale e completa 28 lezioni e i due test finali, per 304 quesiti.
 - `milanese:verify-course` restituisce il codice 1 previsto per il corso
   incompleto. Le prime due unità superano il controllo di struttura.
-  Alla terza mancano quattro lezioni e il test finale.
-  Nel corso restano 94 lezioni e 10 test finali.
+  Alla terza mancano due lezioni e il test finale.
+  Nel corso restano 92 lezioni e 10 test finali.
