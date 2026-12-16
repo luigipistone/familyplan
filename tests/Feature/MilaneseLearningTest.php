@@ -220,13 +220,10 @@ class MilaneseLearningTest extends TestCase
         $this->assertCount(44, array_filter($historical, fn ($record) => str_starts_with($record['id'], 'historical.cherubini.')));
         $this->assertSame($counts['vocabulary'] - count($historical), $report['curriculum_counts']['vocabulary']);
         $this->assertFalse($report['ready']);
-        $this->assertSame(30, $counts['lesson']);
-        $this->assertSame(28, $report['curriculum_counts']['lesson']);
-        $this->assertSame(2, $report['curriculum_counts']['unit_test']);
-        $this->assertSame([
-            'L’unità unit.03 deve contenere 10 lezioni complete.',
-            'L’unità unit.03 deve terminare con un solo test finale.',
-        ], $report['integrity']);
+        $this->assertSame(33, $counts['lesson']);
+        $this->assertSame(30, $report['curriculum_counts']['lesson']);
+        $this->assertSame(3, $report['curriculum_counts']['unit_test']);
+        $this->assertSame([], $report['integrity']);
         foreach ($historical as $record) {
             $this->assertNotEmpty($record['body']['source_locator']);
             $this->assertNull($record['body']['audio'] ?? null);
@@ -376,6 +373,22 @@ class MilaneseLearningTest extends TestCase
                 'ottobre', ['setember', 'utuber', 'nuember', 'dicember'], 'nuember',
                 'agust', 'dicember', 'nuember', ['nuember', 'dicember', 'genar'], 'genar',
             ],
+            'lesson.03.parti-del-giorno' => [
+                'la matina', ['el mezdì' => '12:00', 'la sera' => '21:00', 'el dòpu mezdì' => '15:00'],
+                'il pomeriggio', 'dòpu', '12:00', ['el', 'dòpu', 'mezdì'], 'mezdì',
+                'la matina', 'la sera', 'el mezdì',
+            ],
+            'lesson.03.prima-fino-dopo' => [
+                'undici', '22:50',
+                ['fina mezanòtt' => 'fino a mezzanotte', 'dü minüt dòpu' => 'due minuti dopo', 'prima di vündes ur' => 'prima delle undici'],
+                'fina', '11:01', ['prima', 'di', 'vündes', 'ur'], 'minüt',
+                'fino a mezzanotte', 'dü minüt dòpu', '00:00',
+            ],
+            'lesson.03.test-finale' => [
+                'dò donn', 'quater', ['cinch', 'sés', 'sètt'], 'otto giorni fa', 'dumàn', 'lünedì',
+                'febrar', ['nuember', 'dicember', 'genar'], 'el dòpu mezdì',
+                'prima delle undici', '00:00', '1 gennaio alle 00:01',
+            ],
         ];
         $this->getJson(route('milanese.data'))
             ->assertOk()
@@ -393,6 +406,10 @@ class MilaneseLearningTest extends TestCase
             }
             if ($lessonId === 'lesson.02.test-finale') {
                 $this->postJson(route('milanese.start'), ['lesson_id' => 'lesson.03.uno-e-due'])
+                    ->assertForbidden();
+            }
+            if ($lessonId === 'lesson.03.prima-fino-dopo') {
+                $this->postJson(route('milanese.start'), ['lesson_id' => 'lesson.03.test-finale'])
                     ->assertForbidden();
             }
             if ($lessonId === 'lesson.02.negare-con-mai') {

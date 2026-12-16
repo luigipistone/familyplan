@@ -12859,6 +12859,1266 @@
           "word.giugn"
         ]
       }
+    },
+    {
+      "id": "word.matina",
+      "kind": "vocabulary",
+      "position": 116,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "la matina",
+        "italian": "la mattina",
+        "category": "espressione temporale",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[la maˈtinɐ]",
+        "source_locator": "Milano 261, carta 337, risposta 262993.",
+        "usage_note": "Grafia didattica. Precede il mezzogiorno.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.mezdi",
+      "kind": "vocabulary",
+      "position": 117,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el mezdì",
+        "italian": "il mezzogiorno",
+        "category": "espressione temporale",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[el mɛz̠ˈdi]",
+        "source_locator": "Milano 261, carta 338, risposta 263190.",
+        "usage_note": "Grafia didattica. Le dodici del giorno.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.dopu-mezdi",
+      "kind": "vocabulary",
+      "position": 118,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "el dòpu mezdì",
+        "italian": "il pomeriggio",
+        "category": "espressione temporale",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[el ˈdɔpu mɛz̠ˈdi]",
+        "source_locator": "Milano 261, carta 339, risposta 263381.",
+        "usage_note": "Grafia didattica. Seconda variante della risposta.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.sera",
+      "kind": "vocabulary",
+      "position": 119,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "la sera",
+        "italian": "la sera",
+        "category": "espressione temporale",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[la ˈs̠eːrɐ]",
+        "source_locator": "Milano 261, carta 340, risposta 263562.",
+        "usage_note": "Grafia didattica. Segue il pomeriggio.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.vundes",
+      "kind": "vocabulary",
+      "position": 120,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "vündes",
+        "italian": "undici",
+        "category": "numerale",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈvynde̞s̠]",
+        "source_locator": "Milano 261, carta 289, risposta 252896.",
+        "usage_note": "Grafia didattica. Numero isolato.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.prima-vundes",
+      "kind": "vocabulary",
+      "position": 121,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "prima di vündes ur",
+        "italian": "prima delle undici",
+        "category": "espressione temporale",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈprimɐ di ˈvyndez̠ ʊːr]",
+        "source_locator": "Milano 261, carta 650, risposta 236861.",
+        "usage_note": "Grafia didattica. Segmento della seconda variante sul sonno.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.fina-mezanott",
+      "kind": "vocabulary",
+      "position": 122,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "fina mezanòtt",
+        "italian": "fino a mezzanotte",
+        "category": "espressione temporale",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[ˈfinɐ mɛz̠ɐˈnɔt]",
+        "source_locator": "Milano 261, carta 344, risposta 237829.",
+        "usage_note": "Grafia didattica. Segmento comune alle due varianti.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "word.du-minut",
+      "kind": "vocabulary",
+      "position": 123,
+      "published": true,
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "milanese": "dü minüt dòpu",
+        "italian": "due minuti dopo",
+        "category": "espressione temporale",
+        "register": "risposta orale a questionario",
+        "scope": "curriculum",
+        "pronunciation": "[dy miˈnyt ˈdɔpʊ]",
+        "source_locator": "Milano 261, carta 1665, risposta 273382.",
+        "usage_note": "Grafia didattica. Indica un intervallo rispetto a un momento già noto.",
+        "variants": [],
+        "examples": [],
+        "audio": null
+      }
+    },
+    {
+      "id": "lesson.03.parti-del-giorno",
+      "kind": "lesson",
+      "position": 31,
+      "published": true,
+      "parent_id": "unit.03",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Dalla mattina alla sera",
+        "objective": "Collega gli orari alle parti della giornata e distingui il mezzogiorno dal pomeriggio.",
+        "theory": "Segui una giornata sull’orologio. Alle 9 sei nella matina, alle 12 in punto è mezdì. Per il pomeriggio la carta 339 di Milano registra anche una forma che puoi scomporre. Dòpu significa «dopo», quindi el dòpu mezdì è il periodo dopo mezzogiorno. Più tardi arriva la sera. Le grafie sono didattiche.",
+        "examples": [
+          {
+            "milanese": "la matina",
+            "italian": "la mattina"
+          },
+          {
+            "milanese": "el mezdì",
+            "italian": "il mezzogiorno"
+          },
+          {
+            "milanese": "el dòpu mezdì",
+            "italian": "il pomeriggio"
+          },
+          {
+            "milanese": "la sera",
+            "italian": "la sera"
+          }
+        ],
+        "pronunciation": "In matina [maˈtinɐ] è accentata la i. In mezdì [mɛz̠ˈdi] l’accento cade alla fine. In dòpu [ˈdɔpu] la o è aperta. In sera [ˈs̠eːrɐ] la e è lunga.",
+        "summary": "El mezdì indica le 12 in punto. El dòpu mezdì indica il pomeriggio.",
+        "vocabulary_ids": [
+          "word.matina",
+          "word.mezdi",
+          "word.dopu-mezdi",
+          "word.sera"
+        ],
+        "exercise_ids": [
+          "lesson.03.parti-del-giorno.01",
+          "lesson.03.parti-del-giorno.02",
+          "lesson.03.parti-del-giorno.03",
+          "lesson.03.parti-del-giorno.04",
+          "lesson.03.parti-del-giorno.05",
+          "lesson.03.parti-del-giorno.06",
+          "lesson.03.parti-del-giorno.07",
+          "lesson.03.parti-del-giorno.08",
+          "lesson.03.parti-del-giorno.09",
+          "lesson.03.parti-del-giorno.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.parti-del-giorno.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.03.parti-del-giorno",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "La prima visita è alle 09:00. Quale parte della giornata segni in agenda?",
+        "answers": [
+          "la matina"
+        ],
+        "explanation": "Le nove del mattino precedono mezzogiorno.",
+        "vocabulary_ids": [
+          "word.matina",
+          "word.mezdi",
+          "word.dopu-mezdi",
+          "word.sera"
+        ],
+        "options": [
+          "la sera",
+          "la matina",
+          "el mezdì"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.parti-del-giorno.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.03.parti-del-giorno",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina ogni orario alla parte della giornata.",
+        "answers": [
+          {
+            "el mezdì": "12:00",
+            "la sera": "21:00",
+            "el dòpu mezdì": "15:00"
+          }
+        ],
+        "explanation": "Le 12 segnano mezzogiorno, le 15 sono nel pomeriggio e le 21 di sera.",
+        "vocabulary_ids": [
+          "word.matina",
+          "word.mezdi",
+          "word.dopu-mezdi",
+          "word.sera"
+        ],
+        "pairs": [
+          {
+            "left": "el mezdì"
+          },
+          {
+            "left": "la sera"
+          },
+          {
+            "left": "el dòpu mezdì"
+          }
+        ],
+        "right_options": [
+          "15:00",
+          "21:00",
+          "12:00"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.parti-del-giorno.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.03.parti-del-giorno",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «el dòpu mezdì».",
+        "answers": [
+          "il pomeriggio",
+          "pomeriggio",
+          "il dopopranzo",
+          "dopopranzo"
+        ],
+        "explanation": "È la seconda forma della carta 339.",
+        "vocabulary_ids": [
+          "word.matina",
+          "word.mezdi",
+          "word.dopu-mezdi",
+          "word.sera"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.parti-del-giorno.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.03.parti-del-giorno",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «el ___ mezdì» per indicare il pomeriggio.",
+        "answers": [
+          "dòpu",
+          "dopu"
+        ],
+        "explanation": "Dòpu significa dopo.",
+        "vocabulary_ids": [
+          "word.matina",
+          "word.mezdi",
+          "word.dopu-mezdi",
+          "word.sera"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.parti-del-giorno.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.03.parti-del-giorno",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale orario indica el mezdì?",
+        "answers": [
+          "12:00"
+        ],
+        "explanation": "Mezdì indica le dodici del giorno.",
+        "vocabulary_ids": [
+          "word.matina",
+          "word.mezdi",
+          "word.dopu-mezdi",
+          "word.sera"
+        ],
+        "options": [
+          "00:00",
+          "12:30",
+          "12:00"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.parti-del-giorno.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.03.parti-del-giorno",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi il nome del pomeriggio secondo la lezione.",
+        "answers": [
+          "el dòpu mezdì"
+        ],
+        "explanation": "Dòpu precede mezdì.",
+        "vocabulary_ids": [
+          "word.matina",
+          "word.mezdi",
+          "word.dopu-mezdi",
+          "word.sera"
+        ],
+        "tokens": [
+          "mezdì",
+          "el",
+          "dòpu"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.parti-del-giorno.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.03.parti-del-giorno",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "In quale parola l’accento cade sull’ultima sillaba?",
+        "answers": [
+          "mezdì"
+        ],
+        "explanation": "La ì finale porta l’accento.",
+        "vocabulary_ids": [
+          "word.matina",
+          "word.mezdi",
+          "word.dopu-mezdi",
+          "word.sera"
+        ],
+        "options": [
+          "mezdì",
+          "matina",
+          "sera"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.parti-del-giorno.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.03.parti-del-giorno",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi «la mattina» nelle due parole della lezione.",
+        "answers": [
+          "la matina"
+        ],
+        "explanation": "Nella grafia della lezione matina ha una sola t.",
+        "vocabulary_ids": [
+          "word.matina",
+          "word.mezdi",
+          "word.dopu-mezdi",
+          "word.sera"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.parti-del-giorno.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.03.parti-del-giorno",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "La lezione delle 15 viene spostata alle 20. Quale parte della giornata scegli ora?",
+        "answers": [
+          "la sera"
+        ],
+        "explanation": "Alle 20 siamo di sera.",
+        "vocabulary_ids": [
+          "word.matina",
+          "word.mezdi",
+          "word.dopu-mezdi",
+          "word.sera"
+        ],
+        "options": [
+          "la matina",
+          "la sera",
+          "el dòpu mezdì"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.parti-del-giorno.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.03.parti-del-giorno",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi con l’articolo il nome milanese del momento in cui l’orologio segna le 12:00.",
+        "answers": [
+          "el mezdì",
+          "el mezdi"
+        ],
+        "explanation": "El mezdì indica il mezzogiorno.",
+        "vocabulary_ids": [
+          "word.matina",
+          "word.mezdi",
+          "word.dopu-mezdi",
+          "word.sera"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.prima-fino-dopo",
+      "kind": "lesson",
+      "position": 32,
+      "published": true,
+      "parent_id": "unit.03",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Prima delle undici, fino a mezzanotte",
+        "objective": "Distingui un limite orario da un intervallo e calcola l’ora di un evento.",
+        "theory": "Vündes significa undici. Prima di vündes ur colloca un evento prima delle undici. È un frammento di una risposta sul sonno, quindi negli esempi serali prendiamo come riferimento le 23. Fina mezanòtt indica fino a quando si prosegue. Con dü minüt dòpu, invece, parti da un orario e aggiungi due minuti. Le grafie didattiche riprendono tre risposte milanesi.",
+        "examples": [
+          {
+            "milanese": "prima di vündes ur",
+            "italian": "prima delle undici"
+          },
+          {
+            "milanese": "fina mezanòtt",
+            "italian": "fino a mezzanotte"
+          },
+          {
+            "milanese": "dü minüt dòpu",
+            "italian": "due minuti dopo"
+          }
+        ],
+        "pronunciation": "In vündes [ˈvynde̞s̠] la ü è accentata nella prima sillaba, in minüt [miˈnyt] nella seconda. In mezanòtt [mɛz̠ɐˈnɔt] la ò finale è aperta e accentata.",
+        "summary": "Prima esclude l’ora indicata, fina introduce il termine e dòpu colloca un evento più tardi.",
+        "vocabulary_ids": [
+          "word.vundes",
+          "word.prima-vundes",
+          "word.fina-mezanott",
+          "word.du-minut"
+        ],
+        "exercise_ids": [
+          "lesson.03.prima-fino-dopo.01",
+          "lesson.03.prima-fino-dopo.02",
+          "lesson.03.prima-fino-dopo.03",
+          "lesson.03.prima-fino-dopo.04",
+          "lesson.03.prima-fino-dopo.05",
+          "lesson.03.prima-fino-dopo.06",
+          "lesson.03.prima-fino-dopo.07",
+          "lesson.03.prima-fino-dopo.08",
+          "lesson.03.prima-fino-dopo.09",
+          "lesson.03.prima-fino-dopo.10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.prima-fino-dopo.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.03.prima-fino-dopo",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci in lettere il numero vündes.",
+        "answers": [
+          "undici"
+        ],
+        "explanation": "La carta 289 registra il numero undici.",
+        "vocabulary_ids": [
+          "word.vundes",
+          "word.prima-vundes",
+          "word.fina-mezanott",
+          "word.du-minut"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.prima-fino-dopo.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.03.prima-fino-dopo",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Devi rientrare prima di vündes ur di sera. Quale orario va bene?",
+        "answers": [
+          "22:50"
+        ],
+        "explanation": "Le 22:50 precedono le undici di sera.",
+        "vocabulary_ids": [
+          "word.vundes",
+          "word.prima-vundes",
+          "word.fina-mezanott",
+          "word.du-minut"
+        ],
+        "options": [
+          "23:00",
+          "22:50",
+          "23:10"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.prima-fino-dopo.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.03.prima-fino-dopo",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "pairs",
+        "prompt": "Abbina le espressioni al loro significato.",
+        "answers": [
+          {
+            "fina mezanòtt": "fino a mezzanotte",
+            "dü minüt dòpu": "due minuti dopo",
+            "prima di vündes ur": "prima delle undici"
+          }
+        ],
+        "explanation": "Fina indica il termine, dòpu la successione e prima l’anticipo.",
+        "vocabulary_ids": [
+          "word.vundes",
+          "word.prima-vundes",
+          "word.fina-mezanott",
+          "word.du-minut"
+        ],
+        "pairs": [
+          {
+            "left": "fina mezanòtt"
+          },
+          {
+            "left": "dü minüt dòpu"
+          },
+          {
+            "left": "prima di vündes ur"
+          }
+        ],
+        "right_options": [
+          "prima delle undici",
+          "due minuti dopo",
+          "fino a mezzanotte"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.prima-fino-dopo.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.03.prima-fino-dopo",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "cloze",
+        "prompt": "Completa «___ mezanòtt» per dire «fino a mezzanotte».",
+        "answers": [
+          "fina"
+        ],
+        "explanation": "Fina introduce il limite orario.",
+        "vocabulary_ids": [
+          "word.vundes",
+          "word.prima-vundes",
+          "word.fina-mezanott",
+          "word.du-minut"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.prima-fino-dopo.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.03.prima-fino-dopo",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Il treno arriva alle 10:59. Riparte dü minüt dòpu. A che ora?",
+        "answers": [
+          "11:01"
+        ],
+        "explanation": "Un minuto porta alle 11:00, il secondo alle 11:01.",
+        "vocabulary_ids": [
+          "word.vundes",
+          "word.prima-vundes",
+          "word.fina-mezanott",
+          "word.du-minut"
+        ],
+        "options": [
+          "11:01",
+          "11:00",
+          "10:57"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.prima-fino-dopo.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.03.prima-fino-dopo",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ricomponi «prima delle undici».",
+        "answers": [
+          "prima di vündes ur"
+        ],
+        "explanation": "Il numero precede ur.",
+        "vocabulary_ids": [
+          "word.vundes",
+          "word.prima-vundes",
+          "word.fina-mezanott",
+          "word.du-minut"
+        ],
+        "tokens": [
+          "ur",
+          "di",
+          "prima",
+          "vündes"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.prima-fino-dopo.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.03.prima-fino-dopo",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "In quale parola la ü accentata si trova nella seconda sillaba?",
+        "answers": [
+          "minüt"
+        ],
+        "explanation": "In minüt l’accento è su nüt.",
+        "vocabulary_ids": [
+          "word.vundes",
+          "word.prima-vundes",
+          "word.fina-mezanott",
+          "word.du-minut"
+        ],
+        "options": [
+          "vündes",
+          "minüt",
+          "dü"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.prima-fino-dopo.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.03.prima-fino-dopo",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «fina mezanòtt».",
+        "answers": [
+          "fino a mezzanotte",
+          "fino alla mezzanotte",
+          "sino a mezzanotte"
+        ],
+        "explanation": "Mezzanotte segna il cambio del giorno.",
+        "vocabulary_ids": [
+          "word.vundes",
+          "word.prima-vundes",
+          "word.fina-mezanott",
+          "word.du-minut"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.prima-fino-dopo.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.03.prima-fino-dopo",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi in tre parole «due minuti dopo» secondo la lezione.",
+        "answers": [
+          "dü minüt dòpu",
+          "dü minüt dopu"
+        ],
+        "explanation": "Dòpu segue la durata dü minüt.",
+        "vocabulary_ids": [
+          "word.vundes",
+          "word.prima-vundes",
+          "word.fina-mezanott",
+          "word.du-minut"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.prima-fino-dopo.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.03.prima-fino-dopo",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Sono le 23:58. Che ora sarà dü minüt dòpu?",
+        "answers": [
+          "00:00"
+        ],
+        "explanation": "Due minuti dopo scatta la mezzanotte.",
+        "vocabulary_ids": [
+          "word.vundes",
+          "word.prima-vundes",
+          "word.fina-mezanott",
+          "word.du-minut"
+        ],
+        "options": [
+          "23:59",
+          "00:02",
+          "00:00"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.test-finale",
+      "kind": "lesson",
+      "position": 33,
+      "published": true,
+      "parent_id": "unit.03",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "title": "Test finale · Numeri, giorni, mesi e orari",
+        "objective": "Verifica come leggi quantità, date e orari.",
+        "theory": "Rispondi a 12 quesiti. Per superare il test servono almeno 10 risposte corrette al primo tentativo.",
+        "summary": "Hai concluso la verifica della terza unità.",
+        "vocabulary_ids": [
+          "word.do",
+          "word.tri",
+          "word.quater",
+          "word.cinch",
+          "word.ses",
+          "word.sett",
+          "word.vott",
+          "word.ier",
+          "word.incoeu",
+          "word.duman",
+          "word.sabet",
+          "word.dumenica",
+          "word.lunedi",
+          "word.febrar",
+          "word.nuember",
+          "word.dicember",
+          "word.genar",
+          "word.dopu-mezdi",
+          "word.prima-vundes",
+          "word.fina-mezanott",
+          "word.du-minut"
+        ],
+        "exercise_ids": [
+          "lesson.03.test-finale.01",
+          "lesson.03.test-finale.02",
+          "lesson.03.test-finale.03",
+          "lesson.03.test-finale.04",
+          "lesson.03.test-finale.05",
+          "lesson.03.test-finale.06",
+          "lesson.03.test-finale.07",
+          "lesson.03.test-finale.08",
+          "lesson.03.test-finale.09",
+          "lesson.03.test-finale.10",
+          "lesson.03.test-finale.11",
+          "lesson.03.test-finale.12"
+        ],
+        "unit_test": true
+      }
+    },
+    {
+      "id": "lesson.03.test-finale.01",
+      "kind": "exercise",
+      "position": 1,
+      "published": true,
+      "parent_id": "lesson.03.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Nel gruppo ci sono due uomini e due donne. Scrivi in milanese solo «due donne».",
+        "answers": [
+          "dò donn",
+          "do donn"
+        ],
+        "explanation": "La carta 48 riporta dò davanti a donn.",
+        "vocabulary_ids": [
+          "word.do"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.test-finale.02",
+      "kind": "exercise",
+      "position": 2,
+      "published": true,
+      "parent_id": "lesson.03.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale numero segue tri?",
+        "answers": [
+          "quater"
+        ],
+        "explanation": "Quater vale quattro.",
+        "vocabulary_ids": [
+          "word.tri",
+          "word.quater"
+        ],
+        "options": [
+          "dü",
+          "quater",
+          "cinch"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.test-finale.03",
+      "kind": "exercise",
+      "position": 3,
+      "published": true,
+      "parent_id": "lesson.03.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Riordina i numeri dal più piccolo al più grande.",
+        "answers": [
+          "cinch sés sètt"
+        ],
+        "explanation": "La sequenza è cinque, sei, sette.",
+        "vocabulary_ids": [
+          "word.cinch",
+          "word.ses",
+          "word.sett"
+        ],
+        "tokens": [
+          "sés",
+          "sètt",
+          "cinch"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.test-finale.04",
+      "kind": "exercise",
+      "position": 4,
+      "published": true,
+      "parent_id": "lesson.03.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «vòtt dì fa».",
+        "answers": [
+          "otto giorni fa",
+          "8 giorni fa"
+        ],
+        "explanation": "Fa indica il passato.",
+        "vocabulary_ids": [
+          "word.vott"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.test-finale.05",
+      "kind": "exercise",
+      "position": 5,
+      "published": true,
+      "parent_id": "lesson.03.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Oggi è il 9. Quale parola indica il giorno 10?",
+        "answers": [
+          "dumàn"
+        ],
+        "explanation": "Dumàn indica il giorno successivo.",
+        "vocabulary_ids": [
+          "word.ier",
+          "word.incoeu",
+          "word.duman"
+        ],
+        "options": [
+          "ier",
+          "incoeu",
+          "dumàn"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.test-finale.06",
+      "kind": "exercise",
+      "position": 6,
+      "published": true,
+      "parent_id": "lesson.03.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Oggi è sabet. Quale giorno sarà fra due giorni?",
+        "answers": [
+          "lünedì"
+        ],
+        "explanation": "Dopo dumènica arriva lünedì.",
+        "vocabulary_ids": [
+          "word.sabet",
+          "word.dumenica",
+          "word.lunedi"
+        ],
+        "options": [
+          "dumènica",
+          "lünedì",
+          "martedì"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.test-finale.07",
+      "kind": "exercise",
+      "position": 7,
+      "published": true,
+      "parent_id": "lesson.03.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "write",
+        "prompt": "Scrivi in milanese il mese nella data 25/02.",
+        "answers": [
+          "febrar"
+        ],
+        "explanation": "Il secondo mese è febbraio.",
+        "vocabulary_ids": [
+          "word.febrar"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.test-finale.08",
+      "kind": "exercise",
+      "position": 8,
+      "published": true,
+      "parent_id": "lesson.03.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "order",
+        "prompt": "Ordina tre mesi consecutivi iniziando dall’undicesimo.",
+        "answers": [
+          "nuember dicember genar"
+        ],
+        "explanation": "Dopo novembre e dicembre ricomincia l’anno.",
+        "vocabulary_ids": [
+          "word.nuember",
+          "word.dicember",
+          "word.genar"
+        ],
+        "tokens": [
+          "dicember",
+          "genar",
+          "nuember"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.test-finale.09",
+      "kind": "exercise",
+      "position": 9,
+      "published": true,
+      "parent_id": "lesson.03.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Quale espressione va bene per una visita alle 16:00?",
+        "answers": [
+          "el dòpu mezdì"
+        ],
+        "explanation": "Le 16 sono nel pomeriggio.",
+        "vocabulary_ids": [
+          "word.dopu-mezdi"
+        ],
+        "options": [
+          "el mezdì",
+          "la matina",
+          "el dòpu mezdì"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.test-finale.10",
+      "kind": "exercise",
+      "position": 10,
+      "published": true,
+      "parent_id": "lesson.03.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "translate_it",
+        "prompt": "Traduci «prima di vündes ur».",
+        "answers": [
+          "prima delle undici",
+          "prima delle 11",
+          "prima delle ore undici",
+          "prima delle ore 11"
+        ],
+        "explanation": "Vündes vale undici.",
+        "vocabulary_ids": [
+          "word.prima-vundes"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.test-finale.11",
+      "kind": "exercise",
+      "position": 11,
+      "published": true,
+      "parent_id": "lesson.03.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Un locale resta aperto fina mezanòtt. A che ora chiude?",
+        "answers": [
+          "00:00"
+        ],
+        "explanation": "Mezanòtt è mezzanotte.",
+        "vocabulary_ids": [
+          "word.fina-mezanott"
+        ],
+        "options": [
+          "12:00",
+          "23:00",
+          "00:00"
+        ]
+      }
+    },
+    {
+      "id": "lesson.03.test-finale.12",
+      "kind": "exercise",
+      "position": 12,
+      "published": true,
+      "parent_id": "lesson.03.test-finale",
+      "body": {
+        "review_status": "verified",
+        "source_refs": [
+          "ais-reloaded-milano-present"
+        ],
+        "type": "choice",
+        "prompt": "Il 31 dicembre parti alle 23:59. Arrivi dü minüt dòpu. Quando arrivi?",
+        "answers": [
+          "1 gennaio alle 00:01"
+        ],
+        "explanation": "Il primo minuto porta a mezzanotte e il secondo alle 00:01 del nuovo anno.",
+        "vocabulary_ids": [
+          "word.du-minut"
+        ],
+        "options": [
+          "31 dicembre alle 23:57",
+          "1 gennaio alle 00:01",
+          "1 gennaio alle 00:02"
+        ]
+      }
     }
   ]
 }
