@@ -980,7 +980,7 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 - In Chromium con viewport mobile e database SQLite isolato, verificati
   accesso, percorso, correzione della terza lezione dell’unità 2 e sblocco
   della quarta. Le schermate di prova usano un profilo sintetico.
-- PHPUnit passa con 54 test e 5.234 asserzioni. Il test via API percorre
+- PHPUnit passa con 55 test e 5.239 asserzioni. Il test via API percorre
   120 lezioni e 12 verifiche, controlla i blocchi fra le tappe e risponde
   a 1.506 quesiti. Per le nuove lezioni usa le soluzioni del catalogo e
   controlla separatamente la prima risposta di ciascun nuovo test finale.
@@ -990,3 +990,27 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
   e verifica che la singola lacuna faccia fallire il controllo. Altri
   controlli cercano nel catalogo numeri, esempi grammaticali, un proverbio
   e un’espressione letteraria attraverso l’API.
+
+### Revisione visiva e funzionale del catalogo completo
+
+Il percorso presenta dodici unità espandibili. Ogni intestazione conta
+le attività completate sulle undici previste, incluso il test. Si apre
+l’unità della prossima lezione disponibile. Il pulsante principale propone
+la lezione successiva oppure riprende la sessione aperta. Riaprendo la
+stessa lezione dalla sua scheda si conserva la posizione. Dopo il
+completamento è possibile iniziare un nuovo tentativo.
+
+In Chromium, con un profilo sintetico e SQLite isolato, sono state
+controllate le sette sezioni, con finestre da 320, 375 e 1.366 pixel
+e con i temi chiaro e scuro. In particolare sono stati verificati
+il ritorno all’inizio dei risultati dopo un cambio di pagina o sezione,
+la ricerca di *vintün* e di *Centinaia*, l’aggiunta e la rimozione dai
+preferiti, il collegamento alle fonti e la posizione iniziale del testo
+nelle diverse fasi della lezione.
+
+La prova nel browser ha completato la prima lezione, inclusa la chiusura
+e ripresa alla seconda domanda, e i dodici quesiti del test finale
+dell’unità 12. Per raggiungere quest’ultimo sono stati impostati progressi
+intermedi sintetici nel solo database di prova. Il percorso sequenziale
+integrale è verificato via API. Rimangono da provare dispositivi fisici
+e browser diversi da Chromium.

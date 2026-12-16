@@ -40,6 +40,9 @@ let searchTimer = null,
   timer = null;
 const csrf = document.querySelector('meta[name="csrf-token"]')?.content;
 const current = computed(() => session.value?.exercise);
+const nextLesson = computed(() =>
+  state.value?.lessons.find((lesson) => lesson.unlocked && !lesson.completed),
+);
 const courseUnits = computed(() => {
   const units = new Map();
   for (const lesson of state.value?.lessons || []) {
@@ -47,9 +50,12 @@ const courseUnits = computed(() => {
       units.set(lesson.unit_id, {
         title: state.value.unit_titles?.[lesson.unit_id],
         lessons: [],
+        completed: 0,
       });
     }
-    units.get(lesson.unit_id).lessons.push(lesson);
+    const unit = units.get(lesson.unit_id);
+    unit.lessons.push(lesson);
+    if (lesson.completed) unit.completed++;
   }
   return units;
 });
@@ -129,10 +135,25 @@ async function guarded(fn) {
 async function refresh() {
   state.value = await api("/dati");
 }
+const catalogLoading = ref(false);
+const sectionStart = ref(null);
+function selectTab(key) {
+  tab.value = key;
+  page.value = 1;
+  query.value = "";
+  favorites.value = false;
+}
+function revealSection() {
+  const marker = sectionStart.value;
+  if (marker && marker.getBoundingClientRect().top < 150)
+    marker.scrollIntoView({ block: "start", behavior: "instant" });
+}
 async function catalog() {
+  const currentSequence = ++sequence;
   if (!["vocabulary", "grammar", "dialogue", "idiom"].includes(tab.value))
     return;
-  const currentSequence = ++sequence;
+  catalogLoading.value = true;
+  error.value = "";
   try {
     const result = await api(
       "/catalogo?" +
@@ -144,23 +165,48 @@ async function catalog() {
         }),
     );
     if (currentSequence !== sequence) return;
+    if (page.value > result.last_page) {
+      page.value = result.last_page;
+      return;
+    }
     rows.value = result.data;
     lastPage.value = result.last_page;
   } catch (e) {
-    if (e.name !== "AbortError") error.value = e.message;
+    if (currentSequence === sequence && e.name !== "AbortError")
+      error.value = e.message;
+  } finally {
+    if (currentSequence === sequence) catalogLoading.value = false;
   }
 }
-watch([tab, page, favorites], () => {
-  error.value = "";
-  catalog();
-});
-watch(query, () => {
-  clearTimeout(searchTimer);
-  searchTimer = setTimeout(() => {
-    page.value = 1;
-    catalog();
-  }, 250);
-});
+watch(
+  [tab, page, favorites, query],
+  ([key, n, only, q], [prev, oldPage, oldOnly, oldQ]) => {
+    clearTimeout(searchTimer);
+    // Invalidate pending results immediately, including during the debounce.
+    ++sequence;
+    rows.value = [];
+    error.value = "";
+    if (key !== prev || n !== oldPage) revealSection();
+    if (only !== oldOnly && n !== 1) {
+      page.value = 1;
+      return;
+    }
+    if (q !== oldQ && key === prev) {
+      catalogLoading.value = true;
+      searchTimer = setTimeout(() => {
+        if (page.value === 1) catalog();
+        else page.value = 1;
+      }, 250);
+    } else catalog();
+  },
+);
+function focusLessonStep() {
+  const dialog = lessonDialog.value;
+  if (!dialog?.open) return;
+  dialog.querySelector("h1")?.focus({ preventScroll: true });
+  dialog.scrollTop = 0;
+}
+watch([session, intro, feedback], focusLessonStep, { flush: "post" });
 async function showSession(value) {
   session.value = value;
   intro.value = !!value.lesson && value.position === 0;
@@ -172,6 +218,7 @@ async function showSession(value) {
   await nextTick();
   if (!lessonDialog.value.open) lessonDialog.value.showModal();
   document.body.classList.add("mi-studying");
+  focusLessonStep();
 }
 async function start(id = null, errorsOnly = false) {
   await guarded(async () =>
@@ -241,6 +288,7 @@ async function favorite(row) {
       favorite: !row.favorite,
     });
     row.favorite = !row.favorite;
+    if (favorites.value && !row.favorite) await catalog();
   });
 }
 function chooseToken(i) {
@@ -363,16 +411,12 @@ onBeforeUnmount(() => {
           v-for="[key, icon, label] in tabs"
           :key="key"
           :aria-pressed="tab === key"
-          @click="
-            tab = key;
-            page = 1;
-            query = '';
-            favorites = false;
-          "
+          @click="selectTab(key)"
         >
           <span aria-hidden="true">{{ icon }}</span> {{ label }}
         </button>
       </nav>
+      <div ref="sectionStart" class="mi-section-start"></div>
       <div v-if="tab === 'course'" class="mi-course">
         <aside v-if="!state.catalog.ready" class="mi-editorial">
           <strong>Il corso completo non è ancora pronto.</strong>
@@ -417,7 +461,15 @@ onBeforeUnmount(() => {
             @click="resume"
           >
             Riprendi la lezione</button
-          ><button :disabled="busy || !state.due" @click="start()">
+          ><button
+            v-else-if="nextLesson"
+            class="mi-primary"
+            :disabled="busy"
+            @click="start(nextLesson.id)"
+          >
+            {{ state.stats.completed ? "Continua" : "Inizia" }} · {{ nextLesson.title }}
+          </button>
+          <button :disabled="busy || !state.due" @click="start()">
             Ripasso quotidiano · {{ state.due }}</button
           ><button
             :disabled="busy || !state.difficult.length"
@@ -426,8 +478,16 @@ onBeforeUnmount(() => {
             Ripassa gli errori
           </button>
         </div>
-        <section v-for="[id, unit] in courseUnits" :key="id">
-          <h2 v-if="unit.title">{{ unit.title }}</h2>
+        <details
+          v-for="([id, unit], index) in courseUnits"
+          :key="id"
+          class="mi-unit"
+          :open="id === nextLesson?.unit_id"
+        >
+          <summary>
+            <span>Unità {{ index + 1 }} · {{ unit.completed }}/{{ unit.lessons.length }} attività</span>
+            <strong>{{ unit.title }}</strong>
+          </summary>
           <ol class="mi-path">
             <li v-for="(lesson, i) in unit.lessons" :key="lesson.id">
               <span
@@ -452,7 +512,7 @@ onBeforeUnmount(() => {
               </div>
             </li>
           </ol>
-        </section>
+        </details>
         <section class="mi-panel">
           <h2>La sfida di oggi</h2>
           <p>
@@ -482,7 +542,8 @@ onBeforeUnmount(() => {
             ><input type="checkbox" v-model="favorites" /> Solo preferiti</label
           >
         </div>
-        <p v-if="!rows.length" class="mi-panel">
+        <p v-if="catalogLoading" role="status">Cerco nel catalogo…</p>
+        <p v-else-if="!rows.length && !error" class="mi-panel">
           Nessun contenuto verificato disponibile per questa ricerca.
         </p>
         <article v-for="row in rows" :key="row.id" class="mi-entry">
@@ -528,10 +589,13 @@ onBeforeUnmount(() => {
           ></audio
           ><small v-if="row.body.source_locator"
             >Fonte: {{ row.body.source_locator }} ·
-            <button @click="tab = 'sources'">Vedi le fonti</button></small
+            <button @click="selectTab('sources')">Vedi le fonti</button></small
           ><small v-if="row.mastery">Padronanza: {{ row.mastery }} / 6</small>
         </article>
-        <div class="mi-pagination">
+        <div
+          v-if="!catalogLoading && lastPage > 1 && rows.length"
+          class="mi-pagination"
+        >
           <button :disabled="page === 1" @click="page--">← Indietro</button
           ><span>{{ page }} / {{ lastPage }}</span
           ><button :disabled="page >= lastPage" @click="page++">
@@ -644,7 +708,7 @@ onBeforeUnmount(() => {
         <div class="mi-lesson-body">
           <section v-if="intro">
             <p class="mi-eyebrow">PRIMA DI PARTIRE</p>
-            <h1>{{ session.lesson.title }}</h1>
+            <h1 tabindex="-1">{{ session.lesson.title }}</h1>
             <p class="mi-objective">{{ session.lesson.objective }}</p>
             <p>{{ session.lesson.theory }}</p>
             <template v-if="!session.lesson.unit_test">
@@ -675,7 +739,7 @@ onBeforeUnmount(() => {
             <span class="mi-feedback-icon">{{
               feedback.correct ? "✨" : "🌱"
             }}</span>
-            <h1>
+            <h1 tabindex="-1">
               {{
                 feedback.correct
                   ? "Un passo avanti!"
@@ -694,10 +758,10 @@ onBeforeUnmount(() => {
             <p class="mi-eyebrow">
               {{ session.lesson?.unit_test ? "TEST FINALE" : "RISULTATO" }}
             </p>
-            <h1 v-if="session.lesson?.unit_test">
+            <h1 tabindex="-1" v-if="session.lesson?.unit_test">
               {{ session.passed ? "Test superato" : "Test da riprovare" }}
             </h1>
-            <h1 v-else>
+            <h1 tabindex="-1" v-else>
               {{
                 session.passed
                   ? "Hai fatto strada!"
@@ -730,7 +794,7 @@ onBeforeUnmount(() => {
             <p class="mi-eyebrow">
               {{ current.instruction || "OSSERVA, SCEGLI, RIPROVA" }}
             </p>
-            <h1>{{ current.prompt }}</h1>
+            <h1 tabindex="-1">{{ current.prompt }}</h1>
             <p v-if="current.context">{{ current.context }}</p>
             <audio
               v-if="current.audio?.url"
@@ -1022,10 +1086,40 @@ onBeforeUnmount(() => {
   gap: 12px;
   flex-wrap: wrap;
 }
+.mi-reference {
+  min-height: calc(100dvh - 140px);
+}
+.mi-section-start {
+  scroll-margin-top: 150px;
+}
+.mi-unit {
+  margin: 14px 0;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 20px;
+  padding: 0 20px;
+}
+.mi-unit summary {
+  cursor: pointer;
+  padding: 18px 0;
+}
+.mi-unit summary span {
+  color: var(--muted);
+  font-size: 14px;
+}
+.mi-unit summary strong {
+  display: block;
+  margin-top: 5px;
+  font-size: 20px;
+  line-height: 1.3;
+}
+.mi-unit[open] summary {
+  border-bottom: 1px solid var(--line);
+}
 .mi-path {
   list-style: none;
   padding: 10px 0;
-  margin: 20px 0;
+  margin: 0;
 }
 .mi-path li {
   display: flex;
@@ -1250,6 +1344,7 @@ onBeforeUnmount(() => {
 }
 .mi-lesson-header progress {
   flex: 1;
+  min-width: 0;
 }
 .mi-lesson-header > span {
   font-size: 13px;

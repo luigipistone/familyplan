@@ -81,6 +81,12 @@ class LearningEngine
         if ($lessonId) {
             $lesson = $this->content($lessonId, 'lesson');
             abort_unless(collect($this->lessons($userId))->firstWhere('id', $lessonId)['unlocked'] ?? false, 403, 'Completa prima la lezione precedente.');
+            $openSession = DB::table('milanese_sessions')
+                ->where('user_id', $userId)->where('lesson_id', $lessonId)
+                ->whereNull('completed_at')->latest('started_at')->value('id');
+            if ($openSession !== null) {
+                return $this->session($userId, $openSession);
+            }
             $ids = $lesson->body['exercise_ids'];
         } else {
             $ids = DB::table('milanese_progress')->join('milanese_contents', 'milanese_contents.id', '=', 'milanese_progress.content_id')->where('user_id', $userId)->where('kind', 'exercise')->where('published', true)->when($errorsOnly, fn ($q) => $q->where('errors', '>', 0), fn ($q) => $q->where('next_review_at', '<=', now()))->orderBy('next_review_at')->limit(15)->pluck('content_id')->all();

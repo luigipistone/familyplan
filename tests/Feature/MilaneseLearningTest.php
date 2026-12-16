@@ -183,6 +183,20 @@ class MilaneseLearningTest extends TestCase
         $this->assertSame(0, DB::table('milanese_progress')->where('content_id', 'test.word')->value('attempts'));
     }
 
+    public function test_reopening_a_lesson_from_the_path_resumes_the_learners_open_session(): void
+    {
+        $user = $this->learner();
+        (new ContentImporter)->import($this->fixture());
+        $engine = app(LearningEngine::class);
+        $session = $engine->start($user->id, 'test.lesson.1');
+        $engine->answer($user->id, $session['id'], 0, 'test-answer', 0);
+
+        $this->actingAs($user)->postJson(route('milanese.start'), ['lesson_id' => 'test.lesson.1'])
+            ->assertOk()->assertJsonPath('id', $session['id'])->assertJsonPath('position', 1)
+            ->assertJsonMissingPath('exercise.answers');
+        $this->assertDatabaseCount('milanese_sessions', 1);
+    }
+
     public function test_import_updates_do_not_change_or_break_an_existing_session(): void
     {
         $user = $this->learner();
