@@ -2,8 +2,8 @@
 
 **PR di lavoro, non pronta per il merge o per l’attivazione in produzione.**
 Il percorso pilota comprende **120 lezioni e 12 test finali**. Tutte le
-unità sono percorribili. Restano da ampliare il lessico, le schede
-grammaticali e i modi di dire. Le grafie didattiche e le
+unità sono percorribili. Il catalogo raggiunge tutti gli obiettivi
+quantitativi e supera i controlli di struttura. Le grafie didattiche e le
 risposte ammesse richiedono ancora una revisione linguistica.
 Nessun merge/deploy o modifica di utenti/configurazioni/dati di produzione è
 stato eseguito. Il branch è `codex/imparem-milanese`.
@@ -287,6 +287,12 @@ ha combinato «dialetto milanese» o «in milanese» con «chiacchierata»,
 «telefonata», «dialogo», «conversazione» o «intervista». La ricerca
 non ha restituito risultati. Resta aperta la verifica di uno scambio
 spontaneo fra parlanti della città.
+
+Per individuare scambi con ascoltatori ho cercato fra gli audio e i video
+di Internet Archive «dialetto milanese» o «in milanese» insieme ad almeno
+una delle espressioni «diretta», «ascoltatori», «microfono aperto»,
+«radio locale» e «radio popolare». Nessun risultato nei metadati per
+questa combinazione. La ricerca di conversazioni spontanee rimane aperta.
 
 ### Lezioni della prima unità
 
@@ -744,6 +750,58 @@ In ogni nuova scena `vocabulary_ids` rimanda alle voci usate e
 `source_locator` riunisce i riferimenti. Nessuna scena è presentata
 come trascrizione di una conversazione registrata.
 
+### Ampliamento del dizionario e della grammatica
+
+Alle 438 voci già presenti nel percorso si aggiungono 562 voci da
+*AIS, reloaded*, sempre per il punto 261 e il periodo `present`. Il
+dizionario comprende parole, gruppi nominali, forme flesse ed espressioni.
+Il conteggio riguarda schede distinte e può comprendere più forme di uno
+stesso lemma. Le voci aggiunte sono consultabili nel dizionario anche
+quando non fanno parte degli esercizi delle 120 lezioni.
+
+Per ogni voce la scheda riporta carta, ID della risposta e trascrizione
+IPA della forma scelta. Se la risposta comprende una serie, la scheda
+può riportarne un solo elemento. Per esempio, nella risposta 77857
+si trovano il singolare *el martèll* e il plurale. Nel caso inverso
+una carta comprende più stimoli e la singola risposta va interpretata
+in base alla trascrizione. La 254896 dà *vintün* (ventuno), la 255649
+*cinquanta*, la 256410 *nuanta* (novanta) e la 256969 *trèsent*
+(trecento). Le grafie didattiche restano da confrontare con riscontri
+scritti indipendenti.
+
+Le schede grammaticali 22–40 usano esempi del dizionario, richiamati da
+`vocabulary_ids`. Le schede 22–30 trattano articoli, plurale, accordo e
+complementi. Le 31–37 confrontano infiniti, riflessivi, particelle,
+costruzioni con *fà* e ripresa del soggetto. Le 38–40 presentano numeri,
+decine e centinaia. Le osservazioni si riferiscono agli esempi selezionati.
+
+### Proverbi e modi di dire
+
+Le 100 schede comprendono 42 passi proverbiali della raccolta del 1821
+e 58 espressioni letterarie di Carlo Porta. Le rese italiane e le note
+sul contesto sono scritte per il corso. Una similitudine o una formula
+ironica in un testo letterario può essere propria dell’autore. La sua
+presenza qui non dimostra che oggi sia un modo di dire diffuso.
+
+I 30 nuovi passi della [raccolta](https://it.wikisource.org/w/index.php?oldid=3823915)
+provengono dalle sestine 1–7, 74–76 e 140. La trascrizione disponibile
+su Wikisource è parziale e contrassegnata SAL 25%. Nella sessione di
+verifica il proxy ha restituito 403 per la scansione della pagina 9
+e per Wikiquote. Restano da collazionare i testi con il facsimile.
+
+Per Porta si possono consultare le revisioni dei componimenti
+[14](https://it.wikisource.org/w/index.php?oldid=3745617),
+[54](https://it.wikisource.org/w/index.php?oldid=3745677),
+[57](https://it.wikisource.org/w/index.php?oldid=3745680),
+[58](https://it.wikisource.org/w/index.php?oldid=3745681),
+[60](https://it.wikisource.org/w/index.php?oldid=3745684),
+[91](https://it.wikisource.org/w/index.php?oldid=3745731) e
+[145](https://it.wikisource.org/w/index.php?oldid=3745609).
+Per ciascuno degli 88 nuovi estratti è stata controllata la corrispondenza
+con la trascrizione nella sestina o nel componimento indicato, unendo
+i versi con uno spazio. Le trascrizioni sono dei collaboratori di
+Wikisource, con la stessa attribuzione indicata sopra per l’unità 12.
+
 ### Consultazione effettiva
 
 È stato consultato il progetto pubblico
@@ -777,13 +835,13 @@ validata.
 | Contenuto | Incluso | Obiettivo richiesto |
 | --- | ---: | ---: |
 | Voci di riferimento storico | 50 (44 Cherubini, 2 formule da Porta e 4 espressioni da Tessa) | Non sostituiscono il lessico del corso |
-| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 438 | 1.000 |
+| Voci del percorso pilota con riscontro lessicografico, testuale o fonetico | 1.000 | 1.000 |
 | Unità didattiche nel catalogo | 12 complete | 12 |
 | Lezioni complete nei contenuti pilota | 120 | 120 |
 | Esercizi didattici e quesiti di verifica | 1.506 (1.362 di lezione e 144 dei test) | 1.500 |
 | Test di unità | 12 | 12 |
-| Schede grammaticali | 21 | 40 |
-| Modi di dire e proverbi | 12 | 100 |
+| Schede grammaticali | 40 | 40 |
+| Modi di dire e proverbi | 100 | 100 |
 | Dialoghi | 50 | 50 |
 | Audio autentici integrati | 0 | Solo se legalmente verificati |
 
@@ -855,11 +913,13 @@ Non abilita permessi. `milanese:import --check` controlla solo l’integrità de
 record presenti e passa con il catalogo pilota e il repertorio storico. Non certifica che il
 corso sia completo.
 
-`milanese:verify-course` controlla i minimi quantitativi e la struttura per unità:
-**deve terminare con codice 1 nello stato attuale**. Non rimuovere il controllo o
-abbassare le soglie per farlo passare. Il report distingue il conteggio complessivo del dizionario dal conteggio del
-corso: le 50 voci storiche sono escluse automaticamente dal minimo di 1.000
-vocaboli del corso moderno.
+`milanese:verify-course` controlla i minimi quantitativi e la struttura
+per unità. Sul catalogo importato restituisce **codice 0**. Delle 1.050
+voci pubblicate nel dizionario, le 50 con ambito `historical-reference`
+sono escluse dal conteggio del percorso. Le 1.000 del percorso includono
+anche i passi storici studiati nell’unità 12. Il valore `ready` del report
+riguarda questi controlli automatici. La revisione linguistica, la verifica
+dell’uso contemporaneo e la decisione di pubblicare restano separate.
 
 ## Verifiche e ripresa
 
@@ -888,8 +948,8 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
    edizione, pagina o lemma, URL, licenza e ambito per ogni materiale.
 2. Verificare la scelta grafica del progetto pilota con ulteriori fonti e
    mantenere esplicita la provenienza delle varianti.
-3. Aggiungere e verificare 562 voci di lessico, 19 schede grammaticali e
-   88 modi di dire o proverbi per raggiungere gli obiettivi.
+3. Controllare le rese italiane dei passi satirici e le corrispondenze fra
+   stimoli multipli e singole risposte fonetiche del dizionario.
 4. Rivedere sequenza, prerequisiti, ambiguità dei distrattori, alternative corrette
    e adeguatezza al principiante. La verifica automatica non sostituisce questa
    revisione linguistica.
@@ -909,7 +969,7 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
   interruzione di rete e ritentativo, ripresa dopo reload, punteggio/sblocco,
   riepilogo, chiusura del dialogo e pulizia dello scroll dopo navigazione AJAX.
 - Test automatici del ripasso fino a 60 giorni e attraverso il cambio d’ora.
-- `milanese:verify-course`: fallimento atteso, mancano i contenuti del corso.
+- Sul catalogo iniziale incompleto, `milanese:verify-course` segnalava le lacune.
 - Nessuna verifica linguistica del corso moderno è stata dichiarata completata.
 
 ### Verifiche delle lezioni pilota
@@ -920,10 +980,13 @@ Cloud. Nessun file SQLite, cookie o password del browser va aggiunto a Git.
 - In Chromium con viewport mobile e database SQLite isolato, verificati
   accesso, percorso, correzione della terza lezione dell’unità 2 e sblocco
   della quarta. Le schermate di prova usano un profilo sintetico.
-- PHPUnit passa con 54 test e 5.218 asserzioni. Il test via API percorre
+- PHPUnit passa con 54 test e 5.234 asserzioni. Il test via API percorre
   120 lezioni e 12 verifiche, controlla i blocchi fra le tappe e risponde
   a 1.506 quesiti. Per le nuove lezioni usa le soluzioni del catalogo e
   controlla separatamente la prima risposta di ciascun nuovo test finale.
   Questa prova verifica il funzionamento del percorso.
 - `milanese:verify-course` segnala zero errori di integrità e restituisce
-  codice 1 per le tre categorie ancora sotto soglia.
+  codice 0. Un test ritira una scheda grammaticale dal database di prova
+  e verifica che la singola lacuna faccia fallire il controllo. Altri
+  controlli cercano nel catalogo numeri, esempi grammaticali, un proverbio
+  e un’espressione letteraria attraverso l’API.

@@ -199,10 +199,13 @@ class MilaneseLearningTest extends TestCase
         $this->assertTrue($engine->answer($user->id, $session['id'], 1, 'test-answer', 0)['feedback']['correct']);
     }
 
-    public function test_course_completion_check_refuses_an_unfinished_curriculum(): void
+    public function test_course_check_accepts_the_catalog_and_rejects_a_missing_grammar_card(): void
     {
         $this->artisan('milanese:import --check')->assertSuccessful();
         $this->artisan('milanese:import')->assertSuccessful();
+        $this->artisan('milanese:verify-course')->assertSuccessful();
+        DB::table('milanese_contents')->where('id', 'grammar.focus.40')->update(['published' => false]);
+        $this->assertSame(['grammar' => 1], (new ContentImporter)->readiness()['missing']);
         $this->artisan('milanese:verify-course')->assertFailed();
     }
 
@@ -219,7 +222,22 @@ class MilaneseLearningTest extends TestCase
             && $record['published']);
         $this->assertCount(44, array_filter($historical, fn ($record) => str_starts_with($record['id'], 'historical.cherubini.')));
         $this->assertSame($counts['vocabulary'] - count($historical), $report['curriculum_counts']['vocabulary']);
-        $this->assertFalse($report['ready']);
+        $this->assertTrue($report['ready']);
+        $this->assertSame([], $report['missing']);
+        $this->assertSame(1000, $report['curriculum_counts']['vocabulary']);
+        $this->assertSame(40, $report['curriculum_counts']['grammar']);
+        $this->assertSame(100, $report['curriculum_counts']['idiom']);
+        $this->actingAs($this->learner());
+        foreach ([
+            ['vocabulary', 'vintün', 'italian', 'ventuno'],
+            ['vocabulary', 'novanta', 'milanese', 'nuanta'],
+            ['grammar', 'Centinaia', 'examples.2.italian', 'trecento'],
+            ['idiom', 'caval donato', 'category', 'Proverbio storico'],
+            ['idiom', 'mennà per el nas', 'category', 'Espressione letteraria'],
+        ] as [$kind, $q, $field, $expected]) {
+            $this->getJson(route('milanese.catalog', compact('kind', 'q')))
+                ->assertOk()->assertJsonPath('data.0.body.'.$field, $expected);
+        }
         $this->assertSame(132, $counts['lesson']);
         $this->assertSame(120, $report['curriculum_counts']['lesson']);
         $this->assertSame(12, $report['curriculum_counts']['unit_test']);
